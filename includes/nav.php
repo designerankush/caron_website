@@ -36,12 +36,10 @@ $servicePages = [
           <div class="cs-nav cs-primary_font cs-medium">
             <ul class="cs-nav_list">
 
-              <!-- Home -->
               <li class="<?= $currentPage === 'index.php' ? 'active' : '' ?>">
                 <a href="index.php">Home</a>
               </li>
 
-              <!-- About -->
               <li class="<?= $currentPage === 'about.php' ? 'active' : '' ?>">
                 <a href="about.php">About</a>
               </li>
@@ -98,30 +96,25 @@ $servicePages = [
                 </ul>
               </li>
 
-              <!-- Portfolio -->
               <li class="<?= $currentPage === 'portfolio.php' ? 'active' : '' ?>">
                 <a href="portfolio.php">Portfolio</a>
               </li>
 
-              <!-- Blog -->
               <li class="<?= $currentPage === 'blog.php' ? 'active' : '' ?>">
                 <a href="blog.php">Blog</a>
               </li>
 
-              <!-- Careers -->
-              <!-- <li class="<?= $currentPage === 'careers.php' ? 'active' : '' ?>">
+              <li class="<?= $currentPage === 'careers.php' ? 'active' : '' ?>">
                 <a href="careers.php">Careers</a>
-              </li> -->
+              </li>
 
-              <!-- FAQ -->
               <li class="<?= $currentPage === 'faq.php' ? 'active' : '' ?>">
                 <a href="faq.php">FAQ</a>
               </li>
 
-              <!-- Contact -->
-              <!-- <li class="<?= $currentPage === 'contacts.php' ? 'active' : '' ?>">
+              <li class="<?= $currentPage === 'contacts.php' ? 'active' : '' ?>">
                 <a href="contacts.php">Contact</a>
-              </li> -->
+              </li>
 
             </ul>
           </div>
@@ -145,4 +138,3 @@ $servicePages = [
     </div>
   </div>
 </header>
-<!-- End Header Section -->
