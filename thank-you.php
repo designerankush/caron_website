@@ -1,7 +1,7 @@
 <?php
-$page_title = "Thank You | Caron Infotech";
-$meta_description = "Thank you for contacting Caron Infotech. We will get back to you soon.";
-include 'includes/header.php';
+  $page_title = "Thank You | Caron Infotech";
+  $meta_description = "Thank you for contacting Caron Infotech. We will get back to you soon.";
+  include 'includes/header.php';
 ?>
 
 <div class="cs-page_heading cs-style1 cs-center text-center cs-bg" data-src="assets/img/contact_hero_bg.jpeg">
@@ -45,19 +45,32 @@ include 'includes/header.php';
 
 <div class="cs-height_150 cs-height_lg_80"></div>
 
+
 <script>
-  (function () {
-    var seconds = 5;
-    var el = document.getElementById('ci-count');
-    var t = setInterval(function () {
-      seconds--;
-      if (el) el.textContent = seconds;
-      if (seconds <= 0) {
-        clearInterval(t);
-        window.location.href = 'contacts.php';
-      }
-    }, 1000);
-  })();
+document.addEventListener('DOMContentLoaded', function () {
+  const countdown = document.getElementById('ci-count');
+  // Prevent execution if countdown element is missing
+  if (!countdown) return;
+
+  let seconds = 5;
+  countdown.textContent = seconds;
+
+  const timer = setInterval(function () {
+    seconds--;
+    countdown.textContent = Math.max(seconds, 0);
+    if (seconds <= 0) {
+      clearInterval(timer);
+      window.location.replace('contacts.php');
+    }
+  }, 1200);
+
+  // Clear timer when leaving the page
+  window.addEventListener('pagehide', function () {
+    clearInterval(timer);
+  }, { once: true });
+
+});
 </script>
+
 
 <?php include 'includes/footer.php'; ?>
