@@ -4017,7 +4017,7 @@ label {
   display: inline-block;
 }
 .cs-site_branding img {
-  max-height: 65px;
+  max-height: 50px;
 }
 
 @media screen and (min-width: 1200px) {
@@ -4439,7 +4439,7 @@ label {
     margin-right: 0;
   }
   .cs-site_branding img {
-    max-height: 50px;
+    max-height: 40px;
   }
   .cs-site_header.cs-style1 .cs-btn span {
     display: none;
