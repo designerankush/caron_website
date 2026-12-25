@@ -31,6 +31,7 @@
   </section> -->
   <!-- End CTA -->
 
+<?php include 'mobile-bottom-nav.php'; ?>
 
 <!-- Quote Modal -->
 <div class="cs-modal" id="quoteModal">
@@ -98,7 +99,7 @@
   <!-- Bootstrap JS + Popper -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
   <script src="assets/js/plugins/jquery.slick.min.js"></script>
-  <script src="assets/js/plugins/jquery.counter.min.js"></script>
+  <!-- <script src="assets/js/plugins/jquery.counter.min.js"></script> -->
   <!-- <script src="assets/js/plugins/lightgallery.min.js"></script> -->
   <script src="assets/js/plugins/wow.min.js"></script>
   <script src="assets/js/plugins/gsap.min.js"></script>
@@ -108,6 +109,7 @@
 
   <!-- Header Script -->
   <script src="assets/js/header.js" defer></script>
+  <script src="assets/js/mobile-bottom-nav.js" defer></script>
 </body>
 
 </html>

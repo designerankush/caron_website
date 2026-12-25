@@ -89,10 +89,15 @@ $og_image = $og_image ?? 'https://www.caroninfotech.com/assets/img/about/social-
   <link rel="stylesheet" href="assets/css/plugins/animate.css">
   
   <!-- header css -->
-  <link rel="stylesheet" href="assets/css/header.css">
   <link rel="stylesheet" href="assets/css/request-quote.css">
-  <link rel="stylesheet" href="assets/css/footer.css">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/header.css">
+  <link rel="stylesheet" href="assets/css/footer.css">
+
+  <?php if (!empty($isHomePage)): ?>
+    <link rel="stylesheet" href="assets/css/home.css">
+  <?php endif; ?>
+
 </head>
 
 <body>
