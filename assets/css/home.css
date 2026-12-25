@@ -61,14 +61,14 @@
 }
 .ci-hero .ci-hero__title { 
     font-size: clamp(55px, 6vw, 95px);
-    font-weight: 800; line-height: .99; letter-spacing: -.065em;
+    font-weight: 800; line-height: .99; letter-spacing: -.045em;
     color: var(--white-color); margin: 0;
 }
 .ci-hero__line { display: block; }
 .ci-hero__title em { font-style: italic; font-weight: 300; color: #a0a0a0; }
 .ci-hero__outline { color: #b0b0b0; }
 @supports (-webkit-text-stroke: 1px #aaa) {
-    .ci-hero__outline { color: transparent; -webkit-text-stroke: 1.5px rgba(255,255,255,.43); }
+    .ci-hero__outline { color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,.43); }
 }
 .ci-hero__accent { color: var(--ci-hero-accent); display: inline-block; position: relative; }
 .ci-hero__accent::after {
