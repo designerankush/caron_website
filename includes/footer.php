@@ -109,6 +109,7 @@
 
   <!-- Header Script -->
   <script src="assets/js/header.js" defer></script>
+  <script src="assets/js/client-reviews.js" defer></script>
   <script src="assets/js/mobile-bottom-nav.js" defer></script>
 </body>
 

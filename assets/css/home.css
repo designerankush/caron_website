@@ -300,50 +300,33 @@
     }
 }
 
-/* Caron client reviews */
+/* Client reviews */
 .ci-reviews {
-    --ci-reviews-accent: var(--primary-color, #05abc3);
-    --ci-reviews-heading-font: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
     background: #0e0e0e;
-    padding: 100px 24px;
+    padding: 100px 0;
     color: #f5f5f5;
     border-bottom: 1px solid rgba(255,255,255,.08);
     font-family: inherit;
     line-height: 1.6;
     scroll-margin-top: 90px;
 }
-
-.ci-reviews,
-.ci-reviews * {
-    box-sizing: border-box;
-}
-
-.ci-reviews__wrap {
-    width: 100%;
-    max-width: 1300px;
-    margin: 0 auto;
-}
-
 .ci-reviews__label {
     display: block;
     margin-bottom: 14px;
-    color: var(--ci-reviews-accent);
+    color: var(--primary-color);
     font-size: 12px;
     font-weight: 700;
     letter-spacing: .14em;
     text-transform: uppercase;
 }
-
 .ci-reviews .ci-reviews__title {
     margin: 0;
     color: #fff;
-    font-family: var(--ci-reviews-heading-font);
     font-size: clamp(38px, 5vw, 72px);
     font-weight: 800;
     line-height: 1.08;
     letter-spacing: -.045em;
 }
-
 .ci-reviews__title em {
     font-style: italic;
     font-weight: 300;
@@ -361,7 +344,6 @@
     background: #282828;
     overflow: hidden;
 }
-
 .ci-reviews .ci-review {
     display: flex;
     flex-direction: column;
@@ -371,11 +353,9 @@
     margin: 0;
     transition: background .25s ease;
 }
-
 .ci-reviews .ci-review:hover {
     background: #151515;
 }
-
 .ci-review__stars {
     font-size: 15px;
     line-height: 1.2;
@@ -383,7 +363,6 @@
     color: #fbbf24;
     margin-bottom: 22px;
 }
-
 .ci-reviews .ci-review__quote {
     padding: 0;
     margin: 0 0 28px;
@@ -398,18 +377,16 @@
     quotes: none;
     box-shadow: none;
 }
-
 .ci-reviews .ci-review__quote p {
     margin: 0;
     padding: 0;
     color: inherit;
     font: inherit;
 }
-
 .ci-review__quote::before {
     content: "“";
     display: inline;
-    color: var(--ci-reviews-accent);
+    color: var(--primary-color);
     font-family: Georgia, serif;
     font-style: normal;
     font-size: 44px;
@@ -418,15 +395,12 @@
     margin-right: 5px;
     position: static;
 }
-
 .ci-review__quote p {
     display: inline;
 }
-
 .ci-reviews .ci-review__quote::after {
     content: none;
 }
-
 .ci-review__client {
     display: flex;
     align-items: center;
@@ -435,7 +409,6 @@
     padding: 0;
     min-width: 0;
 }
-
 .ci-review__avatar {
     display: grid;
     place-items: center;
@@ -443,7 +416,7 @@
     height: 44px;
     flex: 0 0 44px;
     border-radius: 50%;
-    background: var(--ci-reviews-accent);
+    background: var(--primary-color);
     color: #080808;
     font-family: var(--ci-reviews-heading-font);
     font-size: 14px;
@@ -453,17 +426,15 @@
 }
 
 /* Original avatar palette, with green accents swapped for brand color */
-.ci-review__avatar--2 { background: color-mix(in srgb, var(--ci-reviews-accent) 65%, white); }
+.ci-review__avatar--2 { background: color-mix(in srgb, var(--primary-color) 65%, white); }
 .ci-review__avatar--3 { background: #c090ff; }
 .ci-review__avatar--4 { background: #40d8f0; }
 .ci-review__avatar--5 { background: #ff7070; }
 .ci-review__avatar--6 { background: #6aa9ff; }
-
 .ci-review__identity {
     min-width: 0;
     overflow-wrap: anywhere;
 }
-
 .ci-review__name {
     color: #f5f5f5;
     font-size: 14px;
@@ -471,7 +442,6 @@
     font-weight: 700;
     margin-bottom: 3px;
 }
-
 .ci-review__project {
     color: #a0a0a0;
     font-size: 12px;
@@ -480,7 +450,7 @@
 
 /* Tablets: two columns */
 @media (max-width: 1024px) {
-    .ci-reviews { padding: 80px 24px; }
+    .ci-reviews { padding:70px 0; }
     .ci-reviews__grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         margin-top: 40px;
@@ -490,7 +460,7 @@
 
 /* Phones: native swipe carousel */
 @media (max-width: 600px) {
-    .ci-reviews { padding: 56px 20px; }
+    .ci-reviews { padding: 50px 0; }
     .ci-reviews .ci-reviews__title {
         font-size: clamp(32px, 9vw, 46px);
     }
@@ -528,13 +498,11 @@
     .ci-reviews .ci-review { transition: none; }
 }
 
-
-/* Mobile controls; hidden at desktop/tablet sizes or if JS is unavailable. */
+/* Mobile controls: pagination is present in HTML, not dependent on JS. */
 .ci-reviews__controls,
 .ci-reviews__controls[hidden] {
     display: none;
 }
-
 .ci-reviews__sr-only {
     position: absolute;
     width: 1px;
@@ -548,57 +516,52 @@
 }
 
 @media (max-width: 600px) {
-    .ci-reviews__controls:not([hidden]) {
+    .ci-reviews .ci-reviews__controls:not([hidden]) {
         display: flex;
         align-items: center;
         justify-content: center;
-        gap: 18px;
-        margin-top: 18px;
+        gap: 6px;
+        margin-top: 16px;
     }
-
     .ci-reviews .ci-reviews__arrow {
-        width: 44px;
-        height: 44px;
+        width: 36px;
+        height: 36px;
         padding: 0;
-        flex: 0 0 44px;
+        flex: 0 0 36px;
         display: grid;
         place-items: center;
         border-radius: 50%;
         border: 1px solid #353535;
         background: #171717;
-        color: var(--ci-reviews-accent);
+        color: var(--primary-color);
         cursor: pointer;
         transition: background .2s, border-color .2s;
     }
-
     .ci-reviews .ci-reviews__arrow:not(:disabled):hover {
-        border-color: var(--ci-reviews-accent);
+        border-color: var(--primary-color);
     }
-
     .ci-reviews .ci-reviews__arrow:disabled {
         color: #777;
         opacity: .5;
         cursor: default;
     }
-
     .ci-reviews__dots {
         display: flex;
         align-items: center;
         justify-content: center;
         gap: 1px;
     }
-
     .ci-reviews .ci-reviews__dot-button {
-        width: 20px;
+        width: 18px;
         height: 40px;
         padding: 0;
         display: grid;
         place-items: center;
         border: none;
         background: transparent;
+        text-decoration: none;
         cursor: pointer;
     }
-
     .ci-reviews__dot-button::before {
         content: "";
         width: 7px;
@@ -607,19 +570,144 @@
         background: #555;
         transition: width .2s, background .2s;
     }
-
     .ci-reviews__dot-button[aria-current="true"]::before {
         width: 16px;
-        background: var(--ci-reviews-accent);
+        background: var(--primary-color);
     }
-
     .ci-reviews button:focus-visible,
     .ci-reviews__grid:focus-visible {
-        outline: 2px solid var(--ci-reviews-accent);
+        outline: 2px solid var(--primary-color);
         outline-offset: 2px;
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
     .ci-reviews__arrow, .ci-reviews__dot-button::before { transition: none !important; }
+}
+
+/* Explicit pagination visibility and autoplay pause control. */
+.ci-reviews__play { display: none; }
+@media (max-width: 600px) {
+    .ci-reviews .ci-reviews__controls:not([hidden]) { display: flex !important; }
+    .ci-reviews .ci-reviews__dots { display: flex !important; visibility: visible; opacity: 1; }
+    .ci-reviews .ci-reviews__dot-button { visibility: visible; opacity: 1; flex: 0 0 18px; }
+    .ci-reviews .ci-reviews__dot-button::before { display: block; background: #787878; }
+    .ci-reviews .ci-reviews__dot-button[aria-current="true"]::before { background: var(--primary-color); }
+    .ci-reviews .ci-reviews__play {
+        display: grid;
+        place-items: center;
+        width: 36px;
+        height: 36px;
+        flex: 0 0 36px;
+        padding: 0;
+        border-radius: 50%;
+        border: 1px solid #353535;
+        background: #171717;
+        color: var(--primary-color);
+        cursor: pointer;
+    }
+    .ci-reviews__play:disabled { opacity: .5; cursor: default; }
+    .ci-reviews__play-icon { display: none; }
+    .ci-reviews__play[data-paused="true"] .ci-reviews__pause-icon { display: none; }
+    .ci-reviews__play[data-paused="true"] .ci-reviews__play-icon { display: block; }
+    .ci-reviews .ci-reviews__dot-button:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 2px; }
+    .ci-reviews__grid { align-items: flex-start; }
+    .ci-reviews .ci-review { min-height: 0; height: auto; }
+}
+
+/* ========================================
+   CLIENT REVIEWS - SLICK MOBILE SLIDER
+======================================== */
+
+@media (max-width: 600px) {
+
+    .ci-reviews .ci-reviews__grid.slick-initialized {
+        display: block;
+        overflow: visible;
+        height: auto !important;
+        scroll-snap-type: none;
+        background: transparent;
+        border: 0;
+        border-radius: 0;
+    }
+
+    .ci-reviews .slick-list {
+        overflow: hidden;
+        margin: 0;
+        padding: 0 !important;
+        border-radius: 16px;
+    }
+
+    .ci-reviews .slick-track {
+        display: flex !important;
+        align-items: flex-start;
+    }
+
+    .ci-reviews .slick-slide {
+        flex: 0 0 auto !important;
+        height: auto;
+        min-width: 0;
+    }
+
+    .ci-reviews .ci-review.slick-slide {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        margin: 0;
+        border: 1px solid #282828;
+        border-radius: 16px;
+    }
+
+    /* Pagination dots */
+
+    .ci-reviews .slick-dots {
+        position: static;
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        width: auto;
+    }
+
+    .ci-reviews .slick-dots li {
+        display: block;
+        width: auto;
+        height: auto;
+        margin: 0;
+        padding: 0;
+    }
+
+    .ci-reviews .slick-dots li button {
+        display: block;
+        width: 7px;
+        height: 7px;
+        padding: 0;
+        border: 0;
+        background: #555;
+        border-radius: 20px;
+        font-size: 0;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .ci-reviews .slick-dots li button::before {
+        display: none !important;
+    }
+
+    .ci-reviews .slick-dots li.slick-active button {
+        width: 22px;
+        background: var(--primary-color);
+    }
+
+    .ci-reviews .ci-reviews__arrow.slick-arrow {
+        position: static;
+        transform: none;
+    }
+
+    .ci-reviews .ci-reviews__arrow.slick-arrow::before {
+        display: none;
+    }
 }
