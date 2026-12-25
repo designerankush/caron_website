@@ -9,15 +9,12 @@ document.addEventListener('DOMContentLoaded', function () {
     );
 
     function normalizePath(path) {
-
         path = path.toLowerCase()
             .replace(/\/+$/, '')
             .replace(/\.php$/, '');
-
         if (path === '/index' || path === '') {
             return '/';
         }
-
         return path;
     }
 
@@ -39,9 +36,7 @@ document.addEventListener('DOMContentLoaded', function () {
         activeLink.setAttribute('aria-current', 'page');
 
         nav.dataset.active = activeLink.dataset.ciNavKey;
-
         const position = ((index + 0.5) / links.length) * 100;
-
         nav.style.setProperty(
             '--ci-mobile-x',
             position + '%'
@@ -55,28 +50,23 @@ document.addEventListener('DOMContentLoaded', function () {
         );
 
         const activeIndex = links.findIndex(link => {
-
             const url = new URL(
                 link.href,
                 window.location.href
             );
-
             return (
                 url.origin === window.location.origin &&
                 normalizePath(url.pathname) === currentPath
             );
-
         });
 
         setActive(activeIndex);
     }
 
     links.forEach((link, index) => {
-
         link.addEventListener('click', function () {
             setActive(index);
         });
-
     });
 
     detectActivePage();
