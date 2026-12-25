@@ -90,7 +90,8 @@ $og_image = $og_image ?? 'https://www.caroninfotech.com/assets/img/about/social-
   
   <!-- header css -->
   <link rel="stylesheet" href="assets/css/header.css">
-  <link rel="stylesheet" href="assets/css/request-quote.css?v=1">
+  <link rel="stylesheet" href="assets/css/request-quote.css">
+  <link rel="stylesheet" href="assets/css/footer.css">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
@@ -106,5 +107,4 @@ $og_image = $og_image ?? 'https://www.caroninfotech.com/assets/img/about/social-
   </div>
 
   <?php include 'includes/nav.php'; ?>
-
   <!-- End Header Section -->

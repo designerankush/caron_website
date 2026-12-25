@@ -94,6 +94,9 @@ $servicePages = [
       <li class="<?= $currentPage === 'contacts.php' ? 'active' : '' ?>">
         <a href="contacts.php">Contact</a>
       </li>
+      <li class="<?= $currentPage === 'start-a-project.php' ? 'active' : '' ?>">
+        <a href="start-a-project.php">Start a Project</a>
+      </li>
     </ul>
 
     <div class="cn-right">

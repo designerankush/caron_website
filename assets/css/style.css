@@ -2278,41 +2278,6 @@ label {
   color: rgba(255, 255, 255, 0.7);
 }
 
-.cs-scrollup {
-  position: fixed;
-  bottom: -60px;
-  right: 40px;
-  color: #fff;
-  padding: 5px;
-  height: 50px;
-  width: 50px;
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
-          justify-content: center;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  cursor: pointer;
-  -webkit-transition: all 0.4s ease;
-  transition: all 0.4s ease;
-  z-index: 10;
-  background-color: #000000;
-  color: var(--primary-color);
-  -webkit-box-shadow: 0px 1px 5px 1px rgba(22, 22, 22, 0.2);
-          box-shadow: 0px 1px 5px 1px rgba(22, 22, 22, 0.2);
-  border-radius: 50%;
-}
-.cs-scrollup:hover {
-  background-color: var(--primary-color);
-  color: #fff;
-}
-
-.cs-scrollup.cs-scrollup_show {
-  bottom: 50px;
-}
 
 .cs-case_study {
   position: relative;
@@ -2569,7 +2534,7 @@ label {
     right: 15px;
   }
   .cs-scrollup.cs-scrollup_show {
-    bottom: 50px;
+    bottom: 30px;
   }
   .cs-column_reverse_lg {
     -webkit-box-orient: vertical;

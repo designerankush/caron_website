@@ -8,7 +8,7 @@ $ciQuoteNotices = [
 ];
 ?>
 <section id="contact" class="ci-quote" aria-labelledby="ci-quote-title">
-  <div class="ci-quote__wrap">
+  <div class="container ci-quote__grid">
     <div class="ci-quote__intro">
       <span class="ci-quote__eyebrow">Start a project</span>
       <h2 id="ci-quote-title">Let's build<br>your <span>next big</span><br>thing.</h2>

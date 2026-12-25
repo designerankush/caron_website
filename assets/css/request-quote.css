@@ -1,10 +1,8 @@
-/* Home quote section: all selectors scoped; all accent colors use the site token. */
-.ci-quote{--ci-q-accent:var(--primary-color);position:relative;isolation:isolate;overflow:hidden;background:#0a0a0a;color:#fff;padding:80px 24px 100px;scroll-margin-top:80px;font-family:inherit}
+.ci-quote{--ci-q-accent:var(--primary-color);position:relative;isolation:isolate;overflow:hidden;background:#0a0a0a;color:var(--white-color);padding:80px 0;scroll-margin-top:80px;font-family:inherit}
 .ci-quote::before{position:absolute;content:"";inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 70% 55% at 50% 105%,#14203965,transparent 75%),radial-gradient(ellipse 45% 65% at 18% 40%,color-mix(in srgb,var(--ci-q-accent) 5%,transparent),transparent 80%)}
-.ci-quote,.ci-quote *{box-sizing:border-box}
-.ci-quote__wrap{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,4.4vw,82px);align-items:start}
+.ci-quote__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,4.4vw,82px);align-items:start}
 .ci-quote__eyebrow{display:block;color:var(--ci-q-accent);font-size:12px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;margin:0 0 18px}
-.ci-quote h2{font-size:clamp(44px,4.15vw,72px);line-height:1.035;letter-spacing:-.052em;font-weight:800;color:#fff;margin:0 0 26px}
+.ci-quote h2{font-size:clamp(44px,4.15vw,72px);line-height:1.035;letter-spacing:-.052em;font-weight:800;color:var(--white-color);margin:0 0 26px}
 .ci-quote h2 span{color:var(--ci-q-accent)}
 .ci-quote__lead{font-size:18px;line-height:1.8;color:#aaa;margin:0 0 36px;max-width:580px}
 .ci-quote__lead strong{color:#f7f7f7;font-weight:600}
@@ -17,7 +15,7 @@
 .ci-quote__direct a.ci-quote__phone{font-size:20px;font-weight:700;color:#fff}
 .ci-quote__direct a:hover{color:var(--ci-q-accent)}
 .ci-quote__card{background:#151515;border:1px solid #343434;border-radius:22px;padding:42px 36px;min-width:0}
-.ci-quote__card h3{font-size:24px;line-height:1.25;letter-spacing:-.035em;color:#fff;font-weight:750;margin:0 0 9px}
+.ci-quote__card h3{font-size:24px;line-height:1.25;letter-spacing:-.035em;color:var(--white-color);font-weight:750;margin:0 0 9px}
 .ci-quote__subtitle{font-size:14px;color:#aaa;margin:0 0 28px;line-height:1.5}
 .ci-quote__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 14px}
 .ci-quote__field{display:flex;flex-direction:column;gap:7px;min-width:0}
@@ -36,7 +34,7 @@
 .ci-quote__privacy{display:flex;align-items:center;justify-content:center;gap:5px;text-align:center;color:#999;font-size:11px;line-height:1.5;margin:10px 0 0}
 .ci-quote__privacy svg{flex-shrink:0;color:var(--ci-q-accent)}
 .ci-quote__trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
-.ci-quote__notice{border:1px solid #555;border-radius:8px;padding:12px;font-size:13px;margin:0 0 18px;color:#fff}
+.ci-quote__notice{border:1px solid #555;border-radius:8px;padding:12px;font-size:13px;margin:0 0 18px;color:var(--white-color)}
 .ci-quote__notice[data-status=sent]{border-color:var(--ci-q-accent)}
 @media(max-width:900px){.ci-quote{padding:64px 24px 76px}.ci-quote__wrap{grid-template-columns:1fr;gap:38px;max-width:670px}.ci-quote h2{font-size:clamp(44px,8vw,66px)}}
 @media(max-width:520px){.ci-quote{padding:48px 18px 60px}.ci-quote__card{padding:25px 18px;border-radius:16px}.ci-quote__grid{grid-template-columns:1fr}.ci-quote h2{font-size:44px}.ci-quote__lead{font-size:16px}.ci-quote__card h3{font-size:22px}.ci-quote__privacy{font-size:10.5px}}
