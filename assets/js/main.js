@@ -88,7 +88,7 @@
   --------------------------------------------------------------*/
   function preloader() {
     $('.cs-preloader_in').fadeOut();
-    $('.cs-preloader').delay(150).fadeOut('slow');
+    $('.cs-preloader').delay(160).fadeOut('slow');
   }
 
   /*--------------------------------------------------------------
@@ -115,14 +115,7 @@
     $('.cs-mode_btn').on('click', function () {
       $(this).toggleClass('active');
       $('body').toggleClass('cs-dark');
-    });
-    // Side Nav
-    $('.cs-icon_btn').on('click', function () {
-      $('.cs-side_header').addClass('active');
-    });
-    $('.cs-close, .cs-side_header_overlay').on('click', function () {
-      $('.cs-side_header').removeClass('active');
-    });
+    });    
   }
 
   /*--------------------------------------------------------------

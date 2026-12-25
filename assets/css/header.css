@@ -1,0 +1,261 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@400;500;600&display=swap');
+body {
+    padding-top: 64px;
+}
+ 
+.cn-header {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 1030;
+    background: rgba(8, 8, 8, .85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, .07);
+    font-family: Inter, sans-serif;
+    transition: background .2s
+}
+.cn-header.cn-scrolled {
+    background: rgba(8, 8, 8, .97)
+}
+.cn-nav { 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    gap: 20px;
+    position: relative
+}
+.cs-site_branding img {
+    max-height: 50px;
+}
+.cn-mark {
+    width: 30px;
+    height: 30px;
+    background: var(--primary-color);
+    border-radius: 6px;
+    display: grid;
+    place-items: center;
+    color: #080808;
+    font-size: 12px;
+    font-weight: 800
+}
+.cn-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0
+}
+.cn-links li a {
+    color: #999;
+    font: 400 14px Inter, sans-serif;
+    text-decoration: none;
+    letter-spacing: .01em;
+    transition: color .2s
+}
+.cn-links a:hover,
+.cn-links a:focus-visible {
+    color: #fff;
+}
+.cn-links li.active a {
+    color: var(--primary-color);
+}
+.cn-right {
+    display: flex;
+    align-items: center;
+    gap: 12px
+}
+.cn-status {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #999;
+    border: 1px solid rgba(255, 255, 255, .13);
+    border-radius: 100px;
+    padding: 6px 14px;
+    font-size: 12px;
+    white-space: nowrap
+}
+.cn-status i {
+    width: 6px;
+    height: 6px;
+    background: var(--primary-color);
+    border-radius: 50%;
+    animation: cn-pulse 2s infinite
+}
+@keyframes cn-pulse {
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(0, 230, 118, .4)
+    }
+    50% {
+        box-shadow: 0 0 0 6px rgba(0, 230, 118, 0)
+    }
+}
+.cn-quote {
+    background: var(--primary-color);
+    color: #000 !important;
+    font: 600 13px Inter, sans-serif;
+    padding: 9px 20px;
+    border-radius: 100px;
+    text-decoration: none !important;
+    white-space: nowrap;
+    transition: background .2s, transform .15s
+}
+.cn-quote:hover {
+    background: var(--primary-color);
+    transform: scale(1.04)
+}
+.cn-toggle {
+    display: none;
+    background: none;
+    border: 0;
+    padding: 8px;
+    cursor: pointer;
+    color: white
+}
+.cn-toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: currentColor;
+    margin: 4px 0
+}
+.cn-header a:focus-visible,
+.cn-toggle:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 4px
+}
+@media(max-width:1000px) {
+    .cn-nav {
+        padding: 10px 15px;
+        gap: 10px
+    }
+    .cs-site_branding img {
+        max-height: 40px;
+    }
+    .cn-status {
+        display: none
+    }
+    .cn-toggle {
+        display: block
+    }
+    .cn-links {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        background: #0e0e0e;
+        padding: 20px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        border-bottom: 1px solid #333
+    }
+    .cn-links.cn-open {
+        display: flex
+    }
+    .cn-links a {
+        display: block;
+        padding: 12px 0;
+        font-size: 15px
+    }
+}
+@media(max-width:420px) {
+    .cn-nav {
+        padding-inline: 12px
+    } 
+    .cn-quote {
+        padding: 9px 12px;
+        font-size: 11px
+    }
+    .cn-right {
+        gap: 5px
+    }
+}
+@media(prefers-reduced-motion:reduce) {
+    .cn-header * {
+        animation: none !important;
+        transition: none !important
+    }
+}
+
+.cn-dropdown {
+    position: relative
+}
+.cn-parent {
+    display: flex;
+    align-items: center;
+    gap: 3px
+}
+.cn-drop-toggle {
+    display: grid;
+    place-items: center;
+    border: 0;
+    background: transparent;
+    color: #999;
+    cursor: pointer;
+    padding: 8px 4px
+}
+.cn-drop-toggle:hover,
+.cn-drop-toggle:focus-visible {
+    color: #fff
+}
+.cn-drop-toggle svg {
+    transition: transform .2s
+}
+.cn-drop-toggle[aria-expanded=true] svg {
+    transform: rotate(180deg)
+}
+.cn-submenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 240px;
+    background: #0e0e0e;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 8px;
+    list-style: none;
+    margin: 0;
+    box-shadow: 0 12px 30px #0008
+}
+.cn-submenu[hidden] {
+    display: none !important
+}
+.cn-submenu a {
+    display: block;
+    padding: 9px 12px;
+    border-radius: 5px
+}
+.cn-submenu a:hover {
+    background: #222
+}
+.cn-drop-toggle:focus-visible {
+    outline: 2px solid var(--primary-color);;
+    outline-offset: 2px
+}
+@media(max-width:1000px) {
+    .cn-parent {
+        justify-content: space-between
+    }
+    .cn-drop-toggle {
+        padding: 12px
+    }
+    .cn-submenu {
+        position: static;
+        box-shadow: none;
+        min-width: 0;
+        margin-bottom: 8px
+    }
+    .cn-submenu a {
+        padding: 9px 12px;
+        font-size: 13px
+    }
+    .cn-links {
+        max-height: calc(100dvh - 64px);
+        overflow: auto
+    }
+}
