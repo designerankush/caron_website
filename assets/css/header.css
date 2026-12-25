@@ -118,23 +118,28 @@ body {
     transform: scale(1.04)
 }
 .cn-toggle {
-    display: none;
-    background: none;
-    border: 0;
-    padding: 8px;
+    display: none; 
+    padding: 10px;
     cursor: pointer;
-    color: var(--white-color);
+    color: var(--white-color); 
+    place-items: center;   
+    width: 42px;
+    height: 40px;
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 8px;
+    background: #1b1b1b;
+    color: #ddd; 
 }
 .cn-toggle span {
     display: block;
     width: 20px;
     height: 2px;
     background: currentColor;
-    margin: 4px 0
+    margin: 2px 0
 }
 .cn-header a:focus-visible,
 .cn-toggle:focus-visible {
-    outline: 2px solid var(--primary-color);
+    outline: 1px solid var(--primary-color);
     outline-offset: 4px
 }
 @media(max-width:1000px) {
@@ -148,9 +153,7 @@ body {
     .cn-status {
         display: none
     }
-    .cn-toggle {
-        display: block
-    }
+    .cn-toggle {display: grid;}
     .cn-links {
         display: none;
         position: absolute;
@@ -456,7 +459,7 @@ body {
     padding: 0;
     border: 0;
     border-left: 1px solid var(--cn-drawer-border);
-    border-radius: 24px 0 0 24px;
+    border-radius: 20px 0 0 20px;
     background: var(--cn-drawer-bg);
     color: #f5f5f5;
     font-family: inherit;
@@ -498,7 +501,7 @@ body {
     display: grid; place-items: center;
     flex: 0 0 42px; width: 42px; height: 42px;
     padding: 0; margin: 0;
-    border: 1px solid var(--cn-drawer-border); border-radius: 12px;
+    border: 1px solid var(--cn-drawer-border); border-radius:8px;
     background: #1b1b1b; color: #ddd; cursor: pointer;
 }
 .cn-drawer__close svg { display: block; width: 20px; height: 20px; }
