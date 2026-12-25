@@ -185,7 +185,7 @@
 ======================================== */
 @media (max-width: 980px) {
     .ci-footer {
-        padding: 52px 24px 26px;
+        padding: 52px 0 26px;
     }
     .ci-footer__grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -202,11 +202,11 @@
 ======================================== */
 @media (max-width: 540px) {
     .ci-footer {
-        padding: 42px 20px 24px;
+        padding: 42px 0 24px;
     }
     .ci-footer__grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 30px 22px;
+        gap: 30px 20px;
         padding-bottom: 34px;
     }
     .ci-footer__brand,
