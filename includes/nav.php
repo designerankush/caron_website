@@ -98,11 +98,11 @@ $servicePages = [
 
     <div class="cn-right">
       <span class="cn-status"><i></i>Taking Projects</span>
-      <a class="cn-quote" href="index.php#contact">Get a Quote →</a>
+      <a class="cn-quote" href="#contact">Get a Quote →</a>
       <button class="cn-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="cn-links">
         <span></span><span></span><span></span>
       </button>
     </div>
-    
+
   </nav>
 </header>

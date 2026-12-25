@@ -1142,10 +1142,7 @@
     </div>
   </div> -->
   <!-- End Partner Logo -->
+ 
   <div class="cs-height_50 cs-height_lg_70"></div>
-
-  <?php include 'includes/request-quote.php'; ?>
-
-  <div class="cs-height_50 cs-height_lg_70"></div>
-  
+   
 <?php include 'includes/footer.php'; ?>

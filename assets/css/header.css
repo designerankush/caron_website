@@ -56,10 +56,10 @@ body {
 }
 .cn-links a:hover,
 .cn-links a:focus-visible {
-    color: #fff;
+    color: var(--white-color);
 }
 .cn-links li.active a {
-    color: var(--primary-color);
+    color: var(--white-color);
 }
 .cn-right {
     display: flex;
@@ -69,11 +69,11 @@ body {
 .cn-status {
     display: flex;
     align-items: center;
-    gap: 7px;
+    gap: 10px;
     color: #999;
     border: 1px solid rgba(255, 255, 255, .13);
     border-radius: 100px;
-    padding: 6px 14px;
+    padding: 4px 14px;
     font-size: 12px;
     white-space: nowrap
 }
@@ -95,9 +95,9 @@ body {
 }
 .cn-quote {
     background: var(--primary-color);
-    color: #000 !important;
+    color: var(--black-color)!important;
     font: 600 13px Inter, sans-serif;
-    padding: 9px 20px;
+    padding: 10px 20px;
     border-radius: 100px;
     text-decoration: none !important;
     white-space: nowrap;
@@ -113,7 +113,7 @@ body {
     border: 0;
     padding: 8px;
     cursor: pointer;
-    color: white
+    color: var(--white-color);
 }
 .cn-toggle span {
     display: block;
