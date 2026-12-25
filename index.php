@@ -1,4 +1,5 @@
 <?php include 'includes/header.php'; ?>
+
   <!-- Start Hero -->
   <div class="cs-hero cs-style1 cs-bg cs-fixed_bg cs-shape_wrap_1" id="home">
     <div class="cs-shape_1"></div>
@@ -73,8 +74,7 @@
   <!-- Start FunFact -->
   <section>
     <div class="container">
-      <div class="cs-funfact_wrap cs-type1">
-        <div class="cs-funfact_shape" data-src="assets/img/funfact_shape_bg.svg"></div>
+      <div class="cs-funfact_wrap cs-type1"> 
         <div class="cs-funfact_left">
           <div class="cs-funfact_heading">
             <h2>Streamlining Software Development with Caron Infotech</h2>
@@ -1144,4 +1144,8 @@
   <!-- End Partner Logo -->
   <div class="cs-height_50 cs-height_lg_70"></div>
 
+  <?php include 'includes/request-quote.php'; ?>
+
+  <div class="cs-height_50 cs-height_lg_70"></div>
+  
 <?php include 'includes/footer.php'; ?>

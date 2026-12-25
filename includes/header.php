@@ -87,10 +87,11 @@ $og_image = $og_image ?? 'https://www.caroninfotech.com/assets/img/about/social-
   <link rel="stylesheet" href="assets/css/plugins/slick.css">
   <link rel="stylesheet" href="assets/css/plugins/lightgallery.min.css">
   <link rel="stylesheet" href="assets/css/plugins/animate.css">
-  <link rel="stylesheet" href="assets/css/style.css">
-
+  
   <!-- header css -->
   <link rel="stylesheet" href="assets/css/header.css">
+  <link rel="stylesheet" href="assets/css/request-quote.css?v=1">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
