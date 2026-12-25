@@ -131,7 +131,6 @@ document.addEventListener('DOMContentLoaded', function () {
   // SUCCESS / ERROR MODAL
   // Independent of contact form availability
   // ==========================================
-
   const params = new URLSearchParams(window.location.search);
   const status = params.get('status');
 
@@ -163,9 +162,7 @@ document.addEventListener('DOMContentLoaded', function () {
   card.classList.remove('ci-success', 'ci-error');
 
   if (status === 'success') {
-
     card.classList.add('ci-success');
-
     icon.innerHTML = `
       <svg viewBox="0 0 24 24" fill="none">
         <path
@@ -176,19 +173,13 @@ document.addEventListener('DOMContentLoaded', function () {
           stroke-linejoin="round"
         />
       </svg>`;
-
     title.textContent = 'Message sent';
-
-    text.innerHTML =
-      'Thanks! Your query was sent successfully. Our team will reach out shortly.';
-
-    hint.textContent =
-      'You’ll also receive a copy in your inbox if applicable.';
+    text.innerHTML = 'Thanks! Your query was sent successfully. Our team will reach out shortly.';
+    hint.textContent = 'You’ll also receive a copy in your inbox if applicable.';
 
   } else {
 
     card.classList.add('ci-error');
-
     icon.innerHTML = `
       <svg viewBox="0 0 24 24" fill="none">
         <path
@@ -211,7 +202,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
     hint.textContent =
       'If the issue persists, contact us directly.';
-
   }
 
   // Initialize Bootstrap modal
@@ -221,32 +211,24 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
   modalEl.addEventListener('hidden.bs.modal', () => {
-
     const url = new URL(window.location.href);
-
     url.searchParams.delete('status');
-
     window.history.replaceState(
       null,
       '',
       url.pathname + url.search + url.hash
     );
-
   }, { once: true });
 
   modal.show();
 
   // Automatically close success modal
   if (status === 'success') {
-
     setTimeout(() => {
-
       if (modalEl.classList.contains('show')) {
         modal.hide();
       }
-
     }, 4000);
-
   }
 
 });
