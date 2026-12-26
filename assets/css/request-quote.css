@@ -39,11 +39,12 @@
 
 @media(max-width:900px){
     .ci-quote{padding:64px 24px 76px}.ci-quote__wrap{grid-template-columns:1fr;gap:38px;max-width:670px}.ci-quote h2{font-size:clamp(44px,8vw,66px)}
+    .ci-quote__grid{grid-template-columns:1fr}
 }
-@media(max-width:520px){
+
+@media(max-width:767px){
     .ci-quote{padding:48px 0 60px}
     .ci-quote__card{padding:25px 18px;border-radius:16px}
-    .ci-quote__grid{grid-template-columns:1fr}
     .ci-quote h2{font-size:44px}.ci-quote__lead{font-size:16px}
     .ci-quote__card h3{font-size:22px}.ci-quote__privacy{font-size:10.5px}
     .ci-quote__field textarea{min-height:88px;height:88px;resize:vertical}
