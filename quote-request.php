@@ -1,81 +1,111 @@
 <?php
-// Separate from mail_go.php so existing Contact and Careers forms stay untouched.
-function ci_quote_redirect(string $status): void {
-    header('Location: /index.php?quote_status=' . $status . '#contact', true, 303);
-    exit;
+/**
+ * Caron Infotech — internal quote notification.
+ * Include from quote-request.php after validating $name, $email, $phone,
+ * $budget, $service and $message. Returns the HTML email body.
+ */
+$ciQuoteEsc = static function (string $value): string {
+    return htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+};
+
+$ciName = $ciQuoteEsc($name);
+$ciEmail = $ciQuoteEsc($email);
+$ciPhone = $ciQuoteEsc($phone);
+$ciBudget = $ciQuoteEsc($budget);
+$ciService = $ciQuoteEsc($service);
+$ciMessage = nl2br($ciQuoteEsc($message), false);
+$ciReceived = $ciQuoteEsc((new DateTimeImmutable('now', new DateTimeZone('Asia/Kolkata')))->format('d M Y, h:i A') . ' IST');
+
+$ciReply = $ciQuoteEsc(
+    'mailto:' . str_replace('%40', '@', rawurlencode($email)) .
+    '?subject=' . rawurlencode('Re: Your project enquiry | Caron Infotech')
+);
+$ciPhoneDigits = preg_replace('/[^0-9]/', '', $phone);
+$ciPhoneLink = $ciQuoteEsc('tel:' . (str_starts_with($phone, '+') ? '+' : '') . $ciPhoneDigits);
+
+return <<<HTML
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New quote request | Caron Infotech</title>
+<style>
+@media only screen and (max-width: 520px) {
+  .ci-email-pad { padding-left:20px !important; padding-right:20px !important; }
+  .ci-email-title { font-size:29px !important; line-height:36px !important; }
+  .ci-email-stack { display:block !important; width:100% !important; }
+  .ci-email-gap { display:block !important; height:12px !important; width:100% !important; }
 }
-if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
-    ci_quote_redirect('invalid');
-}
-function ci_quote_value(string $key): string {
-    return is_string($_POST[$key] ?? null) ? trim($_POST[$key]) : '';
-}
-$name = ci_quote_value('full-name');
-$email = ci_quote_value('email');
-$phone = ci_quote_value('number');
-$budget = ci_quote_value('budget');
-$service = ci_quote_value('project');
-$message = ci_quote_value('message');
-$budgets = ['Under $5,000', '$5,000 – $15,000', '$15,000 – $50,000', '$50,000+', 'Not sure yet'];
-$services = ['SaaS / Web Application', 'Mobile App (iOS / Android)', 'AI / ML Solution', 'Blockchain / Web3', 'UI/UX Design', 'Game Development', 'AR / VR', 'Not sure — need advice'];
-if (ci_quote_value('website') !== '' || strlen($name) < 3 || strlen($name) > 400 ||
-    !filter_var($email, FILTER_VALIDATE_EMAIL) || strlen($email) > 254 ||
-    !preg_match('/^[0-9+() .-]{7,25}$/D', $phone) ||
-    strlen(preg_replace('/\D/', '', $phone)) < 7 ||
-    !in_array($budget, $budgets, true) || !in_array($service, $services, true) ||
-    strlen($message) < 10 || strlen($message) > 20000) {
-    ci_quote_redirect('invalid');
-}
-// Lightweight per-session throttle; not a substitute for production edge rate limiting.
-if (!session_start()) {
-    ci_quote_redirect('error');
-}
-$now = time();
-if ($now - (int) ($_SESSION['ci_quote_last_attempt'] ?? 0) < 20) {
-    session_write_close();
-    ci_quote_redirect('wait');
-}
-$_SESSION['ci_quote_last_attempt'] = $now;
-session_write_close();
-try {
-    require __DIR__ . '/bootstrap.php';
-    require __DIR__ . '/vendor/autoload.php';
-    $mail = new \PHPMailer\PHPMailer\PHPMailer(true);
-    $mail->isSMTP();
-    $mail->Host = (string) ci_config('mail.host');
-    $mail->Port = (int) ci_config('mail.port', 465);
-    $mail->SMTPAuth = true;
-    $mail->Username = (string) ci_config('mail.username');
-    $mail->Password = (string) ci_config('mail.password');
-    $mail->SMTPSecure = ci_config('mail.encryption', 'ssl') === 'ssl'
-        ? \PHPMailer\PHPMailer\PHPMailer::ENCRYPTION_SMTPS
-        : \PHPMailer\PHPMailer\PHPMailer::ENCRYPTION_STARTTLS;
-    $mail->SMTPDebug = 0;
-    $mail->Timeout = 20;
-    $mail->CharSet = 'UTF-8';
-    $from = (string) ci_config('mail.from_email');
-    $mail->setFrom($from, (string) ci_config('mail.from_name', 'Caron Infotech'));
-    $mail->addAddress((string) ci_config('mail.to_email', $from), (string) ci_config('mail.to_name', 'Caron Infotech'));
-    $mail->addReplyTo($email, $name);
-    $mail->Subject = 'New website quote request';
-    $fields = ['Full name' => $name, 'Email' => $email, 'Phone / WhatsApp' => $phone, 'Budget range' => $budget, 'Service needed' => $service, 'Project details' => $message];
-    $escape = static fn(string $value): string => htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
-    $html = '<h2>New quote request — Caron Infotech</h2><table cellpadding="8" cellspacing="0" border="1" style="border-collapse:collapse">';
-    $plain = "New quote request — Caron Infotech\n\n";
-    foreach ($fields as $label => $value) {
-        $html .= '<tr><th align="left">' . $escape($label) . '</th><td>' . nl2br($escape($value)) . '</td></tr>';
-        $plain .= $label . ': ' . $value . "\n";
-    }
-    $mail->isHTML(true);
-    $mail->Body = $html . '</table>';
-    $mail->AltBody = $plain;
-    if (!$mail->send()) {
-        throw new \RuntimeException('SMTP submission failed');
-    }
-    error_log('Caron quote: SMTP accepted; transaction ID: ' . preg_replace('/[^a-zA-Z0-9._-]/', '', (string) $mail->getSMTPInstance()->getLastTransactionID()));
-    ci_quote_redirect('sent');
-} catch (\Throwable $e) {
-    // Do not log SMTP credentials or customer content.
-    error_log('Caron quote: mail submission failed (' . get_class($e) . ')');
-    ci_quote_redirect('error');
-}
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#edf0f2;color:#1c292e;font-family:Arial,Helvetica,sans-serif;-webkit-text-size-adjust:100%;">
+  <div style="display:none;max-height:0;max-width:0;overflow:hidden;opacity:0;font-size:1px;line-height:1px;mso-hide:all;">A new project enquiry from {$ciName}. Review the details and reply to the client.</div>
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#edf0f2" style="width:100%;background-color:#edf0f2;">
+    <tr><td align="center" style="padding:28px 12px;">
+      <!--[if mso]><table role="presentation" width="640" cellspacing="0" cellpadding="0" border="0"><tr><td><![endif]-->
+      <table role="presentation" width="640" cellspacing="0" cellpadding="0" border="0" style="width:100%;max-width:640px;background-color:#ffffff;border:1px solid #dfe5e8;border-radius:14px;">
+        <tr><td bgcolor="#0c1519" class="ci-email-pad" style="padding:24px 32px;background-color:#0c1519;border-radius:13px 13px 0 0;">
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tr>
+              <td valign="middle" style="font-size:24px;line-height:28px;font-weight:bold;letter-spacing:-0.8px;color:#ffffff;">caron<span style="color:#05abc3;">.</span><span style="font-size:11px;letter-spacing:1.4px;color:#a4b8bf;font-weight:normal;">&nbsp;INFOTECH</span></td>
+              <td align="right" valign="middle" style="font-size:11px;line-height:16px;color:#a4b8bf;">WEBSITE<br>ENQUIRY</td>
+            </tr>
+          </table>
+        </td></tr>
+        <tr><td height="4" bgcolor="#05abc3" style="height:4px;font-size:1px;line-height:4px;background-color:#05abc3;">&nbsp;</td></tr>
+        <tr><td class="ci-email-pad" style="padding:30px 32px 24px;">
+          <div style="font-weight:bold;font-size:11px;line-height:16px;letter-spacing:1.2px;color:#08778a;text-transform:uppercase;">New project enquiry</div>
+          <h1 class="ci-email-title" style="font-size:34px;line-height:40px;letter-spacing:-1px;margin:8px 0 10px;color:#14262d;">New quote request</h1>
+          <p style="font-size:15px;line-height:23px;margin:0;color:#52636a;">A potential client has requested a quote through the Caron Infotech website.</p>
+          <p style="font-size:12px;line-height:18px;margin:14px 0 0;color:#65777f;">Received: {$ciReceived}</p>
+        </td></tr>
+        <tr><td class="ci-email-pad" style="padding:0 32px 25px;">
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;">
+            <tr>
+              <td class="ci-email-stack" width="50%" valign="top" bgcolor="#e8f7f9" style="background-color:#e8f7f9;border:1px solid #c7e8ed;border-radius:10px;padding:16px 15px;">
+                <div style="font-size:11px;line-height:17px;letter-spacing:.6px;font-weight:bold;text-transform:uppercase;color:#08778a;">Estimated budget</div>
+                <div style="margin-top:7px;font-size:20px;line-height:27px;font-weight:bold;color:#15333c;word-break:break-word;">{$ciBudget}</div>
+              </td>
+              <td class="ci-email-gap" width="12" style="width:12px;font-size:1px;">&nbsp;</td>
+              <td class="ci-email-stack" width="50%" valign="top" bgcolor="#f3f5f6" style="background-color:#f3f5f6;border:1px solid #dfe6e9;border-radius:10px;padding:16px 15px;">
+                <div style="font-size:11px;line-height:17px;letter-spacing:.6px;font-weight:bold;text-transform:uppercase;color:#52636a;">Service required</div>
+                <div style="margin-top:7px;font-size:17px;line-height:25px;font-weight:bold;color:#15333c;word-break:break-word;">{$ciService}</div>
+              </td>
+            </tr>
+          </table>
+        </td></tr>
+        <tr><td class="ci-email-pad" style="padding:0 32px 25px;">
+          <h2 style="font-size:18px;line-height:25px;margin:0 0 12px;color:#14262d;">Client details</h2>
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;border:1px solid #dfe6e9;border-radius:10px;">
+            <tr><td width="31%" valign="top" style="padding:13px 15px;font-size:12px;line-height:19px;color:#65777f;border-bottom:1px solid #e7ecee;">Full name</td><td style="padding:13px 15px;font-size:14px;line-height:21px;color:#14262d;border-bottom:1px solid #e7ecee;word-break:break-word;font-weight:bold;">{$ciName}</td></tr>
+            <tr><td width="31%" valign="top" style="padding:13px 15px;font-size:12px;line-height:19px;color:#65777f;border-bottom:1px solid #e7ecee;">Email address</td><td style="padding:13px 15px;font-size:14px;line-height:21px;border-bottom:1px solid #e7ecee;word-break:break-word;"><a href="{$ciReply}" style="color:#08778a;text-decoration:underline;">{$ciEmail}</a></td></tr>
+            <tr><td width="31%" valign="top" style="padding:13px 15px;font-size:12px;line-height:19px;color:#65777f;">Phone / WhatsApp</td><td style="padding:13px 15px;font-size:14px;line-height:21px;word-break:break-word;"><a href="{$ciPhoneLink}" style="color:#08778a;text-decoration:underline;">{$ciPhone}</a></td></tr>
+          </table>
+        </td></tr>
+        <tr><td class="ci-email-pad" style="padding:0 32px 28px;">
+          <h2 style="font-size:18px;line-height:25px;margin:0 0 12px;color:#14262d;">Project details</h2>
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f5f7f8" style="width:100%;background-color:#f5f7f8;border-radius:8px;">
+            <tr><td style="padding:17px 18px;border-left:3px solid #05abc3;font-size:14px;line-height:23px;color:#344950;word-break:break-word;overflow-wrap:anywhere;">{$ciMessage}</td></tr>
+          </table>
+        </td></tr>
+        <tr><td class="ci-email-pad" style="padding:0 32px 32px;">
+          <table role="presentation" border="0" cellpadding="0" cellspacing="0">
+            <tr><td bgcolor="#05abc3" style="background-color:#05abc3;border-radius:8px;">
+              <a href="{$ciReply}" style="display:inline-block;border:1px solid #05abc3;border-radius:8px;padding:13px 23px;color:#08171d;font-size:14px;line-height:22px;font-weight:bold;text-decoration:none;">Reply to client &nbsp;&rarr;</a>
+            </td></tr>
+          </table>
+          <p style="margin:12px 0 0;font-size:12px;line-height:18px;color:#65777f;">You can also reply directly to this notification.</p>
+        </td></tr>
+        <tr><td bgcolor="#f3f5f6" class="ci-email-pad" style="background-color:#f3f5f6;border-top:1px solid #dfe6e9;padding:20px 32px;border-radius:0 0 13px 13px;">
+          <div style="font-size:13px;line-height:20px;font-weight:bold;color:#14262d;">Caron Infotech</div>
+          <div style="font-size:12px;line-height:20px;color:#65777f;">Automated notification from your website's quote form.</div>
+          <a href="https://caroninfotech.com/" style="font-size:12px;line-height:20px;color:#08778a;text-decoration:underline;">caroninfotech.com</a>
+        </td></tr>
+      </table>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </td></tr>
+  </table>
+</body>
+</html>
+HTML;
