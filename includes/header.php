@@ -105,6 +105,10 @@ $og_image = $og_image ?? 'https://www.caroninfotech.com/assets/img/about/social-
     <link rel="stylesheet" href="assets/css/home.css">
   <?php endif; ?>
 
+  <?php if (!empty($ciContactPage)): ?>
+    <link rel="stylesheet" href="/assets/css/contact-us.css">
+  <?php endif; ?>
+
 </head>
 
 <body>

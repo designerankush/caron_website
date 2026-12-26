@@ -1,144 +1,95 @@
-<?php include 'includes/header.php'; ?>
+<?php
+  $ciContactPage = true;
+  $page_title = 'Contact Us | Caron Infotech';
+  $meta_description = 'Have a software, web, mobile or AI project in mind? Contact Caron Infotech to discuss your requirements.';
+  include 'includes/header.php';
+?>
+<main class="ci-contact" id="ci-contact-page">
+  <div class="ci-contact__ambient" aria-hidden="true"></div>
+  <div class="container">
+    <nav class="ci-contact__breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m9 18 6-6-6-6"/></svg>
+      <span aria-current="page">Contact</span>
+    </nav>
 
-<!-- Start Hero -->
-<div class="cs-page_heading cs-style1 cs-center text-center cs-bg" data-src="assets/img/contact_hero_bg.jpeg">
-    <div class="container">
-        <div class="cs-page_heading_in">
-            <h1 class="cs-page_title cs-font_50 cs-white_color">Contact Us</h1>
-            <ol class="breadcrumb text-uppercase">
-                <li class="breadcrumb-item"><a href="index.php">Home</a></li>
-                <li class="breadcrumb-item active">Contact</li>
-            </ol>
+    <div class="ci-contact__layout">
+      <section class="ci-contact__intro" aria-labelledby="ci-contact-heading">
+        <span class="ci-contact__eyebrow"><span aria-hidden="true"></span> Let's connect</span>
+        <h1 id="ci-contact-heading">Great ideas start with<br class="ci-contact__desktop-break"> a <em>conversation.</em></h1>
+        <p class="ci-contact__lead">Have a new project, a technical challenge, or an idea you want to bring to life? Tell us what you're building. We'll help you find the right solution.</p>
+        <div class="ci-contact__details">
+          <a class="ci-contact__detail" href="mailto:manish@caroninfotech.com">
+            <span class="ci-contact__icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span>
+            <span><small>Email us</small><strong>manish@caroninfotech.com</strong></span>
+            <svg class="ci-contact__detail-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+          <a class="ci-contact__detail" href="tel:+919872612298">
+            <span class="ci-contact__icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2c0 8.8 7.2 16 16 16a2 2 0 0 0 2-2v-3l-5-2-2 2a14 14 0 0 1-6-6l2-2-2-5Z"/></svg></span>
+            <span><small>Give us a call</small><strong>+91 98726 12298</strong></span>
+            <svg class="ci-contact__detail-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+          <a class="ci-contact__detail" href="https://www.google.com/maps/search/?api=1&amp;query=Jubilee+Walk+Sector+70+SAS+Nagar+Punjab+India" target="_blank" rel="noopener noreferrer">
+            <span class="ci-contact__icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+            <span><small>Visit our office</small><strong>#538, 5th Floor, Jubilee Walk</strong><span class="ci-contact__address">Sector 70, SAS Nagar, Punjab, India 160071</span></span>
+            <svg class="ci-contact__detail-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
         </div>
+        <div class="ci-contact__careers">
+          <span>Looking to join our team?</span>
+          <a href="mailto:hr@caroninfotech.com">hr@caroninfotech.com <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="ci-contact__card" aria-labelledby="ci-contact-form-title">
+        <div class="ci-contact__card-top">
+          <h2 id="ci-contact-form-title">Tell us about your project.</h2>
+          <p>Share a few details and let's discuss the next step.</p>
+        </div>
+        <form class="ci-contact__form" id="ci-contact-form" action="/mail_go.php" method="POST">
+          <div class="ci-contact__field">
+            <label for="ci-contact-name">Full name <span>*</span></label>
+            <input id="ci-contact-name" name="full-name" type="text" placeholder="John Smith" autocomplete="name" required minlength="3" maxlength="120">
+          </div>
+          <div class="ci-contact__field">
+            <label for="ci-contact-email">Work email <span>*</span></label>
+            <input id="ci-contact-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required maxlength="254">
+          </div>
+          <div class="ci-contact__field">
+            <label for="ci-contact-phone">Phone / WhatsApp <span>*</span></label>
+            <input id="ci-contact-phone" name="number" type="tel" placeholder="+91 98765 00000" autocomplete="tel" required minlength="10" maxlength="15" pattern="[0-9+\- ]{10,15}" title="Enter 10–15 characters using digits, spaces, + or hyphen.">
+          </div>
+          <div class="ci-contact__field">
+            <label for="ci-contact-service">I'm interested in <span>*</span></label>
+            <select id="ci-contact-service" name="project" required>
+              <option value="" selected disabled>Select a service</option>
+              <option value="Mobile Development">Mobile Development</option>
+              <option value="Web Development">Web Development</option>
+              <option value="Game Development">Game Development</option>
+              <option value="E-commerce">E-commerce</option>
+              <option value="Digital Marketing">Digital Marketing</option>
+              <option value="Others">AI / Other Solutions</option>
+            </select>
+          </div>
+          <div class="ci-contact__field ci-contact__field--wide">
+            <label for="ci-contact-message">Project details <span>*</span></label>
+            <textarea id="ci-contact-message" name="message" rows="5" minlength="10" maxlength="4000" required placeholder="Tell us about your idea, goals, timeline and requirements…"></textarea>
+          </div>
+          <div class="ci-contact__field--wide">
+            <button type="submit" class="ci-contact__submit">
+              <span data-contact-label>Send my message</span>
+              <svg class="ci-contact__send-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+              <span class="ci-contact__spinner" aria-hidden="true"></span>
+            </button>
+            <div id="ci-contact-status" class="ci-contact__status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+            <p class="ci-contact__privacy"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></svg> Your details are used to respond to your enquiry.</p>
+          </div>
+        </form>
+      </section>
     </div>
-</div>
-<!-- End Hero -->
+  </div>
+</main>
 
-<div class="cs-height_150 cs-height_lg_80"></div>
-<div class="container">
-    <div class="row">
-        <div class="col-lg-6">
-            <div class="cs-section_heading cs-style1">
-                <h3 class="cs-section_subtitle">Getting Touch</h3>
-                <h2 class="cs-section_title">Do you have a project <br>in your mind?</h2>
-            </div>
-            <div class="cs-height_55 cs-height_lg_30"></div>
-            <ul class="cs-contact_info cs-style1 cs-mp0">
-                <li>
-                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path
-                            d="M17 12.5C15.75 12.5 14.55 12.3 13.43 11.93C13.08 11.82 12.69 11.9 12.41 12.17L10.21 14.37C7.38 12.93 5.06 10.62 3.62 7.79L5.82 5.58C6.1 5.31 6.18 4.92 6.07 4.57C5.7 3.45 5.5 2.25 5.5 1C5.5 0.45 5.05 0 4.5 0H1C0.45 0 0 0.45 0 1C0 10.39 7.61 18 17 18C17.55 18 18 17.55 18 17V13.5C18 12.95 17.55 12.5 17 12.5ZM9 0V10L12 7H18V0H9Z"
-                            fill="#05abc3"></path>
-                    </svg>
-                    <span>+91 9872612298</span>
-                </li>
-                <li>
-                    <svg width="20" height="18" viewBox="0 0 20 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path
-                            d="M20 6.98V16C20 17.1 19.1 18 18 18H2C0.9 18 0 17.1 0 16V4C0 2.9 0.9 2 2 2H12.1C12.04 2.32 12 2.66 12 3C12 4.48 12.65 5.79 13.67 6.71L10 9L2 4V6L10 11L15.3 7.68C15.84 7.88 16.4 8 17 8C18.13 8 19.16 7.61 20 6.98ZM14 3C14 4.66 15.34 6 17 6C18.66 6 20 4.66 20 3C20 1.34 18.66 0 17 0C15.34 0 14 1.34 14 3Z"
-                            fill="#05abc3"></path>
-                    </svg>
-                    <a class="text-white" href="mailto:manish@caroninfotech.com">manish@caroninfotech.com</a><br />
-                    <a class="text-white" href="mailto:hr@caroninfotech.com">hr@caroninfotech.com</a>
-                </li>
-                <li>
-                    <svg width="14" height="20" viewBox="0 0 14 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path
-                            d="M7 0C3.13 0 0 3.13 0 7C0 12.25 7 20 7 20C7 20 14 12.25 14 7C14 3.13 10.87 0 7 0ZM7 9.5C5.62 9.5 4.5 8.38 4.5 7C4.5 5.62 5.62 4.5 7 4.5C8.38 4.5 9.5 5.62 9.5 7C9.5 8.38 8.38 9.5 7 9.5Z"
-                            fill="#05abc3"></path>
-                    </svg>
-                    <span>Jubilee Walk, Sector 70,
-                        <br>SAS Nagar, Punjab, India,
-                        <br>160071</span>
-                </li>
-            </ul>
-            <div class="cs-height_0 cs-height_lg_50"></div>
-        </div>
-
-        <div class="col-lg-6">
-
-            <form id="cs-form" action="mail_go.php" method="POST" class="row g-3" novalidate>
-
-                <div class="col-sm-6">
-                    <label class="cs-primary_color">Full Name <sup>*</sup></label>
-                    <input type="text" class="cs-form_field form-control" name="full-name" required minlength="3">
-                    <div class="invalid-feedback">Full name is required (min 3 characters).</div>
-                </div>
-
-                <div class="col-sm-6">
-                    <label class="cs-primary_color">Email <sup>*</sup></label>
-                    <input type="email" class="cs-form_field form-control" name="email" required>
-                    <div class="invalid-feedback">Valid email is required.</div>
-                </div>
-
-                <!-- Project Type -->
-                <div class="col-sm-6">
-                    <label class="cs-primary_color">Project Type <sup>*</sup></label>
-                    <select class="cs-form_field form-control" name="project" required>
-                        <option value="">-- Select Project Type --</option>
-                        <option value="Mobile Development">Mobile Development</option>
-                        <option value="Web Development">Web Development</option>
-                        <option value="Game Development">Game Development</option>
-                        <option value="E-commerce">E-commerce</option>
-                        <option value="Digital Marketing">Digital Marketing</option>
-                        <option value="Others">Others</option>
-                    </select>
-                    <div class="invalid-feedback">Please select a project type.</div>
-                </div>
-
-                <div class="col-sm-6">
-                    <label class="cs-primary_color">Mobile <sup>*</sup></label>
-                    <input type="tel" id="cs-mobile" class="cs-form_field form-control" name="number" required
-                        inputmode="tel" maxlength="15" pattern="[0-9\+\- ]{10,15}" placeholder="+91XXXXXXXXXX">
-                    <div class="invalid-feedback"> Enter a valid mobile number.</div>
-                </div>
-
-                <div class="col-12">
-                    <label class="cs-primary_color">Write Project Details <sup>*</sup></label>
-                    <textarea name="message" class="cs-form_field form-control" rows="7" required
-                        minlength="10"></textarea>
-                    <div class="invalid-feedback">Message must be at least 10 characters.</div>
-                </div>
-
-                <div class="col-12">
-                    <button class="cs-btn cs-style1" type="submit" id="cs-submit-btn">
-                        <span>Send Message</span>
-                        <svg width="26" height="12" viewBox="0 0 26 12" fill="none" aria-hidden="true">
-                            <path d="M1 6H24M19 1L24 6L19 11" stroke="currentColor" stroke-width="1.5"
-                                stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-                    </button>
-                </div>
-            </form>
-
-        </div>
-    </div>
-</div>
-
-<!-- Success/Error Modal (Bootstrap 5) -->
-<div class="modal fade ci-modal" id="statusModal" tabindex="-1" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-        <div class="modal-content" id="statusModalCard">
-            <div class="modal-header align-items-center">
-                <span class="ci-status-icon me-2" id="statusIcon" aria-hidden="true"></span>
-                <h5 class="modal-title mb-0" id="statusTitle">Message Status</h5>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-
-            <div class="modal-body">
-                <p class="mb-0" id="statusText"></p>
-            </div>
-
-            <div class="modal-footer justify-content-between">
-                <small class="text-muted" id="statusHint"></small>
-                <div class="d-flex gap-2">
-                    <button type="button" class="btn btn-primary btn-sm" data-bs-dismiss="modal">Close</button>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-<div class="cs-height_100 cs-height_lg_80"></div>
+<script src="assets/js/contact-us.js?v=1" defer></script>
 
 <?php include 'includes/footer.php'; ?>
