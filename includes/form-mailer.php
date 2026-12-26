@@ -34,7 +34,7 @@ function ci_form_turnstile(string $action): bool {
     if ($token === '' || strlen($token) > 2048) return false;
 
     // Reuse the server's existing private secret; do not put it in public files.
-    $path = '/var/www/caron-private/turnstile.php';
+    $path = '/etc/caroninfotech/turnstile.php';
     $secret = '';
     if (is_readable($path)) {
         $settings = require $path;
