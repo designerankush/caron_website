@@ -328,7 +328,7 @@
     <!-- .cs-slider -->
   </section>
   <!-- End Latest Project -->
-  <div class="cs-height_150 cs-height_lg_80"></div>
+  <div class="cs-height_100 cs-height_lg_80"></div>
 
   <section>
 
