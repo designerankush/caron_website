@@ -250,7 +250,7 @@
     submitting = value;
     button.disabled = value;
     button.setAttribute("aria-busy", String(value));
-    label.textContent = value ? "Sending your message…" : "Send my message";
+    label.textContent = value ? "Sending your message…" : "Send message";
   }
 
   // Handle existing PHP redirect status

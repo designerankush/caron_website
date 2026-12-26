@@ -78,7 +78,7 @@
           </div>
           <div class="ci-contact__field--wide">
             <button type="submit" class="ci-contact__submit">
-              <span data-contact-label>Send my message</span>
+              <span data-contact-label>Send message</span>
               <svg class="ci-contact__send-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
               <span class="ci-contact__spinner" aria-hidden="true"></span>
             </button>
@@ -277,7 +277,7 @@
 
               </div> 
           </div> 
-          
+
           <!-- Sticky Left Column -->
           <div class="ci-planning__left">
               <span class="ci-planning__subtitle">

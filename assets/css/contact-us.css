@@ -548,7 +548,6 @@
 }
 
 @media(prefers-reduced-motion:reduce) {
-
   .ci-contact *,
   .ci-contact *::before,
   .ci-contact *::after {
@@ -557,18 +556,17 @@
   }
 }
 
-
 /*  */
 /* ==========================================
    Contact - Project Planning Guide
 ========================================== */
-
 .ci-planning {
   --ci-sticky-top: 110px;
   position: relative;
   padding: 100px 0;
   background: #0b0b0b;
   border-top: 1px solid rgba(255, 255, 255, 0.07);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
 }
 
 .ci-planning__container {
