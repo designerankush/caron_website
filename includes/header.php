@@ -83,7 +83,7 @@ $og_image = $og_image ?? 'https://www.caroninfotech.com/assets/img/about/social-
   <meta name="msapplication-TileImage" content="assets/img/favicons/mstile-150x150.png">
   <meta name="theme-color" content="#1a2333">
   <meta name="msapplication-TileColor" content="#0A1018">
-  
+
   <link rel="stylesheet" href="assets/css/plugins/bootstrap.min.css">
   <link rel="stylesheet" href="assets/css/plugins/fontawesome.min.css">
   <link rel="stylesheet" href="assets/css/plugins/slick.css">
