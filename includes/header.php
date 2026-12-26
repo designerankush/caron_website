@@ -50,7 +50,7 @@ $og_image = $og_image ?? 'https://www.caroninfotech.com/assets/img/about/social-
 
   <meta charset="utf-8">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   
   <title><?= htmlspecialchars($page_title) ?></title>
   <meta name="description" content="<?= htmlspecialchars($meta_description) ?>">
@@ -87,6 +87,11 @@ $og_image = $og_image ?? 'https://www.caroninfotech.com/assets/img/about/social-
   <link rel="stylesheet" href="assets/css/plugins/slick.css">
   <link rel="stylesheet" href="assets/css/plugins/lightgallery.min.css">
   <link rel="stylesheet" href="assets/css/plugins/animate.css">
+
+  <!-- PWD -->
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#080808"> 
+  <link rel="apple-touch-icon" href="assets/img/favicons/android-chrome-192x192.png">
   
   <!-- header css -->
   <link rel="stylesheet" href="assets/css/request-quote.css">
