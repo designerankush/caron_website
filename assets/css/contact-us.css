@@ -820,15 +820,3 @@
     transition: none !important;
   }
 }
-
-/* Cloudflare CAPTCHA */
-#ci-contact-captcha {
-  width: 100%;
-  max-width: 100%;
-  margin: 0;
-} 
-.cf-turnstile {
-  display: flex;
-  justify-content: flex-start;
-  align-items: center;
-}
