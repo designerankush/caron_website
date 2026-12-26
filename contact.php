@@ -1,4 +1,5 @@
 <?php
+  $loadTurnstile = true;
   $ciContactPage = true;
   $page_title = 'Contact Us | Caron Infotech';
   $meta_description = 'Have a software, web, mobile or AI project in mind? Contact Caron Infotech to discuss your requirements.';
@@ -313,9 +314,5 @@
       </div> 
     </div> 
 </section>
-
-<!-- Cloudflare Turnstile -->
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-<script src="assets/js/contact-us.js" defer></script>
 
 <?php include 'includes/footer.php'; ?>

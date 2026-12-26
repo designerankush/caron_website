@@ -1,15 +1,14 @@
 <?php
   $isHomePage = true;
+  $loadTurnstile = true;
   include 'includes/header.php';
 ?>
-
 
 <!-- Hero Section -->
 <?php include 'includes/home-hero.php'; ?>
 
 <!-- Marque -->
 <?php include 'includes/home/services-marquee.php'; ?>
-
 
   <!-- Start Service Section -->
   <section id="service">
@@ -417,49 +416,6 @@
         </div>
       </div>
     </div>
-
-    <!-- <div class="work-case-study" style="background-color: #031d2e">
-      <div class="container">
-        <div class="row gx-2 gx-md-5 align-items-center case-study">
-          <div class="col-md-5 col-xl-4 showcase_card_info my-4">
-            <small class="mb-2 d-block text-small">Case Study</small>
-            <h3 class="h3 mb-2">Pizza Hut App</h3>
-            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
-            <ul class="list-unstyled row gx-2 app_info">
-              <li class="col-md-6">
-                <span>Downloads</span>
-                <h6 class="h6">1K+</h6>
-              </li>
-              <li class="col-md-6">
-                <span>Platforms</span>
-                <h6 class="h6">Android</h6>
-              </li>
-              <li class="col-md-6">
-                <span>Rating</span>
-                <h6 class="h6">4.2/5</h6>
-              </li>
-              <li class="col-md-6">
-                <span>Technology</span>
-                <h6 class="h6">Swift, Node</h6>
-              </li>
-            </ul>
-
-            <a class="btn btn-outline-white" href="#" tabindex="0"> View Case Study <svg
-                xmlns="http://www.w3.org/2000/svg" width="24.231" height="11.738" viewBox="0 0 24.231 11.738">
-                <path id="Path_1487529" data-name="Path 1487529"
-                  d="M542.348,1353.029H522.873c-.142,0-.284.006-.426,0a.944.944,0,0,1-.019-1.888c.141-.01.284,0,.425,0h19.6c-.171-.184-.27-.3-.376-.4-.949-.946-1.9-1.887-2.846-2.839a.957.957,0,0,1-.066-1.391.936.936,0,0,1,1.388.044q2.423,2.392,4.829,4.8a.927.927,0,0,1,.014,1.456q-2.42,2.429-4.862,4.835a.927.927,0,0,1-1.354.039.951.951,0,0,1,.039-1.39q1.4-1.412,2.815-2.8a3.557,3.557,0,0,1,.415-.307Z"
-                  transform="translate(-521.511 -1346.214)" fill="#000"></path>
-              </svg> </a>
-          </div>
-          <div class="col-md-7 col-xl-8 case_study_thumb">
-            <figure class="mb-0 w-100">
-              <img src="https://appinventiv.com/wp-content/themes/twentynineteen-child/new-images/showcase-adidas.webp"
-                alt="" width="400" height="400" class="w-100" />
-            </figure>
-          </div>
-        </div>
-      </div>
-    </div> -->
 
     <div class="work-case-study" style="background-color: rgb(20 45 47)">
       <div class="container">

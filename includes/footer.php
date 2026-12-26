@@ -123,12 +123,19 @@ if ('serviceWorker' in navigator) {
   <script src="assets/js/main.js"></script>
   <!-- <script src="assets/js/contact.js?v=2.0"></script> -->
   <!-- <script src="assets/js/quote-popup.js"></script> -->
-  <script src="assets/js/request-quote.js"></script>
 
   <!-- Header Script -->
   <script src="assets/js/header.js" defer></script>
   <script src="assets/js/client-reviews.js" defer></script>
   <script src="assets/js/mobile-bottom-nav.js" defer></script>
+
+  <!-- Cloudflare Turnstile -->
+  <?php if (!empty($loadTurnstile)): ?>
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <?php endif; ?>
+
+  <script src="assets/js/contact-us.js" defer></script>
+  <script src="assets/js/request-quote.js"></script>
 </body>
 
 </html>
