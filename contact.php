@@ -96,54 +96,6 @@
     <div class="container">
       <div class="ci-planning__container">
 
-          <!-- Sticky Left Column -->
-          <div class="ci-planning__left">
-
-              <span class="ci-planning__subtitle">
-                  Plan Your Project
-              </span>
-
-              <h2>
-                  Great products begin with
-                  <em>the right questions.</em>
-              </h2>
-
-              <p class="ci-planning__intro">
-                  You don't need a complete technical specification
-                  to get started. A clear understanding of your
-                  business objectives helps us identify the right
-                  solution, technology and development strategy.
-              </p>
-
-              <div class="ci-planning__note">
-
-                  <h3>Not sure where to begin?</h3>
-
-                  <p>
-                      Start with the problem you want to solve.
-                      Technical decisions can follow.
-                  </p>
-
-                  <a href="#ci-contact-form"
-                    class="ci-planning__link">
-                      Discuss your idea
-
-                      <svg width="20" height="20"
-                          viewBox="0 0 24 24"
-                          fill="none"
-                          stroke="currentColor"
-                          stroke-width="1.7"
-                          stroke-linecap="round"
-                          stroke-linejoin="round">
-                          <path d="M5 12h14m-6-6 6 6-6 6"/>
-                      </svg>
-
-                  </a>
-
-              </div>
-
-          </div>
-
           <!-- Scrolling Right Column -->
           <div class="ci-planning__right">
 
@@ -325,6 +277,54 @@
 
               </div> 
           </div> 
+          
+          <!-- Sticky Left Column -->
+          <div class="ci-planning__left">
+              <span class="ci-planning__subtitle">
+                  Plan Your Project
+              </span>
+
+              <h2>
+                  Great products begin with
+                  <em>the right questions.</em>
+              </h2>
+
+              <p class="ci-planning__intro">
+                  You don't need a complete technical specification
+                  to get started. A clear understanding of your
+                  business objectives helps us identify the right
+                  solution, technology and development strategy.
+              </p>
+
+              <div class="ci-planning__note">
+
+                  <h3>Not sure where to begin?</h3>
+
+                  <p>
+                      Start with the problem you want to solve.
+                      Technical decisions can follow.
+                  </p>
+
+                  <a href="#ci-contact-form"
+                    class="ci-planning__link">
+                      Discuss your idea
+
+                      <svg width="20" height="20"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.7"
+                          stroke-linecap="round"
+                          stroke-linejoin="round">
+                          <path d="M5 12h14m-6-6 6 6-6 6"/>
+                      </svg>
+
+                  </a>
+
+              </div>
+
+          </div>
+ 
       </div> 
     </div> 
 </section>
