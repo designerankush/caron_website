@@ -97,7 +97,7 @@
         <div class="cs-cta_in">
           <h2 class="cs-cta_title cs-semi_bold cs-m0"> Let’s brainstorm the<br>  next big thing together!! </h2>
           <div class="cs-height_70 cs-height_lg_30"></div>
-          <a href="contacts.php" class="cs-text_btn">
+          <a href="contact.php" class="cs-text_btn">
             <span>Consult now</span>
             <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path

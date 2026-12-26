@@ -27,7 +27,7 @@ return [
     'desc'  => 'Get answers to common questions about Caron Infotech’s development process, timelines, pricing, and satisfaction guarantees. Learn how we deliver quality solutions.',
     'focus' => 'Software Development FAQs',
   ],
-  'contacts.php' => [
+  'contact.php' => [
     'title' => 'Get in Touch for Digital Solutions | Contact Caron Infotech',
     'desc'  => "Reach out to Caron Infotech for expert web, mobile, AI, and software development services. Let's discuss how we can bring your digital ideas to life.",
     'focus' => 'Contact Software Development Company',
