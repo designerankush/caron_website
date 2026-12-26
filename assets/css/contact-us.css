@@ -481,7 +481,7 @@
 }
 
 /* ==========================================
-   Contact - Project Planning Guide
+  Contact - Project Planning Guide
 ========================================== */
 .ci-planning {
   --ci-sticky-top: 110px;
@@ -707,4 +707,17 @@
   .ci-planning * {
     transition: none !important;
   }
+}
+
+.ci-contact__form input:disabled,
+.ci-contact__form select:disabled,
+.ci-contact__form textarea:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.ci-contact__form[aria-busy="true"] {
+  cursor: progress;
+}
+.ci-contact__submit:disabled {
+  cursor: not-allowed;
 }

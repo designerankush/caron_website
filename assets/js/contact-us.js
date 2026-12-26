@@ -88,11 +88,22 @@
     }
 
     event.preventDefault();
-
     clearTimeout(statusTimer);
-
     status.hidden = true;
+    // Capture form data before disabling fields
+    const formData = new FormData(form);
 
+    // Select currently enabled fields
+    const fields = Array.from(
+        form.querySelectorAll("input, select, textarea")
+    ).filter(field => !field.disabled && field.type !== "hidden");
+
+    // Disable all editable fields
+    fields.forEach(field => {
+        field.disabled = true;
+    });
+
+    form.setAttribute("aria-busy", "true");
     busy(true);
 
     const controller =
@@ -118,7 +129,7 @@
       const response = await fetch(form.action, {
         method: "POST",
 
-        body: new URLSearchParams(new FormData(form)),
+        body: new URLSearchParams(formData),
 
         credentials: "same-origin",
         redirect: "follow",
@@ -192,15 +203,28 @@
         "We could not confirm your submission. Your message may have reached us. Please contact us directly before retrying."
       );
     } finally {
-      if (timeout !== null) {
-        clearTimeout(timeout);
-      }
 
-      busy(false);
-      if (!preview && window.turnstile) {
-        try { window.turnstile.reset("#ci-contact-captcha"); } catch (_) {}
+      if (timeout !== null) {
+          clearTimeout(timeout);
       }
-    }
+  
+      // Re-enable form fields
+      fields.forEach(field => {
+          field.disabled = false;
+      });
+  
+      form.setAttribute("aria-busy", "false");
+  
+      // Restore submit button
+      busy(false);
+  
+      // Reset Cloudflare CAPTCHA
+      if (!preview && window.turnstile) {
+          try {
+              window.turnstile.reset("#ci-contact-captcha");
+          } catch (_) {}
+      }
+  }
   });
 
   // Restore button when navigating back
