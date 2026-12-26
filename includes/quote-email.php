@@ -51,7 +51,7 @@ return <<<HTML
             <tr>
             <td valign="middle" align="left">
                 <a href="https://caroninfotech.com/" style="text-decoration:none;">
-                  <img src="https://caroninfotech.com/assets/img/logo-email.png" alt="Caron Infotech" width="145" style="display:block;width:145px;max-width:100%;height:auto;border:0;">
+                  <img src="https://caroninfotech.com/assets/img/logo.svg" alt="Caron Infotech" width="145" style="display:block;width:145px;max-width:100%;height:auto;border:0;">
                 </a>
               </td>
               <td align="right" valign="middle" style="font-size:11px;line-height:16px;color:#a4b8bf;">WEBSITE<br>ENQUIRY</td>
