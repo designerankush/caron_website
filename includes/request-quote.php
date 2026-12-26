@@ -80,8 +80,6 @@ $ciQuoteNotices = [
           <input type="text" id="ci-q-website" name="website" tabindex="-1" autocomplete="off">
         </div>
 
-        <button class="ci-quote__submit" type="submit">Get My Free Quote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
-
         <!-- Cloudflare Turnstile CAPTCHA -->
         <div class="ci-quote__captcha"> 
           <div id="ci-quote-captcha"
@@ -93,6 +91,8 @@ $ciQuoteNotices = [
               data-refresh-expired="auto">
           </div> 
         </div>
+
+        <button class="ci-quote__submit" type="submit">Get My Free Quote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
 
        <?php
           $ciQuoteMessage = is_string($ciQuoteStatus)

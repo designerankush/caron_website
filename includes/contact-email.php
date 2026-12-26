@@ -62,7 +62,7 @@ $ciContactHtml = <<<HTML
           <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
             <tr>
               <td valign="middle" align="left">
-                <a href="https://caroninfotech.com/" style="text-decoration:none;">
+                <a href="https://caroninfotech.com/">
                   <img src="https://caroninfotech.com/assets/img/logo.svg" alt="Caron Infotech" width="145" style="display:block;width:145px;max-width:100%;height:auto;border:0;">
                 </a>
               </td>
