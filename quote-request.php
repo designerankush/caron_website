@@ -48,11 +48,7 @@ return <<<HTML
         <tr><td bgcolor="#0c1519" class="ci-email-pad" style="padding:24px 32px;background-color:#0c1519;border-radius:13px 13px 0 0;">
           <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
             <tr>
-            <td valign="middle" align="left">
-                <a href="https://caroninfotech.com/" style="text-decoration:none;">
-                  <img src="https://caroninfotech.com/assets/img/logo-email.png" alt="Caron Infotech" width="145" style="display:block;width:145px;max-width:100%;height:auto;border:0;">
-                </a>
-              </td>
+              <td valign="middle" style="font-size:24px;line-height:28px;font-weight:bold;letter-spacing:-0.8px;color:#ffffff;">caron<span style="color:#05abc3;">.</span><span style="font-size:11px;letter-spacing:1.4px;color:#a4b8bf;font-weight:normal;">&nbsp;INFOTECH</span></td>
               <td align="right" valign="middle" style="font-size:11px;line-height:16px;color:#a4b8bf;">WEBSITE<br>ENQUIRY</td>
             </tr>
           </table>
