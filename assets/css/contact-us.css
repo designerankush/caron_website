@@ -12,7 +12,6 @@
   padding: 35px 0;
   font-family: inherit;
 }
-
 .ci-contact__ambient {
   position: absolute;
   z-index: -1;
@@ -20,7 +19,6 @@
   pointer-events: none;
   background: radial-gradient(ellipse at 8% 5%, rgba(5, 171, 195, .085), transparent 43%), radial-gradient(ellipse at 97% 85%, rgba(5, 171, 195, .055), transparent 37%);
 }
-
 .ci-contact__ambient::after {
   content: "";
   position: absolute;
@@ -30,17 +28,14 @@
   mask-image: linear-gradient(100deg, #000, transparent 69%);
   opacity: .7;
 }
-
 .ci-contact a {
   text-decoration: none;
 }
-
 .ci-contact a:focus-visible,
 .ci-contact button:focus-visible {
   outline: 2px solid var(--primary-color);
   outline-offset: 5px;
 }
-
 .ci-contact__breadcrumb {
   display: flex;
   align-items: center;
@@ -49,35 +44,29 @@
   font-size: 13px;
   margin: 0 0 clamp(32px, 4.2vw, 66px);
 }
-
 .ci-contact__breadcrumb a {
   color: var(--ci-muted);
 }
-
 .ci-contact__breadcrumb a:hover,
 .ci-contact__breadcrumb span {
   color: var(--ci-text);
 }
-
 .ci-contact__breadcrumb svg {
   width: 14px;
   height: 14px;
   opacity: .6;
 }
-
 .ci-contact__layout {
   display: grid;
   grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
   align-items: start;
   gap: clamp(42px, 6vw, 100px);
 }
-
 .ci-contact__intro {
   padding-top: 7px;
   min-width: 0;
   animation: ci-contact-enter .65s both ease-out;
 }
-
 .ci-contact__eyebrow {
   display: inline-flex;
   align-items: center;
@@ -88,7 +77,6 @@
   letter-spacing: .16em;
   text-transform: uppercase;
 }
-
 .ci-contact__eyebrow span {
   width: 7px;
   height: 7px;
@@ -97,7 +85,6 @@
   box-shadow: 0 0 14px var(--primary-color);
   animation: ci-contact-pulse 2.5s infinite;
 }
-
 .ci-contact h1 {
   font-size: clamp(44px, 4vw, 70px);
   font-weight: 800;
@@ -105,12 +92,10 @@
   margin: 20px 0 24px;
   color: var(--ci-text);
 }
-
 .ci-contact h1 em {
   color: var(--primary-color);
   font-style: normal;
 }
-
 .ci-contact__lead {
   color: var(--ci-muted);
   font-size: 16px;
@@ -118,11 +103,9 @@
   max-width: 475px;
   margin: 0 0 35px;
 }
-
 .ci-contact__details {
   border-top: 1px solid var(--ci-border);
 }
-
 .ci-contact__detail {
   display: grid;
   grid-template-columns: 46px minmax(0, 1fr) 18px;
@@ -133,7 +116,6 @@
   color: var(--ci-text);
   transition: color .2s;
 }
-
 .ci-contact__icon {
   display: grid;
   place-items: center;
@@ -145,18 +127,15 @@
   color: var(--primary-color);
   transition: border-color .2s, background .2s;
 }
-
 .ci-contact__icon svg {
   width: 22px;
   height: 22px;
 }
-
 .ci-contact__detail small {
   color: var(--ci-muted);
   font-size: 12px;
   display: block;
 }
-
 .ci-contact__detail strong {
   color: var(--ci-text);
   font-size: 15px;
@@ -165,24 +144,20 @@
   line-height: 1.4;
   overflow-wrap: anywhere;
 }
-
 .ci-contact__detail-arrow {
   width: 17px;
   height: 17px;
   color: var(--ci-muted);
   transition: transform .2s, color .2s;
 }
-
 .ci-contact__detail:hover .ci-contact__icon {
   border-color: var(--primary-color);
   background: #05abc30b;
 }
-
 .ci-contact__detail:hover .ci-contact__detail-arrow {
   color: var(--primary-color);
   transform: translate(2px, -2px);
 }
-
 .ci-contact__address {
   display: block;
   color: var(--ci-muted);
@@ -190,7 +165,6 @@
   margin-top: 5px;
   line-height: 1.55;
 }
-
 .ci-contact__careers {
   display: flex;
   flex-wrap: wrap;
@@ -200,13 +174,11 @@
   color: var(--ci-muted);
   font-size: 12px;
 }
-
 .ci-contact__careers a {
   color: var(--primary-color);
   font-weight: 600;
   overflow-wrap: anywhere;
 }
-
 .ci-contact__card {
   position: relative;
   min-width: 0;
@@ -217,7 +189,6 @@
   box-shadow: 0 28px 70px #0005;
   animation: ci-contact-enter .7s .08s both ease-out;
 }
-
 .ci-contact__card::before {
   content: "";
   position: absolute;
@@ -228,11 +199,9 @@
   background: linear-gradient(90deg, transparent, var(--primary-color), transparent);
   opacity: .8;
 }
-
 .ci-contact__card-top {
   margin-bottom: 30px;
 }
-
 .ci-contact__card h2 {
   color: var(--ci-text);
   font-size: clamp(24px, 2.6vw, 34px);
@@ -241,33 +210,28 @@
   font-weight: 750;
   margin: 0 0 10px;
 }
-
 .ci-contact__card p {
   color: var(--ci-muted);
   margin: 0;
   font-size: 14px;
   line-height: 1.65;
 }
-
 .ci-contact__form {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 21px 15px;
   margin: 0;
 }
-
 .ci-contact__field {
   min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 9px;
 }
-
 .ci-contact__field--wide {
   grid-column: 1/-1;
   min-width: 0;
 }
-
 .ci-contact__field label {
   margin: 0;
   color: #d9dde0;
@@ -275,11 +239,9 @@
   font-weight: 600;
   line-height: 1.4;
 }
-
 .ci-contact__field label span {
   color: var(--primary-color);
 }
-
 .ci-contact__field :is(input, select, textarea) {
   font: inherit;
   font-size: 14px;
@@ -297,40 +259,32 @@
   color-scheme: dark;
   transition: border-color .2s, box-shadow .2s;
 }
-
 .ci-contact__field :is(input, select) {
   min-height: 51px;
 }
-
 .ci-contact__field textarea {
   min-height: 142px;
   resize: vertical;
 }
-
 .ci-contact__field :is(input, textarea)::placeholder {
   color: #828b90;
   opacity: 1;
 }
-
 .ci-contact__field select {
   appearance: auto;
   padding-right: 10px;
 }
-
 .ci-contact__field select:invalid {
   color: #828b90;
 }
-
 .ci-contact__field select option {
   color: var(--ci-text);
   background: #151719;
 }
-
 .ci-contact__field :is(input, select, textarea):focus {
   border-color: var(--primary-color);
   box-shadow: 0 0 0 3px #05abc315;
 }
-
 .ci-contact__submit {
   width: 100%;
   min-height: 53px;
@@ -350,28 +304,23 @@
   transition: filter .2s, transform .2s, box-shadow .2s;
   box-shadow: 0 8px 25px #05abc318;
 }
-
 .ci-contact__submit:not(:disabled):hover {
   filter: brightness(1.12);
   transform: translateY(-2px);
   box-shadow: 0 9px 30px #05abc334;
 }
-
 .ci-contact__submit:disabled {
   cursor: wait;
   opacity: .75;
 }
-
 .ci-contact__send-arrow {
   width: 19px;
   height: 19px;
   transition: transform .2s;
 }
-
 .ci-contact__submit:not(:disabled):hover .ci-contact__send-arrow {
   transform: translateX(3px);
 }
-
 .ci-contact__spinner {
   display: none;
   width: 17px;
@@ -381,15 +330,12 @@
   border-radius: 50%;
   animation: ci-contact-spin .8s linear infinite;
 }
-
 .ci-contact__submit[aria-busy="true"] .ci-contact__spinner {
   display: block;
 }
-
 .ci-contact__submit[aria-busy="true"] .ci-contact__send-arrow {
   display: none;
 }
-
 .ci-contact__status {
   margin-top: 14px;
   padding: 14px 15px;
@@ -400,23 +346,19 @@
   color: var(--ci-text);
   background: #ffffff06;
 }
-
 .ci-contact__status[hidden] {
   display: none;
 }
-
 .ci-contact__status[data-state="success"] {
   color: #b6f2d0;
   background: #123b254f;
   border-color: #3fb47855;
 }
-
 .ci-contact__status[data-state="error"] {
   color: #ffc2ba;
   background: #5c201c33;
   border-color: #e4796855;
 }
-
 .ci-contact .ci-contact__privacy {
   display: flex;
   align-items: center;
@@ -426,7 +368,6 @@
   font-size: 11px;
   text-align: center;
 }
-
 .ci-contact__privacy svg {
   width: 13px;
   height: 13px;
@@ -445,7 +386,6 @@
     opacity: 0;
     transform: translateY(12px)
   }
-
   to {
     opacity: 1;
     transform: translateY(0)
@@ -462,19 +402,15 @@
   .ci-contact__wrap {
     width: min(100% - 48px, 1300px);
   }
-
   .ci-contact__layout {
     gap: 32px;
   }
-
   .ci-contact__desktop-break {
     display: none;
   }
-
   .ci-contact__card {
     padding: 27px;
   }
-
   .ci-contact__form {
     gap: 17px 12px;
   }
@@ -484,39 +420,31 @@
   .ci-contact {
     padding: 25px 0 55px;
   }
-
   .ci-contact__wrap {
     width: calc(100% - 36px);
   }
-
   .ci-contact__breadcrumb {
     margin-bottom: 28px;
   }
-
   .ci-contact__layout {
     grid-template-columns: 1fr;
     gap: 33px;
   }
-
   .ci-contact h1 {
     font-size: clamp(42px, 10vw, 59px);
     margin: 16px 0 19px;
-  }
-
+  } 
   .ci-contact__lead {
     font-size: 15px;
     margin-bottom: 24px;
   }
-
   .ci-contact__detail {
     padding: 14px 0;
   }
-
   .ci-contact__card {
     padding: 24px 20px;
     border-radius: 20px;
   }
-
   .ci-contact__card-top {
     margin-bottom: 23px;
   }
@@ -527,28 +455,23 @@
     grid-template-columns: 1fr;
     gap: 17px;
   }
-
   .ci-contact__field :is(input, select, textarea) {
     font-size: 16px;
   }
-
   .ci-contact__detail {
     grid-template-columns: 42px minmax(0, 1fr) 16px;
     gap: 11px;
-  }
-
+  } 
   .ci-contact__icon {
     width: 42px;
     height: 42px;
   }
-
   .ci-contact__detail strong {
     font-size: 14px;
   }
 }
 
 @media(prefers-reduced-motion:reduce) {
-
   .ci-contact *,
   .ci-contact *::before,
   .ci-contact *::after {
@@ -557,7 +480,6 @@
   }
 }
 
-/*  */
 /* ==========================================
    Contact - Project Planning Guide
 ========================================== */
@@ -569,7 +491,6 @@
   border-top: 1px solid rgba(255, 255, 255, 0.07);
   border-bottom: 1px solid rgba(255, 255, 255, 0.07);
 }
-
 .ci-planning__container {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -583,7 +504,6 @@
   top: var(--ci-sticky-top);
   align-self: start;
 }
-
 .ci-planning__subtitle {
   display: inline-block;
   color: var(--primary-color);
@@ -593,21 +513,18 @@
   text-transform: uppercase;
   margin-bottom: 22px;
 }
-
 .ci-planning__left h2 {
   font-size: clamp(40px, 4.5vw, 68px);
   line-height: 1.08;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -2.5px;
-  color: #fff;
+  color: var(--white-color);
   margin: 0 0 28px;
 }
-
 .ci-planning__left h2 em {
   font-style: normal;
   color: var(--primary-color);
 }
-
 .ci-planning__intro {
   font-size: 16px;
   line-height: 1.85;
@@ -617,70 +534,58 @@
 }
 
 /* Left Note */
-
 .ci-planning__note {
   padding-top: 28px;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
-
 .ci-planning__note h3 {
-  color: #ffffff;
+  color: var(--white-color);
   font-size: 20px;
   font-weight: 650;
   margin-bottom: 12px;
 }
-
 .ci-planning__note p {
   color: #a1a7ad;
   font-size: 14px;
   line-height: 1.7;
   margin-bottom: 20px;
 }
-
 .ci-planning__link {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-
   color: var(--primary-color);
   font-size: 14px;
   font-weight: 600;
   text-decoration: none;
 }
-
 .ci-planning__link svg {
   transition: transform .3s ease;
 }
-
 .ci-planning__link:hover svg {
   transform: translateX(5px);
 }
 
 /* Right Side */
-
 .ci-planning__right {
   min-width: 0;
 }
-
 .ci-planning__card {
   background: #141516;
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 24px;
   padding: 35px;
 }
-
 .ci-planning__card-header {
   padding-bottom: 25px;
-}
-
+} 
 .ci-planning__card-header h3 {
-  color: #fff;
+  color: var(--white-color);
   font-size: 30px;
   font-weight: 750;
   letter-spacing: -1px;
   margin: 0 0 10px;
 }
-
 .ci-planning__card-header p {
   color: #959ba1;
   font-size: 14px;
@@ -688,54 +593,43 @@
 }
 
 /* Information Rows */
-
 .ci-planning__item {
   display: grid;
   grid-template-columns: 52px minmax(0, 1fr);
   align-items: start;
   gap: 20px;
-
   padding: 29px 0;
   border-top: 1px solid rgba(255, 255, 255, 0.09);
-}
-
+} 
 .ci-planning__item:last-child {
   padding-bottom: 0;
 }
-
 .ci-planning__icon {
   width: 52px;
-  height: 52px;
-
+  height: 52px; 
   display: flex;
   align-items: center;
-  justify-content: center;
-
+  justify-content: center; 
   color: var(--primary-color);
   background: rgba(255, 255, 255, 0.035);
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 13px;
-
   transition:
     background .3s ease,
     border-color .3s ease,
     transform .3s ease;
 }
-
 .ci-planning__item:hover .ci-planning__icon {
   border-color: var(--primary-color);
   transform: translateY(-3px);
 }
-
 .ci-planning__item h4 {
-  color: #ffffff;
+  color: var(--white-color);
   font-size: 18px;
   line-height: 1.45;
-  font-weight: 650;
-
+  font-weight: 600;
   margin: 0 0 10px;
 }
-
 .ci-planning__item p {
   color: #a1a7ad;
   font-size: 14px;
@@ -744,27 +638,21 @@
 }
 
 /* Scroll Offset */
-
 #ci-contact-form {
   scroll-margin-top: 120px;
 }
 
 /* Tablet */
-
 @media (max-width: 1024px) {
-
   .ci-planning {
     padding: 70px 0;
   }
-
   .ci-planning__container {
     gap: 35px;
-  }
-
+  } 
   .ci-planning__card {
     padding: 26px;
   }
-
   .ci-planning__left h2 {
     letter-spacing: -1.8px;
   }
