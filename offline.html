@@ -1,45 +1,243 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Offline | Caron Infotech</title>
-    <style>
-      body {
-        margin: 0;
-        min-height: 100vh;
-        display: grid;
-        place-items: center;
-        background: #080808;
-        color: #ffffff;
-        font-family: Arial, sans-serif;
-        text-align: center;
-      }
-      .offline-content {
-        padding: 30px;
-        max-width: 400px;
-      }
-      p {
-        color: #999;
-        line-height: 1.7;
-      }
-      button {
-        background: #05abc3;
-        color: #080808;
-        border: 0;
-        padding: 14px 26px;
-        border-radius: 30px;
-        cursor: pointer;
-        font-weight: 600;
-      }
-    </style>
-  </head>
-
-  <body>
-    <div class="offline-content">
-      <h1>You're offline</h1>
-      <p>Please check your internet connection and try again.</p>
-      <button onclick="window.location.reload()">Try Again</button>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080808">
+<meta name="robots" content="noindex">
+<title>Connection unavailable | Caron Infotech</title>
+<style>
+:root {
+  color-scheme: dark;
+  --primary-color: #05abc3;
+  --background: #080808;
+  --muted: #a4a6ac;
+  --line: rgba(255,255,255,.11);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  background: var(--background);
+  color: #f7f7f7;
+  overflow-x: hidden;
+  isolation: isolate;
+}
+body::before, body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+body::before {
+  background:
+    radial-gradient(ellipse at 48% 25%, rgba(5,171,195,.12), transparent 38%),
+    radial-gradient(ellipse at 85% 100%, rgba(25,45,110,.13), transparent 50%);
+}
+body::after {
+  background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at center, black 5%, transparent 76%);
+}
+.header {
+  display: flex;
+  justify-content: center;
+  padding: max(26px, env(safe-area-inset-top)) 24px 10px;
+}
+.branding logo{ width: 150px;}
+main {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+.card {
+  width: min(100%, 590px);
+  text-align: center;
+  padding: 24px 36px 38px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: linear-gradient(145deg, rgba(22,24,26,.88), rgba(12,13,15,.96));
+  box-shadow: 0 24px 80px rgba(0,0,0,.4);
+  animation: appear .7s cubic-bezier(.22,.65,.3,1) both;
+}
+.visual {
+  width: 190px;
+  height: 190px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 10px;
+  isolation: isolate;
+}
+.ring, .orbit, .pulse {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.ring { border: 1px solid rgba(5,171,195,.19); }
+.ring.one { width: 180px; height: 180px; border-style: dashed; animation: spin 24s linear infinite; }
+.ring.two { width: 145px; height: 145px; }
+.ring.three { width: 110px; height: 110px; border-color: rgba(5,171,195,.35); }
+.orbit { width: 180px; height: 180px; animation: spin 7s linear infinite; }
+.orbit::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  position: absolute;
+  left: calc(50% - 3.5px);
+  top: -3px;
+  border-radius: 50%;
+  background: #76e9f9;
+  box-shadow: 0 0 14px 3px rgba(5,171,195,.72);
+}
+.pulse { width: 100px; height: 100px; border: 1px solid var(--primary-color); animation: pulse 3.4s ease-out infinite; }
+.pulse.second { animation-delay: 1.7s; }
+.icon {
+  display: grid;
+  place-items: center;
+  width: 88px;
+  height: 88px;
+  border: 1px solid rgba(5,171,195,.42);
+  border-radius: 25px;
+  background: radial-gradient(circle at 28% 18%, #17353a, #101c20 70%);
+  box-shadow: 0 0 35px rgba(5,171,195,.12), inset 0 0 20px rgba(5,171,195,.09);
+  color: #6de0f0;
+}
+.icon svg { width: 46px; height: 46px; display: block; }
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 18px;
+  padding: 7px 12px;
+  border: 1px solid rgba(5,171,195,.23);
+  border-radius: 999px;
+  color: #a4e9f2;
+  background: rgba(5,171,195,.07);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .075em;
+  text-transform: uppercase;
+}
+.status-dot {
+  width: 7px; height: 7px; border-radius: 50%; background: var(--primary-color);
+  box-shadow: 0 0 9px rgba(5,171,195,.7);
+  animation: blink 2.4s ease-in-out infinite;
+}
+h1 { font-size: clamp(36px, 7vw, 58px); line-height: 1.03; letter-spacing: -.06em; margin: 0; font-weight: 800; }
+h1 em { color: var(--primary-color); font-style: normal; }
+.message {
+  color: var(--muted); max-width: 385px; margin: 17px auto 26px;
+  font-size: 15px; line-height: 1.75;
+}
+button {
+  font: inherit; font-weight: 700;
+  width: min(100%, 280px); min-height: 52px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  padding: 13px 22px;
+  background: var(--primary-color); color: #071216; border: 1px solid transparent; border-radius: 12px;
+  cursor: pointer; transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+button:hover { background: #38c5d9; transform: translateY(-2px); box-shadow: 0 7px 26px rgba(5,171,195,.22); }
+button:focus-visible { outline: 2px solid #91ecf7; outline-offset: 4px; }
+button:disabled { opacity: .7; cursor: wait; transform: none; }
+button svg { width: 20px; height: 20px; }
+button.is-retrying svg { animation: spin 1s linear infinite; }
+.hint { color: #a4a6ac; margin: 15px 0 0; font-size: 12px; line-height: 1.5; }
+footer {
+  text-align: center; padding: 12px 20px max(24px, env(safe-area-inset-bottom));
+  font-size: 11px; color: #858991;
+}
+footer strong { color: #b6b9bf; font-weight: 600; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes pulse { from { transform: scale(.9); opacity: .45; } to { transform: scale(1.85); opacity: 0; } }
+@keyframes blink { 50% { opacity: .4; } }
+@keyframes appear { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@media(max-width: 480px) {
+  main { padding: 14px 18px; }
+  .card { padding: 18px 22px 28px; border-radius: 22px; }
+  .visual { transform: scale(.90); margin: -6px auto 0; }
+  .header { padding-top: max(22px, env(safe-area-inset-top)); }
+  .message { font-size: 14px; margin-bottom: 22px; }
+}
+@media(max-height: 620px) {
+  .visual { height: 155px; transform: scale(.78); margin-top: -8px; }
+  main { padding-top: 8px; }
+  .card { padding-block: 12px 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="header" aria-label="Caron Infotech">
+  <a class="branding" href="index.php">
+    <img src="assets/img/logo.svg" alt="Caron Infotech" width="150" height="50">
+  </a>
+</header>
+<main>
+  <section class="card" aria-labelledby="offline-title">
+    <div class="visual" aria-hidden="true">
+      <div class="ring one"></div><div class="ring two"></div><div class="ring three"></div>
+      <div class="pulse"></div><div class="pulse second"></div><div class="orbit"></div>
+      <div class="icon">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6.5 18.5a27 27 0 0 1 35 0M12.5 24.5a17.5 17.5 0 0 1 23 0M19 31a8 8 0 0 1 10 0"/>
+          <circle cx="24" cy="38" r="1.8" fill="currentColor" stroke="none"/>
+          <path d="m8 7 32 34" stroke="#101b1e" stroke-width="7"/>
+          <path d="m8 7 32 34"/>
+        </svg>
+      </div>
     </div>
-  </body>
+    <div class="status" role="status"><span class="status-dot" aria-hidden="true"></span><span id="connection-status">Connection unavailable</span></div>
+    <h1 id="offline-title">You're <em>offline.</em></h1>
+    <p class="message">We couldn't reach Caron Infotech. Check your internet connection and try again when you're back online.</p>
+    <button type="button" id="retry">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M4.8 9a8 8 0 0 1 13.3-3.3L20 8M4 16l1.9 2.3A8 8 0 0 0 19.2 15"/></svg>
+      <span id="retry-label">Try again</span>
+    </button>
+    <p class="hint" id="connection-hint" aria-live="polite">Check Wi-Fi or mobile data.</p>
+    <noscript><p class="hint"><a href="/" style="color:var(--primary-color)">Return to homepage</a></p></noscript>
+  </section>
+</main>
+<footer><strong>Caron Infotech</strong> · Software, Web, Mobile &amp; AI</footer>
+<script>
+(() => {
+  const button = document.getElementById('retry');
+  const label = document.getElementById('retry-label');
+  const status = document.getElementById('connection-status');
+  const hint = document.getElementById('connection-hint');
+  function updateOffline() {
+    status.textContent = 'Connection unavailable';
+    hint.textContent = 'Check Wi-Fi or mobile data.';
+  }
+  window.addEventListener('offline', updateOffline);
+  window.addEventListener('online', () => {
+    status.textContent = 'Connection detected';
+    hint.textContent = 'You may be back online. Try again to reconnect.';
+  });
+  button.addEventListener('click', () => {
+    button.disabled = true;
+    button.classList.add('is-retrying');
+    label.textContent = 'Reconnecting…';
+    setTimeout(() => {
+      // Directly opening offline.html should return to the homepage.
+      // When served by the service worker, retry the originally requested URL.
+      if (/^https?:$/.test(location.protocol) && location.pathname === '/offline.html') {
+        location.replace('/');
+      } else {
+        location.reload();
+      }
+    }, 300);
+  });
+})();
+</script>
+</body>
 </html>

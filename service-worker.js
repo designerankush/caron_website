@@ -1,4 +1,4 @@
-const CACHE_NAME = 'caron-pwa-v1';
+const CACHE_NAME = 'caron-pwa-v2';
 const OFFLINE_URL = 'offline.html';
 
 self.addEventListener('install', event => {
