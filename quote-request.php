@@ -37,10 +37,6 @@ try {
     $mail->AltBody = "New Quote Request — Caron Infotech\n\nFull name: {$name}\nEmail: {$email}\nPhone: {$phone}\nBudget: {$budget}\nService: {$service}\n\nProject details:\n{$message}";
     if (!$mail->send()) throw new RuntimeException('SMTP submission failed');
     error_log('Caron quote: SMTP accepted');
-
-    // Automatic Customer email
-    ci_send_auto_reply($email, $name, 'quote');
-
     ci_form_result('quote', 'sent', 'Thank you! Your quote request has been submitted.', 200);
 } catch (Throwable $e) {
     error_log('Caron quote: submission failed (' . get_class($e) . ')');
