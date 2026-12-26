@@ -54,3 +54,88 @@
 @media(prefers-reduced-motion:reduce){
     .ci-quote *{transition:none!important}
 }
+
+/* Quote Form Loading State */
+.ci-quote__submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.ci-quote__submit:disabled {
+    opacity: 0.75;
+    cursor: wait;
+    pointer-events: none;
+}
+
+/* Button Spinner */
+.ci-quote__loader {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    border-top-color: currentColor;
+    border-radius: 50%;
+    animation: ciQuoteSpin 0.8s linear infinite;
+}
+
+@keyframes ciQuoteSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Disabled Fields */
+.ci-quote--loading input,
+.ci-quote--loading select,
+.ci-quote--loading textarea {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* Submission Message */
+.ci-quote__notice {
+    margin: 15px 0;
+    padding: 14px 16px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font-size: 13px;
+    line-height: 1.6;
+    animation: ciQuoteNotice 0.35s ease;
+}
+.ci-quote__notice[hidden] {
+    display: none !important;
+}
+
+/* Success */
+.ci-quote__notice[data-status="sent"] {
+    background: rgba(34, 197, 94, 0.08);
+    border-color: rgba(34, 197, 94, 0.3);
+    color: #86efac;
+}
+
+/* Error */
+.ci-quote__notice[data-status="error"],
+.ci-quote__notice[data-status="invalid"] {
+    background: rgba(239, 68, 68, 0.08);
+    border-color: rgba(239, 68, 68, 0.3);
+    color: #fca5a5;
+}
+
+/* Rate Limit Message */
+.ci-quote__notice[data-status="wait"] {
+    background: rgba(245, 158, 11, 0.08);
+    border-color: rgba(245, 158, 11, 0.3);
+    color: #fcd34d;
+}
+
+@keyframes ciQuoteNotice {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    } 
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

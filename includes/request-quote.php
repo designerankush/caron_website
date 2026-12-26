@@ -23,19 +23,18 @@ $ciQuoteNotices = [
         <p>Or reach us directly</p>
         <a class="ci-quote__phone" href="tel:+919872612298">+91 98726 12298</a>
         <a href="mailto:manish@caroninfotech.com">manish@caroninfotech.com</a>
-        <a href="mailto:manish@caroninfotech.com">hr@caroninfotech.com</a>
+        <a href="mailto:hr@caroninfotech.com">hr@caroninfotech.com</a>
       </div>
     </div>
+
     <div class="ci-quote__card">
       <h3>Tell us about your project</h3>
       <p class="ci-quote__subtitle">We reply within 24 hours with a free quote.</p>
-      <?php if (is_string($ciQuoteStatus) && isset($ciQuoteNotices[$ciQuoteStatus])): ?>
-        <div class="ci-quote__notice" role="status" data-status="<?= htmlspecialchars($ciQuoteStatus, ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($ciQuoteNotices[$ciQuoteStatus], ENT_QUOTES, 'UTF-8') ?></div>
-      <?php endif; ?>
-      <form action="/quote-request.php" method="post" class="ci-quote__form">
+       
+      <form action="/quote-request.php" method="post" id="ci-quote-form" class="ci-quote__form">
         <div class="ci-quote__grid">
           <div class="ci-quote__field">
-            <label for="ci-q-name">Your name</label>
+            <label for="ci-q-name">Full name</label>
             <input id="ci-q-name" name="full-name" type="text" placeholder="Full Name" autocomplete="name" required minlength="3" maxlength="100">
           </div>
           <div class="ci-quote__field">
@@ -78,6 +77,27 @@ $ciQuoteNotices = [
         </div>
         <div class="ci-quote__trap" aria-hidden="true"><label for="ci-q-website">Leave this empty</label><input type="text" id="ci-q-website" name="website" tabindex="-1" autocomplete="off"></div>
         <button class="ci-quote__submit" type="submit">Get My Free Quote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+        <?php
+          $ciQuoteMessage = is_string($ciQuoteStatus)
+              ? ($ciQuoteNotices[$ciQuoteStatus] ?? '')
+              : '';
+        ?> 
+        <div class="ci-quote__notice"
+            id="ci-quote-notice"
+            role="status"
+            aria-live="polite"
+            data-status="<?= htmlspecialchars(
+                $ciQuoteMessage !== '' ? $ciQuoteStatus : '',
+                ENT_QUOTES,
+                'UTF-8'
+            ) ?>"
+            <?= $ciQuoteMessage === '' ? 'hidden' : '' ?>> 
+            <?= htmlspecialchars(
+                $ciQuoteMessage,
+                ENT_QUOTES,
+                'UTF-8'
+            ) ?> 
+        </div>
         <p class="ci-quote__privacy"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> 100% confidential. We never spam or share your details.</p>
       </form>
     </div>
