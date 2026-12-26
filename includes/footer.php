@@ -83,6 +83,23 @@
   </div>
 </div>
 
+
+<!-- PWD -->
+<script>
+if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () { 
+        navigator.serviceWorker
+            .register('/service-worker.js')
+            .then(function () {
+                console.log('Caron PWA registered successfully');
+            })
+            .catch(function (error) {
+                console.error('PWA registration failed:', error);
+            }); 
+    });
+}
+</script>
+
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1GV7HF65ZY"></script>
 <script>
