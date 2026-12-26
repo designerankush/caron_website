@@ -6,7 +6,7 @@ require __DIR__ . '/vendor/autoload.php';
 require __DIR__ . '/bootstrap.php';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-  header('Location: contacts.php');
+  header('Location: contact.php');
   exit;
 }
 
@@ -23,7 +23,7 @@ $message  = ci_post('message');
 
 // Basic validation (keep simple)
 if ($fullName === '' || $email === '' || $message === '') {
-  header("Location: contacts.php?status=error");
+  header("Location: contact.php?status=error");
   exit;
 }
 
@@ -86,6 +86,6 @@ try {
 
 } catch (Exception $e) {
   // FAILURE -> existing popup on contacts page
-  header("Location: contacts.php?status=error");
+  header("Location: contact.php?status=error");
   exit;
 }

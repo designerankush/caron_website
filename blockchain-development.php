@@ -50,7 +50,7 @@ include 'includes/header.php';
 
         <div class="cs-height_35"></div>
 
-        <a href="contacts.php" class="cs-btn cs-style1">
+        <a href="contact.php" class="cs-btn cs-style1">
           <span>Discuss Your Blockchain Project</span>
         </a>
       </div>

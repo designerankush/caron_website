@@ -1,0 +1,32 @@
+RewriteEngine On
+
+ErrorDocument 404 /404.html
+
+# Clean 404 URL
+RewriteRule ^404/?$ - [R=404,L]
+
+# Preserve PWA files
+RewriteRule ^(404|offline)\.html$ - [L]
+
+# Redirect index.php to homepage
+RewriteCond %{THE_REQUEST} \s/+index\.php[?\s] [NC]
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteRule ^index\.php$ / [R=302,L]
+
+# Remove PHP and HTML extensions from URL
+RewriteCond %{THE_REQUEST} \s/+[^?\s]+\.(php|html)[?\s] [NC]
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^([a-zA-Z0-9_-]+)\.(php|html)$ /$1 [R=302,L]
+
+# Load PHP pages internally
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/$1.php -f
+RewriteRule ^([a-zA-Z0-9_-]+)/?$ $1.php [END]
+
+# Load HTML pages internally
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^([a-zA-Z0-9_-]+)/?$ $1.html [END]

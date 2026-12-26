@@ -50,7 +50,7 @@
 
         <div class="cs-height_35"></div>
 
-        <a href="contacts.php" class="cs-btn cs-style1">
+        <a href="contact.php" class="cs-btn cs-style1">
           <span>Start Growing Today</span>
         </a>
       </div>

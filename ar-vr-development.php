@@ -46,7 +46,7 @@ include 'includes/header.php';
 
         <div class="cs-height_35 cs-height_lg_30"></div>
 
-        <a href="contacts.php" class="cs-btn cs-style1">
+        <a href="contact.php" class="cs-btn cs-style1">
           <span>Request a Free Consultation</span>
         </a>
       </div>
