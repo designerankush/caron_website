@@ -7,11 +7,7 @@
                     <img class="ci-footer__logo-image" src="assets/img/logo.svg" alt="Caron Infotech" decoding="async"
                         width="150" height="50">
                 </a>
-                <p>
-                    We blend innovation with expertise to build
-                    digital products that matter. Sector 70,
-                    SAS Nagar, Punjab, India.
-                </p>
+                <p>We engineer innovative digital solutions that empower businesses to grow, evolve and scale.</p>
 
                 <!-- Social Links -->
                 <div class="ci-footer__socials">
