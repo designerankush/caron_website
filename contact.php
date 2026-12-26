@@ -4,6 +4,7 @@
   $meta_description = 'Have a software, web, mobile or AI project in mind? Contact Caron Infotech to discuss your requirements.';
   include 'includes/header.php';
 ?>
+
 <main class="ci-contact" id="ci-contact-page">
   <div class="ci-contact__ambient" aria-hidden="true"></div>
   <div class="container">

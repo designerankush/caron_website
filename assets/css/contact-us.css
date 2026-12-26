@@ -35,8 +35,8 @@
 .ci-contact__detail { display: grid; grid-template-columns: 46px minmax(0,1fr) 18px; align-items: center; gap: 15px; padding: 18px 0; border-bottom: 1px solid var(--ci-border); color: var(--ci-text); transition: color .2s; }
 .ci-contact__icon { display: grid; place-items: center; width: 46px; height: 46px; border: 1px solid var(--ci-border); border-radius: 13px; background: #ffffff05; color: var(--primary-color); transition: border-color .2s, background .2s; }
 .ci-contact__icon svg { width: 22px; height: 22px; }
-.ci-contact__detail small { color: var(--ci-muted); font-size: 12px; display: block; margin-bottom: 5px; }
-.ci-contact__detail strong { color: var(--ci-text); font-size: 15px; font-weight: 650; display: block; line-height: 1.4; overflow-wrap:anywhere; }
+.ci-contact__detail small { color: var(--ci-muted); font-size: 12px; display: block;}
+.ci-contact__detail strong { color: var(--ci-text); font-size: 15px; font-weight: 600; display: block; line-height: 1.4; overflow-wrap:anywhere; }
 .ci-contact__detail-arrow { width: 17px; height: 17px; color: var(--ci-muted); transition: transform .2s,color .2s; }
 .ci-contact__detail:hover .ci-contact__icon { border-color: var(--primary-color); background: #05abc30b; }
 .ci-contact__detail:hover .ci-contact__detail-arrow { color: var(--primary-color); transform: translate(2px,-2px); }
