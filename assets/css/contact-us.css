@@ -28,7 +28,7 @@
 .ci-contact__intro { padding-top: 7px; min-width: 0; animation: ci-contact-enter .65s both ease-out; }
 .ci-contact__eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--primary-color); font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
 .ci-contact__eyebrow span { width: 7px; height: 7px; border-radius: 50%; background: var(--primary-color); box-shadow: 0 0 14px var(--primary-color); animation: ci-contact-pulse 2.5s infinite; }
-.ci-contact h1 { font-size: clamp(46px, 3vw, 60px); font-weight: 800; line-height: 1.04; margin: 20px 0 24px; color: var(--ci-text); }
+.ci-contact h1 { font-size:clamp(44px,4vw,70px); font-weight: 800; line-height: 1.04; margin: 20px 0 24px; color: var(--ci-text); }
 .ci-contact h1 em { color: var(--primary-color); font-style: normal; }
 .ci-contact__lead { color: var(--ci-muted); font-size: 16px; line-height: 1.8; max-width: 475px; margin: 0 0 35px; }
 .ci-contact__details { border-top: 1px solid var(--ci-border); }

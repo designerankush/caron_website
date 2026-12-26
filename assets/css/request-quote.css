@@ -2,7 +2,7 @@
 .ci-quote::before{position:absolute;content:"";inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 70% 55% at 50% 105%,#14203965,transparent 75%),radial-gradient(ellipse 45% 65% at 18% 40%,color-mix(in srgb,var(--ci-q-accent) 5%,transparent),transparent 80%)}
 .ci-quote__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:25px 15px}
 .ci-quote__eyebrow{display:block;color:var(--ci-q-accent);font-size:12px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;margin:0 0 18px}
-.ci-quote h2{font-size:clamp(44px,4.15vw,72px);line-height:1.035;letter-spacing:-.052em;font-weight:800;color:var(--white-color);margin:0 0 26px}
+.ci-quote h2{font-size:clamp(44px,4vw,70px);line-height:1.035;letter-spacing:-.052em;font-weight:800;color:var(--white-color);margin:0 0 26px}
 .ci-quote h2 span{color:var(--ci-q-accent)}
 .ci-quote__lead{font-size:18px;line-height:1.8;color:#aaa;margin:0 0 36px;max-width:580px}
 .ci-quote__lead strong{color:#f7f7f7;font-weight:600}
