@@ -5,7 +5,7 @@
   include 'includes/header.php';
 ?>
 
-<main class="ci-contact" id="ci-contact-page">
+<section class="ci-contact" id="ci-contact-page">
   <div class="ci-contact__ambient" aria-hidden="true"></div>
   <div class="container">
     <nav class="ci-contact__breadcrumb" aria-label="Breadcrumb">
@@ -89,8 +89,246 @@
       </section>
     </div>
   </div>
-</main>
+</section>
 
-<script src="assets/js/contact-us.js?v=1" defer></script>
+<!--  -->
+<section class="ci-planning">
+    <div class="container">
+      <div class="ci-planning__container">
+
+          <!-- Sticky Left Column -->
+          <div class="ci-planning__left">
+
+              <span class="ci-planning__subtitle">
+                  Plan Your Project
+              </span>
+
+              <h2>
+                  Great products begin with
+                  <em>the right questions.</em>
+              </h2>
+
+              <p class="ci-planning__intro">
+                  You don't need a complete technical specification
+                  to get started. A clear understanding of your
+                  business objectives helps us identify the right
+                  solution, technology and development strategy.
+              </p>
+
+              <div class="ci-planning__note">
+
+                  <h3>Not sure where to begin?</h3>
+
+                  <p>
+                      Start with the problem you want to solve.
+                      Technical decisions can follow.
+                  </p>
+
+                  <a href="#ci-contact-form"
+                    class="ci-planning__link">
+                      Discuss your idea
+
+                      <svg width="20" height="20"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.7"
+                          stroke-linecap="round"
+                          stroke-linejoin="round">
+                          <path d="M5 12h14m-6-6 6 6-6 6"/>
+                      </svg>
+
+                  </a>
+
+              </div>
+
+          </div>
+
+          <!-- Scrolling Right Column -->
+          <div class="ci-planning__right">
+
+              <div class="ci-planning__card">
+
+                  <div class="ci-planning__card-header">
+
+                      <h3>Your project brief</h3>
+
+                      <p>
+                          Information that helps define
+                          your solution.
+                      </p>
+
+                  </div>
+
+                  <!-- Business Objectives -->
+                  <div class="ci-planning__item">
+
+                      <div class="ci-planning__icon">
+
+                          <svg width="26" height="26"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linecap="round"
+                              stroke-linejoin="round">
+                              <circle cx="12" cy="12" r="9"/>
+                              <circle cx="12" cy="12" r="5"/>
+                              <circle cx="12" cy="12" r="1"/>
+                          </svg>
+
+                      </div>
+
+                      <div>
+                          <h4>Business Objectives</h4>
+
+                          <p>
+                              Define your goals, target audience,
+                              business challenges and expected outcomes.
+                              Understanding your objectives helps us
+                              build solutions that deliver meaningful
+                              business value.
+                          </p>
+                      </div>
+
+                  </div>
+
+                  <!-- Product Requirements -->
+                  <div class="ci-planning__item">
+
+                      <div class="ci-planning__icon">
+
+                          <svg width="26" height="26"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linecap="round"
+                              stroke-linejoin="round">
+                              <path d="m12 2 10 5-10 5L2 7l10-5z"/>
+                              <path d="m2 12 10 5 10-5"/>
+                              <path d="m2 17 10 5 10-5"/>
+                          </svg>
+
+                      </div>
+
+                      <div>
+                          <h4>Product Requirements</h4>
+
+                          <p>
+                              Outline essential features, user roles,
+                              platform requirements and key
+                              functionalities. This helps establish
+                              the foundation for your product.
+                          </p>
+                      </div>
+
+                  </div>
+
+                  <!-- Existing Systems -->
+                  <div class="ci-planning__item">
+
+                      <div class="ci-planning__icon">
+
+                          <svg width="26" height="26"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linecap="round"
+                              stroke-linejoin="round">
+                              <rect x="9" y="2"
+                                    width="6" height="6" rx="1"/>
+                              <rect x="2" y="16"
+                                    width="6" height="6" rx="1"/>
+                              <rect x="16" y="16"
+                                    width="6" height="6" rx="1"/>
+                              <path d="M12 8v4M5 16v-4h14v4"/>
+                          </svg>
+
+                      </div>
+
+                      <div>
+                          <h4>Existing Systems & Integrations</h4>
+
+                          <p>
+                              Share details about your current software,
+                              third-party services, APIs, databases
+                              and migration requirements so we can
+                              plan a seamless integration strategy.
+                          </p>
+                      </div>
+
+                  </div>
+
+                  <!-- Delivery Expectations -->
+                  <div class="ci-planning__item">
+
+                      <div class="ci-planning__icon">
+
+                          <svg width="26" height="26"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linecap="round"
+                              stroke-linejoin="round">
+                              <rect x="3" y="5"
+                                    width="18" height="16" rx="2"/>
+                              <path d="M16 3v4M8 3v4M3 10h18"/>
+                              <path d="m8 15 2 2 5-5"/>
+                          </svg>
+
+                      </div>
+
+                      <div>
+                          <h4>Delivery Expectations</h4>
+
+                          <p>
+                              Identify your preferred launch timeline,
+                              development priorities, important
+                              milestones and budget considerations
+                              to establish a realistic delivery plan.
+                          </p>
+                      </div>
+
+                  </div>
+
+                  <!-- Technical Considerations -->
+                  <div class="ci-planning__item">
+
+                      <div class="ci-planning__icon">
+
+                          <svg width="26" height="26"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="1.6"
+                              stroke-linecap="round"
+                              stroke-linejoin="round">
+                              <path d="M12 22s8-4 8-11V5l-8-3-8 3v6
+                              c0 7 8 11 8 11z"/>
+                              <path d="m9 12 2 2 4-4"/>
+                          </svg>
+                      </div>
+
+                      <div>
+                          <h4>Technical Considerations</h4>
+                          <p>
+                              Consider scalability, data security,
+                              performance, hosting infrastructure
+                              and future expansion to ensure your
+                              solution can support long-term growth.
+                          </p>
+                      </div>
+                  </div>
+
+              </div> 
+          </div> 
+      </div> 
+    </div> 
+</section>
+
+<script src="assets/js/contact-us.js" defer></script>
 
 <?php include 'includes/footer.php'; ?>

@@ -106,3 +106,283 @@
 @media(prefers-reduced-motion:reduce) { 
   .ci-contact *, .ci-contact *::before, .ci-contact *::after {animation:none!important;transition:none!important;} 
 }
+
+
+/*  */
+/* ==========================================
+   Contact - Project Planning Guide
+========================================== */
+
+.ci-planning {
+  --ci-sticky-top: 110px;
+  position: relative;
+  padding: 100px 0;
+  background: #0b0b0b;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.ci-planning__container {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 80px;
+  align-items: start;
+}
+
+/* Sticky Left Side */
+
+.ci-planning__left {
+  position: sticky;
+  top: var(--ci-sticky-top);
+  align-self: start;
+}
+
+.ci-planning__subtitle {
+  display: inline-block;
+
+  color: var(--primary-color);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  margin-bottom: 22px;
+}
+
+.ci-planning__left h2 {
+  font-size: clamp(40px, 4.5vw, 68px);
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -2.5px;
+
+  color: #fff;
+  margin: 0 0 28px;
+}
+
+.ci-planning__left h2 em {
+  font-style: normal;
+  color: var(--primary-color);
+}
+
+.ci-planning__intro {
+  font-size: 16px;
+  line-height: 1.85;
+  color: #a1a7ad;
+
+  max-width: 500px;
+  margin-bottom: 35px;
+}
+
+/* Left Note */
+
+.ci-planning__note {
+  padding-top: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.ci-planning__note h3 {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 650;
+  margin-bottom: 12px;
+}
+
+.ci-planning__note p {
+  color: #a1a7ad;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.ci-planning__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  color: var(--primary-color);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ci-planning__link svg {
+  transition: transform .3s ease;
+}
+
+.ci-planning__link:hover svg {
+  transform: translateX(5px);
+}
+
+/* Right Side */
+
+.ci-planning__right {
+  min-width: 0;
+}
+
+.ci-planning__card {
+  background: #141516;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 35px;
+}
+
+.ci-planning__card-header {
+  padding-bottom: 25px;
+}
+
+.ci-planning__card-header h3 {
+  color: #fff;
+  font-size: 30px;
+  font-weight: 750;
+  letter-spacing: -1px;
+  margin: 0 0 10px;
+}
+
+.ci-planning__card-header p {
+  color: #959ba1;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Information Rows */
+
+.ci-planning__item {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  align-items: start;
+  gap: 20px;
+
+  padding: 29px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.ci-planning__item:last-child {
+  padding-bottom: 0;
+}
+
+.ci-planning__icon {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--primary-color);
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 13px;
+
+  transition:
+      background .3s ease,
+      border-color .3s ease,
+      transform .3s ease;
+}
+
+.ci-planning__item:hover .ci-planning__icon {
+  border-color: var(--primary-color);
+  transform: translateY(-3px);
+}
+
+.ci-planning__item h4 {
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 1.45;
+  font-weight: 650;
+
+  margin: 0 0 10px;
+}
+
+.ci-planning__item p {
+  color: #a1a7ad;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Scroll Offset */
+
+#ci-contact-form {
+  scroll-margin-top: 120px;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+  .ci-planning {
+      padding: 70px 0;
+  }
+
+  .ci-planning__container {
+      gap: 35px;
+  }
+
+  .ci-planning__card {
+      padding: 26px;
+  }
+
+  .ci-planning__left h2 {
+      letter-spacing: -1.8px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+  .ci-planning {
+      padding: 55px 0;
+  }
+
+  .ci-planning__container {
+      width: calc(100% - 36px);
+      grid-template-columns: 1fr;
+      gap: 35px;
+  }
+
+  .ci-planning__left {
+      position: static;
+  }
+
+  .ci-planning__left h2 {
+      font-size: 40px;
+      letter-spacing: -1.5px;
+      margin-bottom: 20px;
+  }
+
+  .ci-planning__intro {
+      font-size: 15px;
+  }
+
+  .ci-planning__card {
+      padding: 24px 20px;
+      border-radius: 18px;
+  }
+
+  .ci-planning__item {
+      grid-template-columns: 42px minmax(0, 1fr);
+      gap: 14px;
+      padding: 23px 0;
+  }
+
+  .ci-planning__icon {
+      width: 42px;
+      height: 42px;
+  }
+
+  .ci-planning__icon svg {
+      width: 22px;
+      height: 22px;
+  }
+
+  .ci-planning__item h4 {
+      font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .ci-planning * {
+      transition: none !important;
+  }
+}
