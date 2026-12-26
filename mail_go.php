@@ -35,6 +35,10 @@ try {
     $mail->AltBody = $template['plain'];
     if (!$mail->send()) throw new RuntimeException('SMTP submission failed');
     error_log('Caron contact: SMTP accepted');
+    
+    // Send automatic acknowledgement to customer
+    ci_send_auto_reply($email, $name, 'contact');
+
     ci_form_result('contact', 'sent', 'Thank you! Your message was submitted successfully.', 200);
 } catch (Throwable $e) {
     error_log('Caron contact: submission failed (' . get_class($e) . ')');
