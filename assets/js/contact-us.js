@@ -249,15 +249,12 @@
   function busy(value) {
     submitting = value;
     button.disabled = value;
-
     button.setAttribute("aria-busy", String(value));
-
     label.textContent = value ? "Sending your message…" : "Send my message";
   }
 
   // Handle existing PHP redirect status
   const query = new URLSearchParams(window.location.search);
-
   if (query.get("status") === "success") {
     showStatus(
       "success",
@@ -295,15 +292,11 @@
     }
 
     event.preventDefault();
-
     clearTimeout(statusTimer);
-
     status.hidden = true;
-
     busy(true);
 
-    const controller =
-      typeof AbortController === "function" ? new AbortController() : null;
+    const controller = typeof AbortController === "function" ? new AbortController() : null;
 
     const timeout = controller
       ? setTimeout(() => controller.abort(), 60000)
@@ -315,27 +308,21 @@
         await new Promise((resolve) => {
           setTimeout(resolve, 850);
         });
-
         showStatus("success", "Preview complete. No email has been sent.");
-
         return;
       }
 
       // Send request to mail_go.php
       const response = await fetch(form.action, {
         method: "POST",
-
         body: new URLSearchParams(new FormData(form)),
-
         credentials: "same-origin",
         redirect: "follow",
         cache: "no-store",
-
         headers: {
           Accept: "application/json, text/html",
           "X-Requested-With": "XMLHttpRequest",
         },
-
         ...(controller ? { signal: controller.signal } : {}),
       });
 
@@ -344,18 +331,14 @@
       }
 
       const resultUrl = new URL(response.url, window.location.href);
-
       let accepted = false;
-      let rejected = false;
-
+      let rejected = false; 
       const contentType = response.headers.get("content-type") || "";
 
       // Handle JSON response
       if (contentType.includes("application/json")) {
         const data = await response.json();
-
         accepted = data.success === true || data.status === "success";
-
         rejected = data.success === false || data.status === "error";
       } else if (
         response.redirected &&
@@ -363,9 +346,7 @@
       ) {
         // Handle existing PHP redirects
         const result = resultUrl.searchParams.get("status");
-
-        rejected = result === "error";
-
+        rejected = result === "error"; 
         accepted =
           result === "success" ||
           /^\/thank-you(?:\.php)?\/?$/.test(resultUrl.pathname);
@@ -400,7 +381,6 @@
       if (timeout !== null) {
         clearTimeout(timeout);
       }
-
       busy(false);
     }
   });
