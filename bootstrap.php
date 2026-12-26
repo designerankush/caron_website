@@ -1,7 +1,7 @@
 <?php
 // bootstrap.php - safe config loader
 
-$configFile = __DIR__ . '/config.php';
+$configFile = '/etc/caroninfotech/config.php';
 $sampleFile = __DIR__ . '/config-sample.php';
 
 if (is_file($configFile)) {
