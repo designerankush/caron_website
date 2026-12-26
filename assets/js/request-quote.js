@@ -97,6 +97,7 @@ document.addEventListener("DOMContentLoaded", function () {
       });
 
       let status = "";
+      let serverMessage = "";
       const contentType = response.headers.get("content-type") || "";
 
       // Handle AJAX JSON response
@@ -104,6 +105,7 @@ document.addEventListener("DOMContentLoaded", function () {
         const data = await response.json();
 
         status = data.quote_status || data.status || "";
+        serverMessage = typeof data.message === "string" ? data.message : "";
 
         if (data.success === true || data.ok === true || status === "success") {
           status = "sent";
@@ -124,7 +126,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         showNotice("sent", messages.sent);
       } else if (["invalid", "error", "wait"].includes(status)) {
-        showNotice(status, messages[status]);
+        showNotice(status, serverMessage || messages[status]);
       } else {
         // Do not report success for an unknown response
         showNotice("error", messages.unknown);
@@ -145,6 +147,9 @@ document.addEventListener("DOMContentLoaded", function () {
       submitBtn.innerHTML = originalButton;
 
       isSubmitting = false;
+      if (window.turnstile) {
+        try { window.turnstile.reset("#ci-quote-captcha"); } catch (_) {}
+      }
     }
   });
 });
