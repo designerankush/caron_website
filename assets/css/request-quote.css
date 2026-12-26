@@ -28,7 +28,7 @@
 .ci-quote__field select option{color:#eee;background:#1b1b1b}
 .ci-quote__field textarea{min-height:188px;height:188px;resize:vertical}
 .ci-quote__field :is(input,select,textarea):focus{border-color:var(--ci-q-accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--ci-q-accent) 15%,transparent)}
-.ci-quote__submit{display:flex;align-items:center;justify-content:center;gap:5px;width:100%;min-height:50px;margin:20px 0;padding:12px 18px;background:var(--ci-q-accent);color:#080808;border:0;border-radius:100px;font-family:inherit;font-weight:700;font-size:14px;cursor:pointer;box-shadow:0 5px 25px color-mix(in srgb,var(--ci-q-accent) 19%,transparent);transition:filter .2s,transform .2s}
+.ci-quote__submit{display:flex;align-items:center;justify-content:center;gap:5px;width:100%;min-height:50px;margin:20px 0 0;padding:12px 18px;background:var(--ci-q-accent);color:#080808;border:0;border-radius:100px;font-family:inherit;font-weight:700;font-size:14px;cursor:pointer;box-shadow:0 5px 25px color-mix(in srgb,var(--ci-q-accent) 19%,transparent);transition:filter .2s,transform .2s}
 .ci-quote__submit:hover{filter:brightness(1.1);transform:translateY(-1px)}
 /* Quote Form Loading State */
 .ci-quote__submit:disabled {

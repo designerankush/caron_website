@@ -73,23 +73,23 @@ $ciQuoteNotices = [
             <label for="ci-q-message">Project details</label>
             <textarea id="ci-q-message" name="message" placeholder="Describe what you want to build, your timeline, and any key requirements..." required minlength="10" maxlength="5000" rows="4"></textarea>
           </div>
-        </div>
-
-        <div class="ci-quote__trap" aria-hidden="true">
-          <label for="ci-q-website">Leave this empty</label>
-          <input type="text" id="ci-q-website" name="website" tabindex="-1" autocomplete="off">
-        </div>
-
-        <!-- Cloudflare Turnstile CAPTCHA -->
-        <div class="ci-quote__captcha"> 
-          <div id="ci-quote-captcha"
-              class="cf-turnstile"
-              data-sitekey="0x4AAAAAAHC3kqFP3UUf5dbC"
-              data-theme="dark"
-              data-size="flexible"
-              data-action="quote"
-              data-refresh-expired="auto">
-          </div> 
+          
+          <div class="ci-quote__trap" aria-hidden="true">
+            <label for="ci-q-website">Leave this empty</label>
+            <input type="text" id="ci-q-website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+             
+          <!-- Cloudflare Turnstile CAPTCHA -->
+          <div class="ci-quote__captcha"> 
+            <div id="ci-quote-captcha"
+                class="cf-turnstile"
+                data-sitekey="0x4AAAAAAHC3kqFP3UUf5dbC"
+                data-theme="dark"
+                data-size="flexible"
+                data-action="quote"
+                data-refresh-expired="auto">
+            </div> 
+          </div>
         </div>
 
         <button class="ci-quote__submit" type="submit">Get My Free Quote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
