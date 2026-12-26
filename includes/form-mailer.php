@@ -268,9 +268,7 @@ function ci_send_auto_reply(
         );
 
         $mail->CharSet = 'UTF-8';
-
         $mail->isHTML(true);
-
         $mail->Subject = $formType === 'quote'
             ? 'We received your quote request | Caron Infotech'
             : 'Thank you for contacting us | Caron Infotech';
@@ -294,22 +292,17 @@ function ci_send_auto_reply(
             'Auto-Submitted',
             'auto-replied'
         );
-
         if (!$mail->send()) {
             return false;
         }
-
         error_log('Caron auto reply: SMTP accepted');
-
         return true;
 
     } catch (Throwable $e) {
-
         // Do not fail the original form submission
         error_log(
             'Caron auto reply failed: ' . get_class($e)
         );
-
         return false;
     }
 }
