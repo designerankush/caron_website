@@ -41,6 +41,7 @@
     .ci-quote{padding:64px 24px 76px}
     .ci-quote__wrap{grid-template-columns:1fr;gap:38px;}
     .ci-quote__grid{grid-template-columns:1fr}
+    .ci-quote__field textarea{min-height:88px;height:88px;resize:vertical}
 }
 
 @media(max-width:767px){
@@ -49,7 +50,6 @@
     .ci-quote h2{font-size:44px}
     .ci-quote__lead{font-size:16px}
     .ci-quote__card h3{font-size:22px}.ci-quote__privacy{font-size:10.5px}
-    .ci-quote__field textarea{min-height:88px;height:88px;resize:vertical}
 }
 @media(prefers-reduced-motion:reduce){
     .ci-quote *{transition:none!important}
