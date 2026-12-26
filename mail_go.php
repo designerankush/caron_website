@@ -1,91 +1,42 @@
 <?php
-use PHPMailer\PHPMailer\PHPMailer;
-use PHPMailer\PHPMailer\Exception;
-
-require __DIR__ . '/vendor/autoload.php';
-require __DIR__ . '/bootstrap.php';
-
-if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-  header('Location: contacts.php');
-  exit;
+ini_set('display_errors', '0');
+define('CI_FORM_HANDLER', true);
+require __DIR__ . '/includes/form-mailer.php';
+if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
+    ci_form_result('contact', 'invalid', 'Please submit the contact form.', 405);
 }
+$name = ci_form_value('full-name');
+$email = ci_form_value('email');
+$phone = ci_form_value('number');
+$service = ci_form_value('project');
+$message = ci_form_value('message');
+$services = ['Mobile Development', 'Web Development', 'Game Development', 'E-commerce', 'Digital Marketing', 'Others'];
 
-function ci_post($key, $default = '') {
-  return isset($_POST[$key]) ? trim((string)$_POST[$key]) : $default;
+if (strlen($name) < 3 || strlen($name) > 480
+    || !filter_var($email, FILTER_VALIDATE_EMAIL) || strlen($email) > 254
+    || !preg_match('/^[0-9+ -]{10,15}$/D', $phone)
+    || strlen(preg_replace('/\D/', '', $phone)) < 7
+    || !in_array($service, $services, true)
+    || strlen($message) < 10 || strlen($message) > 16000) {
+    ci_form_result('contact', 'invalid', 'Please complete all fields with valid details.', 422);
 }
-
-// Basic fields
-$fullName = ci_post('full-name');
-$email    = ci_post('email');
-$project  = ci_post('project');
-$number   = ci_post('number');
-$message  = ci_post('message');
-
-// Basic validation (keep simple)
-if ($fullName === '' || $email === '' || $message === '') {
-  header("Location: contacts.php?status=error");
-  exit;
-}
-
-$mail = new PHPMailer(true);
 
 try {
-  // Config (from config.php via bootstrap.php)
-  $mailHost = ci_config('mail.host');
-  $mailPort = (int) ci_config('mail.port', 587);
-  $mailUser = ci_config('mail.username');
-  $mailPass = ci_config('mail.password');
-  $mailEnc  = ci_config('mail.encryption', 'tls');
-
-  $fromEmail = ci_config('mail.from_email');
-  $fromName  = ci_config('mail.from_name', 'Caron Infotech');
-  $replyTo   = ci_config('mail.reply_to', $fromEmail);
-
-  $toEmail   = ci_config('mail.to_email', $fromEmail);
-  $toName    = ci_config('mail.to_name', 'Caron Infotech');
-
-  // Server settings
-  $mail->isSMTP();
-  $mail->Host       = $mailHost;
-  $mail->SMTPAuth   = true;
-  $mail->Username   = $mailUser;
-  $mail->Password   = $mailPass;
-  $mail->Port       = $mailPort;
-
-  // encryption
-  if ($mailEnc === 'ssl') {
-    $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
-  } else {
-    $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS; // tls
-  }
-
-  // Recipients
-  $mail->setFrom($fromEmail, $fromName);
-  $mail->addAddress($toEmail, $toName);
-  $mail->addReplyTo($replyTo, $fromName);
-
-  // Content
-  $mail->isHTML(true);
-  $mail->Subject = 'Caron Infotech contact form query';
-
-  $email_content  = '';
-  $email_content .= 'Full Name: ' . htmlspecialchars($fullName) . '<br/>';
-  $email_content .= 'Email: ' . htmlspecialchars($email) . '<br/>';
-  $email_content .= 'Project Type: ' . htmlspecialchars($project) . '<br/>';
-  $email_content .= 'Mobile: ' . htmlspecialchars($number) . '<br/>';
-  $email_content .= 'Project Details: ' . nl2br(htmlspecialchars($message)) . '<br/>';
-
-  $mail->Body    = $email_content;
-  $mail->AltBody = strip_tags(str_replace('<br/>', "\n", $email_content));
-
-  $mail->send();
-
-  // SUCCESS -> Thank you page
-  header("Location: thank-you.php");
-  exit;
-
-} catch (Exception $e) {
-  // FAILURE -> existing popup on contacts page
-  header("Location: contacts.php?status=error");
-  exit;
+    if (!ci_form_turnstile('contact')) {
+        ci_form_result('contact', 'invalid', 'Please complete the CAPTCHA verification and try again.', 422);
+    }
+    if (!ci_form_throttle('contact')) {
+        ci_form_result('contact', 'wait', 'Please wait 20 seconds before trying again.', 429);
+    }
+    $mail = ci_form_mailer($email, $name);
+    $template = require __DIR__ . '/includes/contact-email.php';
+    $mail->Subject = $template['subject'];
+    $mail->Body = $template['html'];
+    $mail->AltBody = $template['plain'];
+    if (!$mail->send()) throw new RuntimeException('SMTP submission failed');
+    error_log('Caron contact: SMTP accepted');
+    ci_form_result('contact', 'sent', 'Thank you! Your message was submitted successfully.', 200);
+} catch (Throwable $e) {
+    error_log('Caron contact: submission failed (' . get_class($e) . ')');
+    ci_form_result('contact', 'error', 'We could not send your message. Please contact us directly or try again.', 502);
 }

@@ -30,7 +30,7 @@ $ciQuoteNotices = [
     <div class="ci-quote__card">
       <h3>Tell us about your project</h3>
       <p class="ci-quote__subtitle">We reply within 24 hours with a free quote.</p>
-      <form action="/include/quote-request.php" method="post" id="ci-quote-form" class="ci-quote__form">
+      <form action="/quote-request.php" method="post" id="ci-quote-form" class="ci-quote__form">
         <div class="ci-quote__grid">
           <div class="ci-quote__field">
             <label for="ci-q-name">Full name</label>

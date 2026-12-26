@@ -130,9 +130,7 @@ if ('serviceWorker' in navigator) {
   <script src="assets/js/mobile-bottom-nav.js" defer></script>
 
   <!-- Cloudflare Turnstile -->
-  <?php if (!empty($loadTurnstile)): ?>
-    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-  <?php endif; ?>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
   <script src="assets/js/contact-us.js" defer></script>
   <script src="assets/js/request-quote.js"></script>
