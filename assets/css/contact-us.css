@@ -9,12 +9,14 @@
   overflow: hidden;
   background: var(--ci-bg);
   color: var(--ci-text);
-  padding: clamp(35px,5vw,72px) 0 clamp(70px,8vw,120px);
+  padding: 35px 0;
   font-family: inherit;
 }
 
 .ci-contact__ambient { position: absolute; z-index: -1; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 8% 5%,rgba(5,171,195,.085),transparent 43%),radial-gradient(ellipse at 97% 85%,rgba(5,171,195,.055),transparent 37%); }
-.ci-contact__ambient::after { content: ""; position: absolute; inset: 0; background-image: linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px); background-size: 56px 56px; mask-image: linear-gradient(100deg,#000,transparent 69%); opacity:.7; }
+.ci-contact__ambient::after {
+  content: ""; position: absolute; inset: 0; background-image: linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px); background-size: 56px 56px; mask-image: linear-gradient(100deg,#000,transparent 69%); opacity:.7; 
+}
 
 .ci-contact a { text-decoration: none; }
 .ci-contact a:focus-visible,.ci-contact button:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 5px; }
@@ -26,7 +28,7 @@
 .ci-contact__intro { padding-top: 7px; min-width: 0; animation: ci-contact-enter .65s both ease-out; }
 .ci-contact__eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--primary-color); font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
 .ci-contact__eyebrow span { width: 7px; height: 7px; border-radius: 50%; background: var(--primary-color); box-shadow: 0 0 14px var(--primary-color); animation: ci-contact-pulse 2.5s infinite; }
-.ci-contact h1 { font-size: clamp(46px, 5vw, 77px); font-weight: 800; letter-spacing: -.058em; line-height: 1.04; margin: 20px 0 24px; color: var(--ci-text); }
+.ci-contact h1 { font-size: clamp(46px, 3vw, 60px); font-weight: 800; line-height: 1.04; margin: 20px 0 24px; color: var(--ci-text); }
 .ci-contact h1 em { color: var(--primary-color); font-style: normal; }
 .ci-contact__lead { color: var(--ci-muted); font-size: 16px; line-height: 1.8; max-width: 475px; margin: 0 0 35px; }
 .ci-contact__details { border-top: 1px solid var(--ci-border); }
@@ -41,7 +43,7 @@
 .ci-contact__address { display: block; color: var(--ci-muted); font-size: 12px; margin-top: 5px; line-height:1.55; }
 .ci-contact__careers { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 12px; margin-top: 23px; color: var(--ci-muted); font-size: 12px; }
 .ci-contact__careers a { color: var(--primary-color); font-weight: 600; overflow-wrap:anywhere; }
-.ci-contact__card { position: relative; min-width: 0; border: 1px solid var(--ci-border); border-radius: 25px; background: linear-gradient(150deg,#17191a,#111213 62%); padding: clamp(24px,3.2vw,45px); box-shadow: 0 28px 70px #0005; animation: ci-contact-enter .7s .08s both ease-out; }
+.ci-contact__card { position: relative; min-width: 0; border: 1px solid var(--ci-border); border-radius: 25px; background: linear-gradient(150deg,#17191a,#111213 62%); padding: 35px; box-shadow: 0 28px 70px #0005; animation: ci-contact-enter .7s .08s both ease-out; }
 .ci-contact__card::before { content: ""; position: absolute; top: -1px; left: 12%; right: 12%; height: 1px; background: linear-gradient(90deg,transparent,var(--primary-color),transparent); opacity: .8; }
 .ci-contact__card-top { margin-bottom: 30px; }
 .ci-contact__card h2 { color: var(--ci-text); font-size: clamp(24px,2.6vw,34px); letter-spacing: -.045em; line-height: 1.16; font-weight: 750; margin: 0 0 10px; }
@@ -88,7 +90,7 @@
   .ci-contact__wrap { width:min(100% - 48px, 1300px); } .ci-contact__layout {gap:32px;} .ci-contact__desktop-break {display:none;} .ci-contact__card {padding:27px;} .ci-contact__form{gap:17px 12px;} 
 }
 @media(max-width:760px) {
-  .ci-contact {padding:25px 0 65px;}
+  .ci-contact {padding:25px 0 55px;}
   .ci-contact__wrap {width:calc(100% - 36px);}
   .ci-contact__breadcrumb {margin-bottom:28px;}
   .ci-contact__layout {grid-template-columns:1fr;gap:33px;}
