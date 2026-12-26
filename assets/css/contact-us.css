@@ -548,6 +548,7 @@
 }
 
 @media(prefers-reduced-motion:reduce) {
+
   .ci-contact *,
   .ci-contact *::before,
   .ci-contact *::after {
@@ -611,7 +612,6 @@
   font-size: 16px;
   line-height: 1.85;
   color: #a1a7ad;
-
   max-width: 500px;
   margin-bottom: 35px;
 }
@@ -771,57 +771,45 @@
 }
 
 /* Mobile */
-
 @media (max-width: 767px) {
-
   .ci-planning {
     padding: 55px 0;
   }
-
-  .ci-planning__container { 
+  .ci-planning__container {
     grid-template-columns: 1fr;
     gap: 35px;
   }
-
   .ci-planning__right {
     order: 2;
   }
-
   .ci-planning__left {
     position: static;
   }
-
   .ci-planning__left h2 {
     font-size: 40px;
     letter-spacing: -1.5px;
     margin-bottom: 20px;
   }
-
   .ci-planning__intro {
     font-size: 15px;
-  }
-
+  } 
   .ci-planning__card {
     padding: 24px 20px;
     border-radius: 18px;
   }
-
   .ci-planning__item {
     grid-template-columns: 42px minmax(0, 1fr);
     gap: 14px;
     padding: 23px 0;
-  }
-
+  } 
   .ci-planning__icon {
     width: 42px;
     height: 42px;
   }
-
   .ci-planning__icon svg {
     width: 22px;
     height: 22px;
   }
-
   .ci-planning__item h4 {
     font-size: 16px;
   }
@@ -831,4 +819,16 @@
   .ci-planning * {
     transition: none !important;
   }
+}
+
+/* Cloudflare CAPTCHA */
+#ci-contact-captcha {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+} 
+.cf-turnstile {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
 }

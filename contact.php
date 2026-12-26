@@ -76,6 +76,19 @@
             <label for="ci-contact-message">Project details <span>*</span></label>
             <textarea id="ci-contact-message" name="message" rows="5" minlength="10" maxlength="4000" required placeholder="Tell us about your idea, goals, timeline and requirements…"></textarea>
           </div>
+
+          <!-- Cloudflare Turnstile CAPTCHA -->
+          <div class="ci-contact__field--wide">
+            <div id="ci-contact-captcha"
+                class="cf-turnstile"
+                data-sitekey="0x4AAAAAAHC3kqFP3UUf5dbC"
+                data-theme="dark"
+                data-size="flexible"
+                data-action="contact" 
+                data-refresh-expired="auto">
+            </div>
+          </div>
+
           <div class="ci-contact__field--wide">
             <button type="submit" class="ci-contact__submit">
               <span data-contact-label>Send message</span>
@@ -98,25 +111,18 @@
 
           <!-- Scrolling Right Column -->
           <div class="ci-planning__right">
-
               <div class="ci-planning__card">
-
                   <div class="ci-planning__card-header">
-
                       <h3>Your project brief</h3>
-
                       <p>
                           Information that helps define
                           your solution.
                       </p>
-
                   </div>
 
                   <!-- Business Objectives -->
                   <div class="ci-planning__item">
-
                       <div class="ci-planning__icon">
-
                           <svg width="26" height="26"
                               viewBox="0 0 24 24"
                               fill="none"
@@ -128,12 +134,10 @@
                               <circle cx="12" cy="12" r="5"/>
                               <circle cx="12" cy="12" r="1"/>
                           </svg>
-
                       </div>
 
                       <div>
                           <h4>Business Objectives</h4>
-
                           <p>
                               Define your goals, target audience,
                               business challenges and expected outcomes.
@@ -142,14 +146,11 @@
                               business value.
                           </p>
                       </div>
-
                   </div>
 
                   <!-- Product Requirements -->
                   <div class="ci-planning__item">
-
                       <div class="ci-planning__icon">
-
                           <svg width="26" height="26"
                               viewBox="0 0 24 24"
                               fill="none"
@@ -161,27 +162,22 @@
                               <path d="m2 12 10 5 10-5"/>
                               <path d="m2 17 10 5 10-5"/>
                           </svg>
-
                       </div>
 
                       <div>
                           <h4>Product Requirements</h4>
-
                           <p>
                               Outline essential features, user roles,
                               platform requirements and key
                               functionalities. This helps establish
                               the foundation for your product.
                           </p>
-                      </div>
-
+                      </div> 
                   </div>
 
                   <!-- Existing Systems -->
                   <div class="ci-planning__item">
-
                       <div class="ci-planning__icon">
-
                           <svg width="26" height="26"
                               viewBox="0 0 24 24"
                               fill="none"
@@ -196,28 +192,23 @@
                               <rect x="16" y="16"
                                     width="6" height="6" rx="1"/>
                               <path d="M12 8v4M5 16v-4h14v4"/>
-                          </svg>
-
+                          </svg> 
                       </div>
 
                       <div>
-                          <h4>Existing Systems & Integrations</h4>
-
+                          <h4>Existing Systems & Integrations</h4> 
                           <p>
                               Share details about your current software,
                               third-party services, APIs, databases
                               and migration requirements so we can
                               plan a seamless integration strategy.
                           </p>
-                      </div>
-
+                      </div> 
                   </div>
 
                   <!-- Delivery Expectations -->
                   <div class="ci-planning__item">
-
-                      <div class="ci-planning__icon">
-
+                      <div class="ci-planning__icon"> 
                           <svg width="26" height="26"
                               viewBox="0 0 24 24"
                               fill="none"
@@ -229,13 +220,11 @@
                                     width="18" height="16" rx="2"/>
                               <path d="M16 3v4M8 3v4M3 10h18"/>
                               <path d="m8 15 2 2 5-5"/>
-                          </svg>
-
+                          </svg> 
                       </div>
 
                       <div>
-                          <h4>Delivery Expectations</h4>
-
+                          <h4>Delivery Expectations</h4> 
                           <p>
                               Identify your preferred launch timeline,
                               development priorities, important
@@ -243,14 +232,11 @@
                               to establish a realistic delivery plan.
                           </p>
                       </div>
-
                   </div>
 
                   <!-- Technical Considerations -->
                   <div class="ci-planning__item">
-
-                      <div class="ci-planning__icon">
-
+                      <div class="ci-planning__icon"> 
                           <svg width="26" height="26"
                               viewBox="0 0 24 24"
                               fill="none"
@@ -274,7 +260,6 @@
                           </p>
                       </div>
                   </div>
-
               </div> 
           </div> 
 
@@ -329,6 +314,8 @@
     </div> 
 </section>
 
+<!-- Cloudflare Turnstile -->
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script src="assets/js/contact-us.js" defer></script>
 
 <?php include 'includes/footer.php'; ?>
