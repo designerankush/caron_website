@@ -38,7 +38,7 @@ $ciQuoteNotices = [
           </div>
           <div class="ci-quote__field">
             <label for="ci-q-email">Email</label>
-            <input id="ci-q-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required maxlength="254">
+            <input id="ci-q-email" name="email" type="email" placeholder="email@domain.com" autocomplete="email" required maxlength="254">
           </div>
           <div class="ci-quote__field">
             <label for="ci-q-phone">Phone / WhatsApp</label>
