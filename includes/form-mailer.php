@@ -102,7 +102,7 @@ function ci_form_throttle(string $form): bool {
 function ci_form_mailer(string $email, string $name): \PHPMailer\PHPMailer\PHPMailer {
     global $config;
     $root = dirname(__DIR__);
-    if (!is_readable($root . '/config.php')) {
+    if (!is_readable('/etc/caroninfotech/config.php')) {
         error_log('Caron forms: Mail config unavailable');
         throw new RuntimeException('Mail config unavailable');
     }
