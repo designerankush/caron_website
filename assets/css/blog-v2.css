@@ -32,7 +32,8 @@
 .ci-blog-author strong,.ci-blog-author small{display:block}.ci-blog-author strong{font-size:14px;font-weight:650}.ci-blog-author small{font-size:12px;color:var(--blog-muted)}
 .ci-blog-round{width:49px;height:49px;border-radius:50%;background:var(--blog-accent);color:#082025!important;display:grid;place-items:center;font-size:23px;flex:none}
 .ci-blog-round:hover{background:#58d6e4}
-.ci-blog-section{padding:clamp(55px,7vw,95px) 0}.ci-blog-section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:25px;margin-bottom:30px}
+.ci-blog-section{padding:50px 0}
+ci-blog-section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:25px;margin-bottom:30px}
 .ci-blog-search{display:flex;align-items:center;gap:8px;border:1px solid #3b5156;background:#111b1e;border-radius:9px;padding:6px;width:min(100%,350px)}
 .ci-blog-search input{min-width:0;flex:1;background:transparent;color:var(--blog-text);border:0;outline-offset:0;padding:8px 9px;font-size:14px}.ci-blog-search input::placeholder{color:#93a7ad}
 .ci-blog-search button,.ci-blog-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--blog-accent);color:#081d21!important;border:0;border-radius:7px;font-weight:650;font-size:13px;padding:10px 16px;white-space:nowrap;cursor:pointer}
@@ -90,6 +91,7 @@
     .ci-blog-feature-image{aspect-ratio:auto}
     .ci-blog-article-grid{grid-template-columns:minmax(170px,.3fr) minmax(0,1fr);gap:25px}
     .ci-blog-sidebar{top:95px}
+    .ci-blog-section{padding:30px 0}
 }
 @media(max-width:767px){
     .ci-blog-hero-copy,.ci-blog-feature,.ci-blog-detail-header-grid,.ci-blog-article-grid{grid-template-columns:1fr}
