@@ -4,7 +4,7 @@ $currentPage = basename($_SERVER['PHP_SELF']);
 
 // All service-related pages
 $servicePages = [
-  'service.php',
+  'services.php',
   'saas-development.php',
   'web-development.php',
   'mobile-development.php',
@@ -37,7 +37,7 @@ $servicePages = [
 
             <li class="cs-has_dropdown <?= in_array($currentPage, $servicePages) ? 'active' : '' ?>">
                 <div class="cn-parent">
-                    <a href="service.php">
+                    <a href="services.php">
                         <span class="cn-drawer__nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
                                 aria-hidden="true">

@@ -22,7 +22,7 @@
             <p>Don't settle for mediocrity if you can partner with us and experience the ultimate in software
               development.</p>
             <div class="cs-height_45 cs-height_lg_20"></div>
-            <a href="service.php" class="cs-text_btn wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay="0.2s">
+            <a href="services.php" class="cs-text_btn wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay="0.2s">
               <span>See All Services</span>
               <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path
@@ -335,7 +335,7 @@
     <div class="cs-section_heading cs-style1 text-center pt-4 pt-xl-5 pb-4">
       <h3 class="cs-section_subtitle">Our Case Study</h3>
       <h2 class="cs-section_title">Our Top Rated Portfolio</h2>
-      <a href="service.php" class="cs-text_btn wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay="0.2s">
+      <a href="services.php" class="cs-text_btn wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay="0.2s">
         <span>View all</span>
         <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path

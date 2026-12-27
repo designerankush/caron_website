@@ -12,7 +12,7 @@ return [
     'desc'  => "Discover Caron Infotech's mission to empower entrepreneurs with innovative tech solutions in web, mobile, blockchain, and AI development.",
     'focus' => 'Web, Mobile, Blockchain, and AI Development',
   ],
-  'service.php' => [
+  'services.php' => [
     'title' => 'Custom Software, Web, Mobile & AI Solutions | Caron Infotech Services',
     'desc'  => 'Explore Caron Infotech’s expert services in web, mobile, AI, and software development. We help turn your digital ideas into successful solutions.',
     'focus' => 'Software & SaaS Development Services',

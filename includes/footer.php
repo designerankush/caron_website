@@ -31,58 +31,7 @@
   </section> -->
   <!-- End CTA -->
 
-<?php include 'mobile-bottom-nav.php'; ?>
-
-<!-- Quote Modal -->
-<div class="cs-modal" id="quoteModal">
-  <div class="cs-modal-overlay"></div>
-
-  <div class="cs-modal-content">
-    <button class="cs-modal-close" id="closeQuoteModal">&times;</button>
-
-    <h2 class="cs-modal-title">Let’s Get Started</h2>
-    <p class="cs-modal-subtitle">
-      Tell us about your project and we’ll get back to you shortly.
-    </p>
-
-    <form action="mail_go.php" method="POST" class="cs-form">
-
-      <div class="cs-form-group">
-        <input type="text" name="full-name" placeholder="Full Name*" required>
-      </div>
-
-      <div class="cs-form-group">
-        <input type="email" name="email" placeholder="Email Address*" required>
-      </div>
-
-      <div class="cs-form-group">
-        <input type="text" name="number" placeholder="Phone Number">
-      </div>
-
-      <div class="cs-form-group">
-        <select name="project" required>
-          <option value="">Select Project Type*</option>
-          <option>SaaS Development</option>
-          <option>Web Development</option>
-          <option>Mobile App Development</option>
-          <option>UI / UX Design</option>
-          <option>Game Development</option>
-          <option>Automation & Integrations</option>
-        </select>
-      </div>
-
-      <div class="cs-form-group">
-        <textarea name="message" rows="4" placeholder="Tell us about your project"></textarea>
-      </div>
-
-      <button type="submit" class="cs-btn cs-style1 w-100">
-        Submit Request
-      </button>
-
-    </form>
-  </div>
-</div>
-
+  <?php include 'mobile-bottom-nav.php'; ?>
 
 <!-- PWD -->
 <script>
