@@ -36,6 +36,22 @@ if (!$job || !$slug) {
   exit;
 }
 
+// Validate Turnstile BEFORE processing or moving the uploaded resume.
+define('CI_FORM_HANDLER', true);
+require_once __DIR__ . '/includes/form-mailer.php';
+
+try {
+  if (!ci_form_turnstile('career')) {
+    header('Location: /career?slug=' . rawurlencode($slug) . '&status=captcha#apply', true, 303);
+    exit;
+  }
+} catch (Throwable $e) {
+  // Fail closed; never log the secret, token or applicant data.
+  error_log('Caron careers: Turnstile verification unavailable');
+  header('Location: /career?slug=' . rawurlencode($slug) . '&status=error#apply', true, 303);
+  exit;
+}
+
 $full  = ci_clean_str($_POST['full_name'] ?? '');
 $email = filter_var($_POST['email'] ?? '', FILTER_VALIDATE_EMAIL);
 $phone = ci_clean_str($_POST['phone'] ?? '');

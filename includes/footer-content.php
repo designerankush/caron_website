@@ -87,8 +87,8 @@
                 <ul>
                     <li><a href="about.php">About Us</a></li>
                     <li><a href="portfolio.php">Portfolio</a></li>
-                    <li><a href="careers.php">Careers</a></li>
                     <li><a href="services.php">Services</a></li>
+                    <li><a href="careers.php">Careers</a></li>
                     <li><a href="blog.php">Blog</a></li>
                     <li><a href="faq.php">FAQ</a></li>
                 </ul>

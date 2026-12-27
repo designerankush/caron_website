@@ -53,6 +53,16 @@
       if(document.documentElement.hasAttribute('data-preview')){
         event.preventDefault();alert('Preview only — no application or resume was sent.');return;
       }
+      const captchaError=form.querySelector('[data-cr-captcha-error]');
+      const token=new FormData(form).get('cf-turnstile-response');
+      if(captchaError && (typeof token!=='string'||!token.trim())){
+        event.preventDefault();
+        captchaError.textContent='Please complete the CAPTCHA verification.';
+        captchaError.hidden=false;
+        captchaError.focus();
+        return;
+      }
+      if(captchaError)captchaError.hidden=true;
       submit.disabled=true;label.textContent='Submitting application…';
     });
     window.addEventListener('pageshow',()=>{submit.disabled=false;label.textContent=normal});
