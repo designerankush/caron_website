@@ -1,7 +1,8 @@
 <?php
-$loadTurnstile = true;
-include 'includes/header.php';
+  $loadTurnstile = true;
+  include 'includes/header.php';
 ?>
+
 <link rel="stylesheet" href="/assets/css/about-us.css">
 
 <main class="ci-about">
@@ -408,4 +409,4 @@ include 'includes/header.php';
 })();
 </script>
 
-<?php include '/includes/footer.php'; ?>
+<?php include 'includes/footer.php'; ?>
