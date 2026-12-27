@@ -2,8 +2,8 @@
 .ci-detail h1,.ci-detail h2,.ci-detail h3,.ci-detail p{margin:0}
 .ci-detail h1,.ci-detail h2,.ci-detail h3{letter-spacing:-.04em;line-height:1.12;color:var(--ci-text)}
 .ci-detail h1{font-size: clamp(44px, 4vw, 70px)}
-.ci-detail h2{font-size:clamp(32px,4vw,54px);font-weight:600}
-.ci-detail h3{font-size:clamp(20px,2vw,27px);font-weight:600}
+.ci-detail h2{font-size:clamp(32px,4vw,50px);font-weight:600}
+.ci-detail h3{font-size:clamp(20px,2vw,30px);font-weight:600}
 .ci-detail h1 span,.ci-detail h2 span{color:var(--primary-color)}
 .ci-detail p{line-height:1.7;color:var(--ci-muted);font-size:16px}
 .ci-detail a{color:inherit;text-decoration:none}
@@ -74,6 +74,7 @@
 .ci-detail [id]{scroll-margin-top:105px}
 @media(max-width:991px){
     .ci-detail__hero{padding-top:35px; padding-bottom: 40px;}
+    .ci-detail h1 { font-size: 40px;}
     .ci-detail__hero-grid{gap:26px}
     .ci-detail__visual{min-height:320px}
     .ci-detail__cap-grid{grid-template-columns:repeat(2,minmax(0,1fr))}

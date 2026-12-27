@@ -2,7 +2,9 @@
 $loadTurnstile = true;
 include 'includes/header.php';
 ?>
-<link rel="stylesheet" href="/assets/css/service-detail.css?v=4">
+
+<link rel="stylesheet" href="/assets/css/service-detail.css">
+
 <main class="ci-detail" data-service-page="saas-development">
   <section class="ci-detail__hero" aria-labelledby="ci-saas-development-title">
     <div class="container">
@@ -87,5 +89,6 @@ include 'includes/header.php';
     </div>
   </section>
 </main>
-<script src="/assets/js/service-detail.js?v=4" defer></script>
+
+<script src="/assets/js/service-detail.js" defer></script>
 <?php include 'includes/footer.php'; ?>
