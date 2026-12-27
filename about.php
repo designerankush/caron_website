@@ -264,6 +264,14 @@
             <a class="ci-about__social" href=" target="_blank" rel="noopener noreferrer" aria-label="Meenakshi on LinkedIn">LinkedIn <span aria-hidden="true">↗</span></a>
           </div>
         </article>
+        <article class="ci-about__person">
+          <div class="ci-about__portrait"><img src="assets/img/female-placeholder.webp" alt="Pragya" loading="lazy"></div>
+          <div class="ci-about__person-info">
+            <span>Sr. Shopify Developer</span>
+            <h3>Pragya</h3>
+            <a class="ci-about__social" href=" target="_blank" rel="noopener noreferrer" aria-label="Pragya on LinkedIn">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
       </div>
       <div class="ci-about__careers">
         <p>Interested in joining our team?</p>
