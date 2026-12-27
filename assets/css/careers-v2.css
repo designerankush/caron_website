@@ -118,3 +118,43 @@
 @media(prefers-reduced-motion:reduce){
     .cr-page *{transition:none!important}.cr-btn:hover{transform:none}
 }
+
+/* Form submission state */
+.cr-apply input:disabled,
+.cr-apply textarea:disabled,
+.cr-apply select:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+.cr-apply form.is-submitting .cr-captcha {
+    opacity: .6;
+    pointer-events: none;
+}
+
+.cr-submit.is-loading {
+    opacity: .8;
+    cursor: wait;
+    justify-content: center;
+}
+.cr-submit.is-loading > span:last-child {
+    display: none;
+}
+
+/* Button spinner */
+.cr-submit.is-loading::before {
+    content: "";
+    width: 19px;
+    height: 19px;
+    border: 2px solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    animation: cr-spin .7s linear infinite;
+}
+
+@keyframes cr-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.cr-apply .cr-notice {margin-top: 15px;}

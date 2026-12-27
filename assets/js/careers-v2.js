@@ -1,75 +1,140 @@
-(() => {
-  'use strict';
-  const filter=document.querySelector('[data-cr-filter]');
-  if (filter) {
-    const cards=[...document.querySelectorAll('[data-cr-job]')];
-    const count=document.querySelector('[data-cr-count]');
-    const empty=document.querySelector('[data-cr-empty]');
-    function render(updateUrl=true) {
-      const params=new FormData(filter);
-      const q=(params.get('q')||'').trim().toLowerCase();
-      let n=0;
-      cards.forEach(card=>{
-        const matches=(!q || card.dataset.search.toLowerCase().includes(q))
-          && ['dept','loc','type','exp'].every(k=>!params.get(k)||card.dataset[k]===params.get(k));
-        card.hidden=!matches;
-        if(matches)n++;
-      });
-      count.textContent=n+' '+(n===1?'position':'positions')+' available';
-      empty.hidden=n!==0;
-      if(updateUrl && !document.documentElement.hasAttribute('data-preview')){
-        const url=new URL(location.href);
-        ['q','dept','loc','type','exp'].forEach(k=>{const v=params.get(k);if(v)url.searchParams.set(k,v);else url.searchParams.delete(k)});
-        history.replaceState(null,'',url);
-      }
-    }
-    filter.addEventListener('input',()=>render());
-    filter.addEventListener('change',()=>render());
-    filter.addEventListener('submit',e=>{e.preventDefault();render()});
-    document.querySelectorAll('[data-cr-clear]').forEach(a=>a.addEventListener('click',e=>{
-      e.preventDefault(); [...filter.elements].forEach(el=>{if(el.name)el.value=''});
-      render();
-    }));
-    render(false);
+let isSubmitting = false;
+let noticeTimer;
+
+const notice = document.createElement("div");
+
+notice.className = "cr-notice";
+notice.setAttribute("role", "status");
+notice.setAttribute("aria-live", "polite");
+notice.hidden = true;
+
+submit.insertAdjacentElement("afterend", notice);
+
+function showNotice(message, success = false) {
+  clearTimeout(noticeTimer);
+
+  notice.className = "cr-notice " + (success ? "cr-success" : "cr-error");
+
+  notice.textContent = message;
+  notice.hidden = false;
+
+  if (success) {
+    noticeTimer = setTimeout(() => {
+      notice.hidden = true;
+    }, 7000);
   }
-  document.querySelectorAll('[data-cr-apply]').forEach(form=>{
-    const resume=form.elements.resume;
-    const filename=form.querySelector('[data-cr-filename]');
-    const error=form.querySelector('[data-cr-file-error]');
-    const submit=form.querySelector('button[type=submit]');
-    const label=form.querySelector('[data-cr-submit-label]');
-    const normal=label.textContent;
-    function validateFile(){
-      let message='';const file=resume.files[0];
-      if(file && (!/\.(pdf|doc|docx)$/i.test(file.name)||file.size===0||file.size>5*1024*1024))message='Choose a PDF, DOC or DOCX file between 1 byte and 5 MB.';
-      resume.setCustomValidity(message);
-      error.textContent=message;error.hidden=!message;
-      filename.textContent=file?file.name:'Choose your resume';
-      return !message;
+}
+
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+
+  if (isSubmitting) return;
+
+  notice.hidden = true;
+
+  // Validate form
+  if (!validateFile() || !form.checkValidity()) {
+    form.reportValidity();
+    return;
+  }
+
+  // Collect form data before disabling fields
+  const formData = new FormData(form);
+  const token = formData.get("cf-turnstile-response");
+
+  const captchaError = form.querySelector("[data-cr-captcha-error]");
+
+  // CAPTCHA validation
+  if (typeof token !== "string" || !token.trim()) {
+    if (captchaError) {
+      captchaError.textContent = "Please complete the CAPTCHA verification.";
+
+      captchaError.hidden = false;
+      captchaError.focus();
     }
-    resume.addEventListener('change',validateFile);
-    form.addEventListener('submit',event=>{
-      if(!validateFile()||!form.checkValidity()){event.preventDefault();form.reportValidity();return}
-      if(document.documentElement.hasAttribute('data-preview')){
-        event.preventDefault();alert('Preview only — no application or resume was sent.');return;
-      }
-      const captchaError=form.querySelector('[data-cr-captcha-error]');
-      const token=new FormData(form).get('cf-turnstile-response');
-      if(captchaError && (typeof token!=='string'||!token.trim())){
-        event.preventDefault();
-        captchaError.textContent='Please complete the CAPTCHA verification.';
-        captchaError.hidden=false;
-        captchaError.focus();
-        return;
-      }
-      if(captchaError)captchaError.hidden=true;
-      submit.disabled=true;label.textContent='Submitting application…';
-    });
-    window.addEventListener('pageshow',()=>{submit.disabled=false;label.textContent=normal});
+
+    return;
+  }
+
+  if (captchaError) captchaError.hidden = true;
+
+  isSubmitting = true;
+
+  // Disable all enabled form fields
+  const fields = [
+    ...form.querySelectorAll("input, select, textarea, button"),
+  ].filter((field) => !field.disabled);
+
+  fields.forEach((field) => {
+    field.disabled = true;
   });
-  const notice=document.querySelector('[data-cr-status]');
-  if(notice){
-    if(notice.dataset.crStatus==='success')window.setTimeout(()=>{notice.hidden=true},7000);
-    const url=new URL(location.href);url.searchParams.delete('status');history.replaceState(null,'',url);
+
+  // Show loading state
+  form.classList.add("is-submitting");
+  form.setAttribute("aria-busy", "true");
+  submit.classList.add("is-loading");
+
+  label.textContent = "Submitting application…";
+
+  try {
+    const response = await fetch(form.action, {
+      method: "POST",
+      body: formData,
+      credentials: "same-origin",
+      redirect: "follow",
+    });
+
+    const result = new URL(response.url);
+    const status = result.searchParams.get("status");
+
+    if (
+      response.ok &&
+      response.redirected &&
+      result.origin === window.location.origin &&
+      /^\/career(?:\.php)?\/?$/.test(result.pathname) &&
+      status === "success"
+    ) {
+      form.reset();
+      validateFile();
+
+      showNotice(
+        "Thank you! Your application has been submitted successfully.",
+        true
+      );
+    } else if (status === "captcha") {
+      showNotice("Please complete a fresh CAPTCHA verification and try again.");
+    } else if (status === "error") {
+      showNotice("Unable to submit your application. Please try again.");
+    } else {
+      showNotice(
+        "We could not confirm your submission. Please contact HR before trying again."
+      );
+    }
+  } catch (error) {
+    showNotice(
+      "We could not confirm your submission. Please contact HR before trying again."
+    );
+  } finally {
+    // Enable fields again
+    fields.forEach((field) => {
+      field.disabled = false;
+    });
+
+    isSubmitting = false;
+
+    form.classList.remove("is-submitting");
+    form.removeAttribute("aria-busy");
+
+    submit.classList.remove("is-loading");
+    label.textContent = normal;
+
+    // Reset only the career CAPTCHA
+    if (window.turnstile) {
+      try {
+        window.turnstile.reset("#ci-career-captcha");
+      } catch (error) {
+        console.warn("CAPTCHA reset unavailable.");
+      }
+    }
   }
-})();
+});
