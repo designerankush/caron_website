@@ -100,21 +100,7 @@
 .ci-service__delivery-list article>span{display:grid;place-items:center;flex:none;width:31px;height:31px;color:var(--primary-color);background:#19353b;border:1px solid #3c686d;border-radius:50%;font-size:15px;font-weight:700}
 .ci-service__delivery-list h3{font-size:19px;margin-bottom:7px;letter-spacing:-.02em}
 .ci-service__delivery-list p{font-size:14px;line-height:1.7;color:var(--sv-muted)}
-.ci-service__reviews{border-top:1px solid var(--sv-line);background:#0d1213}
-.ci-service__reviews .ci-service__section-head{margin-bottom:24px}
-.ci-service__review-controls{display:flex;gap:9px;margin-top:16px}
-.ci-service__review-controls button{display:grid;place-items:center;width:43px;height:43px;background:#193237;border:1px solid #426268;border-radius:50%;color:#d6eeee;font-size:21px;cursor:pointer}
-.ci-service__review-controls button:not(:disabled):hover{background:var(--primary-color);color:#071418}
-.ci-service__review-controls button:disabled{opacity:.35;cursor:default}
-.ci-service__review-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 36px)/3);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:5px 1px 17px;scrollbar-color:#4b777d #172427;scrollbar-width:thin}
-.ci-service__review{display:flex;flex-direction:column;min-width:0;scroll-snap-align:start;border:1px solid #334448;background:linear-gradient(140deg,#183237,#101819 72%);border-radius:17px;padding:26px}
-.ci-service__quote{color:var(--primary-color);font-size:62px;line-height:.7;margin-bottom:17px}
-.ci-service__review blockquote{color:#dce4e5;font-size:15px;line-height:1.82;margin:0 0 25px;padding:0;border:0;background:none;flex:1;font-style:normal;font-weight:400}
-.ci-service__review figcaption{display:flex;align-items:center;gap:11px;border-top:1px solid #32474b;padding-top:16px}
-.ci-service__avatar{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;background:#25474c;color:#79c8ce;font-size:14px;flex:none}
-.ci-service__review figcaption strong,.ci-service__review figcaption small{display:block}
-.ci-service__review figcaption strong{font-size:14px;font-weight:650;line-height:1.4}
-.ci-service__review figcaption small{font-size:12px;color:var(--sv-muted);margin-top:4px}
+
 @media(max-width:1199px){
     .ci-service__hero-grid{gap:35px}.ci-service__card-body{padding:20px}
     .ci-service__card h3{font-size:23px}

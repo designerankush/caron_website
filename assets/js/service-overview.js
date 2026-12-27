@@ -91,28 +91,5 @@
     updateStack();
     stackControls.hidden = false;
   }
-  const reviews = page.querySelector('[data-ci-review-track]');
-  const controls = page.querySelector('[data-ci-review-controls]');
-  const prev = page.querySelector('[data-ci-review-prev]');
-  const next = page.querySelector('[data-ci-review-next]');
-  if (reviews && controls && prev && next) {
-    function update() {
-      const max = reviews.scrollWidth - reviews.clientWidth;
-      prev.disabled = reviews.scrollLeft <= 2;
-      next.disabled = reviews.scrollLeft >= max - 2;
-      controls.hidden = max <= 2;
-    }
-    function move(direction) {
-      const first = reviews.querySelector('.ci-service__review');
-      if (!first) return;
-      const gap = parseFloat(getComputedStyle(reviews).columnGap) || 0;
-      reviews.scrollBy({ left: direction * (first.getBoundingClientRect().width + gap), behavior: reduced.matches ? 'auto' : 'smooth' });
-    }
-    prev.addEventListener('click', () => move(-1));
-    next.addEventListener('click', () => move(1));
-    reviews.addEventListener('scroll', update, {passive:true});
-    window.addEventListener('resize', update);
-    if ('ResizeObserver' in window) new ResizeObserver(update).observe(reviews);
-    update();
-  }
+   
 })();

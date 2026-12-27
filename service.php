@@ -321,27 +321,9 @@ include 'includes/header.php';
       </div>
     </div>
   </section>
-
-  <section class="ci-service__section ci-service__reviews" aria-labelledby="ci-service-review-title">
-    <div class="container">
-      <div class="ci-service__section-head">
-        <div><p class="ci-service__eyebrow">Client feedback</p><h2 id="ci-service-review-title">What clients <span>say about us.</span></h2></div>
-        <div><p>Hear from clients who've worked with Caron Infotech.</p><div class="ci-service__review-controls" data-ci-review-controls hidden><button type="button" data-ci-review-prev aria-label="Previous reviews">←</button><button type="button" data-ci-review-next aria-label="Next reviews">→</button></div></div>
-      </div>
-      <div class="ci-service__review-track" data-ci-review-track tabindex="0" aria-label="Client testimonials">
-        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>They brought a wealth of knowledge and expertise to the project, offering valuable insights and suggestions that greatly enhanced the final product. The attention to detail and dedication to meeting deadlines were particularly impressive, ensuring that the project was completed on schedule and to a high standard.</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">BC</span><span><strong>Brian CS</strong><small>HTC website</small></span></figcaption></figure>
-        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>Work was completed to a high standard and in accordance with our brief. We can highly recommend Caron Infotech</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">WG</span><span><strong>WetSpot group</strong><small>Mini Hearts</small></span></figcaption></figure>
-        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>Manish was very knowledgeable and on point with my project. 5 stars isn&#x27;t enough!</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">AW</span><span><strong>Astrology Website</strong><small>Psychic Wayne</small></span></figcaption></figure>
-        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>Very hard working and excellent communication. We will continue to work with Caron Infotech on this project and many others</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">AA</span><span><strong>Alejandro Anilo</strong><small>T-Shirt design app</small></span></figcaption></figure>
-        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>Very good experience working with Caron Infotech</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">BQ</span><span><strong>Bible Quiz App</strong><small>EMMANUEL AKPAKWU</small></span></figcaption></figure>
-        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>They very SKILLED at work, He completes the work and helps the project with his ROBUST approach. Will re-hire again</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">EK</span><span><strong>Elgun Karimov</strong><small>CELT English QUİZ app</small></span></figcaption></figure>
-        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>They are incredibly good, he had already seen that the work needed to be done, communicated the need and did it by the time I wrote up the contract. Look, hes a hard worker and ensures that you get what you need in order to go live, thats all that any client wants.&quot;</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">HT</span><span><strong>Hiria Te Rangi</strong><small>Custom sensor App build</small></span></figcaption></figure>
-        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>Postpartum doula &amp; Lactation Counselor website work done: &quot;Caron Infotech was able to help me start from scratch and put together some mock up designs for all of the pages on my website. He was a very fast worker and responded very quickly to any questions I had. He is very knowledgeable and was able to make several designs for me to choose from. I unfortunately could not afford to have him fully develop my website because I had a problem with my bank. I had to end the project after the mock up portion was completed. But I would use him again in the future and will highly recommend him to people who are looking for a fast competent developer who is versed in all of the code languages</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">KA</span><span><strong>Kelly Arias</strong></span></figcaption></figure>
-        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>Manish was very responsive and completed the work quickly and was able to adapt when changes were required.</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">JC</span><span><strong>Jarryd Christnsen</strong></span></figcaption></figure>
-      </div>
-    </div>
-  </section>
+ 
 </main>
 
-<script src="/assets/js/service-overview.js?v=8" defer></script>
+<script src="/assets/js/service-overview.js" defer></script>
+
 <?php include 'includes/footer.php'; ?>
