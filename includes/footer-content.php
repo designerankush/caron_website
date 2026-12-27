@@ -142,20 +142,7 @@
                             <span>hr@caroninfotech.com</span>
                         </a>
                     </li>
-
-                    <!-- Get a Quote -->
-                    <!-- <li>
-                        <a href="#contact">
-                            <svg class="ci-footer__contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                                stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
-                                aria-hidden="true">
-                                <rect x="5" y="3" width="14" height="18" rx="2" />
-                                <path d="M8 8h8M8 12h8M8 16h5" />
-                            </svg>
-                            <span>Get a Quote</span>
-                        </a>
-                    </li> -->
-
+  
                     <!-- Start a Project -->
                     <li>
                         <a href="start-a-project.php">
@@ -213,8 +200,7 @@
 
         <span class="cs-scrollup">
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M0 10L1.7625 11.7625L8.75 4.7875V20H11.25V4.7875L18.225 11.775L20 10L10 0L0 10Z"
-                    fill="currentColor" />
+                <path d="M0 10L1.7625 11.7625L8.75 4.7875V20H11.25V4.7875L18.225 11.775L20 10L10 0L0 10Z" fill="currentColor" />
             </svg>
         </span>
 
