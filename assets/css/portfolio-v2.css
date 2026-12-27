@@ -94,3 +94,16 @@
 .ci-pf-dialog-stage [data-pf-prev]{left:8px}.ci-pf-dialog-stage [data-pf-next]{right:8px}
 .ci-pf-dialog-slider [hidden]{display:none!important}
 .lg-outer.ci-pf-lightbox.lg-hide-items .lg-prev,.lg-outer.ci-pf-lightbox.lg-hide-items .lg-next,.lg-outer.ci-pf-lightbox.lg-hide-items .lg-toolbar{opacity:1;transform:none}
+
+.ci-pf-grid.ci-pf-isotope {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    transition: height 0.42s ease;
+}
+.ci-pf-isotope .ci-pf-card {
+    transition: border-color 0.25s, box-shadow 0.25s;
+}
+.ci-pf-isotope .ci-pf-card:hover {
+    transform: none;
+}
