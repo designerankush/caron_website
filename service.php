@@ -1,1306 +1,347 @@
-<?php include 'includes/header.php'; ?>
+<?php
+$loadTurnstile = true;
+include 'includes/header.php';
+?>
 
-  <!-- Start Hero -->
-  <div class="cs-page_heading cs-style1 cs-center text-center cs-bg" data-src="assets/img/service_hero_bg.jpeg">
-    <div class="container">
-      <div class="cs-page_heading_in">
-        <h1 class="cs-page_title cs-font_50 cs-white_color">Services</h1>
-        <ol class="breadcrumb text-uppercase">
-          <li class="breadcrumb-item"><a href="index.php">Home</a></li>
-          <li class="breadcrumb-item active">Services</li>
-        </ol>
-      </div>
-    </div>
-  </div>
-  <!-- End Hero -->
-  <div class="cs-height_100 cs-height_lg_80"></div>
-  <!-- Start Service Section -->
-  <section class="cs-shape_wrap_4 cs-parallax">
-    <div class="cs-shape_4 cs-to_up"></div>
-    <div class="cs-shape_4 cs-to_right"></div>
-    <div class="container">
-      <div class="row">
-        <div class="col-12">
-          <div class="cs-section_heading cs-style1">
-            <h3 class="cs-section_subtitle">Tailored Product Development Services</h3>
-            <h2 class="cs-section_title">Services we can help you with</h2>
-          </div>
-          <div class="cs-height_50 cs-height_lg_45"></div>
+<link rel="stylesheet" href="/assets/css/service-overview.css">
+
+<main class="ci-service">
+  <section class="ci-service__hero" aria-labelledby="ci-service-title">
+    <div class="container ci-service__hero-grid">
+      <div>
+        <nav class="ci-service__crumb" aria-label="Breadcrumb">
+          <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Services</span>
+        </nav>
+        <p class="ci-service__eyebrow">Digital product &amp; software engineering</p>
+        <h1 id="ci-service-title">Technology that<br>moves your <span>business forward.</span></h1>
+        <p class="ci-service__lead">We combine product strategy, thoughtful design and modern engineering to build digital solutions that solve real problems — from an ambitious idea to an evolving enterprise system.</p>
+        <div class="ci-service__actions">
+          <a class="ci-service__button" href="#ci-service-catalog">Explore our services <span aria-hidden="true">↓</span></a>
+          <a class="ci-service__link" href="/start-a-project">Discuss your project <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-
-      <div class="row">
-        <div class="col-md-4">
-          <a href="saas-development.php" class="services_link">
-            <div class="services_block">
-              <em><img src="assets/img/icons/services/Web-Development.svg" alt="Web Development" width="40" /></em>
-              <h4 class="h5 mb-2">SaaS development, Product development </h4>
-              <p><strong>Custom Solutions for a Dynamic Online Presence</strong> <br />
-                In today's digital age, a website is the cornerstone of any business. At Caron Infotech, we understand
-                this. Our web development team is adept at creating websites that are not only visually stunning but are
-                also optimized for performance, accessibility, and user experience.
-                <br /> From robust eCommerce platforms to dynamic content management systems, our solutions are tailored
-                to meet your business's unique needs and objectives.
-              </p>
-            </div>
-          </a>
-      </div>
-
-        <div class="col-md-4">
-          <a href="mobile-development.php" class="services_link">
-            <div class="services_block">
-              <em><img src="assets/img/icons/services/Mobile-Development.svg" alt="" width="40" /></em>
-              <h4 class="h5 mb-2">Mobile App Development</h4>
-              <p><strong>Bridging the Gap Between Users and Technology</strong> <br />
-                With the majority of internet traffic coming from mobile devices almost (90%), a seamless mobile
-                experience is imperative. Our mobile development expertise spans across iOS and Android platforms,
-                ensuring your application performs flawlessly regardless of the device. We focus on intuitive design,
-                user-friendly interfaces, and innovative features to keep your users engaged and loyal. <br />
-                Whether it's a consumer app aimed at the mass market or a specialized solution to improve business
-                processes, Caron Infotech has the skills and experience to bring your mobile app to life.</p>
-            </div>
-          </a>
-        </div>
-
-        <div class="col-md-4">
-          <a href="game-development.php" class="services_link">
-            <div class="services_block">
-              <div class="services_block">
-                <em><img src="assets/img/icons/services/Game-Development.svg" alt="" width="40" /></em>
-                <h4 class="h5 mb-2">Game Development</h4>
-                <p><strong>Crafting and Engaging Digital Worlds</strong> <br />
-                  The power of a well-developed game lies in its ability to transport players to immersive worlds filled
-                  with challenges, stories, and adventures. Our game development team combines creativity with technical
-                  prowess to create captivating 2D and 3D games. <br />
-                  Leveraging the latest in AR and VR technologies, we push the boundaries of what's possible, delivering
-                  games that are not only fun to play but also offer unique experiences. From indie titles to complex
-                  multiplayer games, our portfolio showcases our passion for game development and our commitment to quality.
-                </p>
-              </div>
-            </div>
-          </a>
-        </div>
-
-    </div>
-    </div>
-  </section>
-  <!-- End Service Section -->
-  <div class="cs-height_50 cs-height_lg_80"></div>
-
-  <section>
-    <div class="container" bis_skin_checked="1">
-      <div class="row align-items-center" bis_skin_checked="1">
-        <div class="col-lg-4 order-lg-2" bis_skin_checked="1">
-          <div class="cs-image_layer cs-style1" bis_skin_checked="1">
-            <div class="cs-image_layer_in" bis_skin_checked="1">
-              <img src="assets/img/skilled.jpg" alt="Image" class="w-100 cs-radius_15">
-            </div>
-          </div>
-          <div class="cs-height_0 cs-height_lg_40" bis_skin_checked="1"></div>
-        </div>
-        <div class="col-lg-8 order-lg-1" bis_skin_checked="1">
-          <div class="cs-section_heading cs-style1" bis_skin_checked="1">
-            <h3 class="cs-section_subtitle">Caron Infotech</h3>
-            <h2 class="h3">Your Partner in Digital Innovation</h2>
-            <p>Welcome to Caron Infotech, where we blend speed, innovation, and customization to transform your digital dreams into reality. Our suite of services is designed to cater to every aspect of your software development journey, ensuring that your project not only takes off but soars.</p> 
+      <div class="ci-service__hero-visual">
+        <img src="/assets/img/service-overview/hero.webp" width="1120" height="750" alt="Software interfaces across desktop, tablet and mobile devices" fetchpriority="high">
+        <div class="ci-service__hero-overlay">
+          <span>From concept to scale</span>
+          <div class="ci-service__hero-flow">
+            <span>Strategy</span><i aria-hidden="true">→</i><span>Design</span><i aria-hidden="true">→</i><span>Engineering</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <div class="cs-height_40 cs-height_lg_40"></div>
-
-  <!-- Start Service Section -->
-  <section class="cs-shape_wrap_4 cs-parallax">
-    <div class="container">
-      <div class="row">
-        <div class="col-12">
-          <div class="cs-section_heading cs-style1">
-            <h2 class="cs-section_title">Core Services</h2>
-          </div>
-          <div class="cs-height_30 cs-height_lg_45"></div>
-        </div>
-      </div>
-
-      <div class="row">
-        <div class="col-md-4 mb-4">
-          <div class="services_block">
-            <!-- <em><img src="assets/img/icons/services/Web-Development.svg" alt="Web Development" width="40" /></em> -->
-            <h4 class="h5 mb-2">SAAS Development</h4>
-            <p>Experience unprecedented speed in bringing your software application's Minimum Viable Product (MVP) to
-              life. At Caron Infotech, we understand that time is of the essence. Let us help you accelerate your
-              journey from concept to market.</p>
-          </div>
-        </div>
-
-        <div class="col-md-4 mb-4">
-          <div class="services_block">
-            <!-- <em><img src="assets/img/icons/services/Game-Development.svg" alt="" width="40" /></em> -->
-            <h4 class="h5 mb-2">Artificial Intelligence</h4>
-            <p>Dive into the future with our AI development services. From simple solutions to complex systems powered
-              by Large Language Models, we're here to make AI accessible, powerful, and relevant to your business needs.
-            </p>
-          </div>
-        </div>
-
-        <div class="col-md-4 mb-4">
-          <div class="services_block">
-            <!-- <em><img src="assets/img/icons/services/Mobile-Development.svg" alt="" width="40" /></em> -->
-            <h4 class="h5 mb-2">Business Management Solutions</h4>
-            <p>Imagine a business management application that's as unique as your business. We specialize in creating
-              custom solutions that fit like a glove, enhancing your internal operations and boosting productivity.</p>
-          </div>
-        </div>
-
-        <div class="col-md-4 mb-4">
-          <div class="services_block">
-            <!-- <em><img src="assets/img/icons/services/Mobile-Development.svg" alt="" width="40" /></em> -->
-            <h4 class="h5 mb-2">Custom CRM Systems</h4>
-            <p>Say goodbye to one-size-fits-all CRM systems. Our bespoke CRM solutions are crafted with your clients in
-              mind, ensuring seamless integration, enhanced relationships, and no dependency on third-party apps.</p>
-          </div>
-        </div>
-        <div class="col-md-4 mb-4">
-          <div class="services_block">
-            <!-- <em><img src="assets/img/icons/services/Mobile-Development.svg" alt="" width="40" /></em> -->
-            <h4 class="h5 mb-2">Custom AI Chatbots</h4>
-            <p>Elevate your customer service with AI chatbots tailored to your knowledge base. These versatile systems
-              provide timely, accurate responses across various use cases, ensuring customer satisfaction round the
-              clock.</p>
-          </div>
-        </div>
-
-      </div>
-
+  <section class="ci-service__section container" id="ci-service-catalog" aria-labelledby="ci-service-catalog-title">
+    <div class="ci-service__section-head">
+      <div><p class="ci-service__eyebrow">Our capabilities</p><h2 id="ci-service-catalog-title">Everything you need<br>to <span>build what's next.</span></h2></div>
+      <p>Choose a capability to explore how we can help, what you can build, and the service that best fits your next project.</p>
     </div>
+    <div class="ci-service__filters" data-ci-service-filters hidden>
+      <div class="ci-service__filter-buttons" role="group" aria-label="Filter services">
+        <button type="button" data-ci-filter="all" aria-pressed="true">All services</button>
+        <button type="button" data-ci-filter="product" aria-pressed="false">Product engineering</button>
+        <button type="button" data-ci-filter="intelligence" aria-pressed="false">AI &amp; automation</button>
+        <button type="button" data-ci-filter="design" aria-pressed="false">Design &amp; immersive</button>
+        <button type="button" data-ci-filter="growth" aria-pressed="false">Growth</button>
+      </div>
+      <p data-ci-service-count role="status" aria-live="polite">11 services</p>
     </div>
-  </section>
-
-  <div class="cs-height_50 cs-height_lg_80"></div>
-
-  <!-- Start Design and User Experience -->
-  <section class="cs-shape_wrap_4 cs-parallax">
-    <div class="container">
-      <div class="row">
-        <div class="col-12">
-          <div class="cs-section_heading cs-style1">
-            <h2 class="cs-section_title">Design and User Experience</h2>
-          </div>
-          <div class="cs-height_30 cs-height_lg_45"></div>
+    <div class="ci-service__explorer" data-ci-explorer>
+      <div class="ci-service__picker" data-ci-picker hidden>
+        <div class="ci-service__picker-head"><h3>Choose a service</h3><span data-ci-picker-count>11 services</span></div>
+        <div class="ci-service__picker-list" data-ci-picker-list role="group" aria-label="Choose a service">
+          <button type="button" class="ci-service__picker-item" data-ci-service-pick="0" data-ci-pick-category="product" aria-pressed="false" aria-controls="ci-service-panel-0"><span>SaaS &amp; product development</span><span class="ci-service__picker-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="ci-service__picker-item" data-ci-service-pick="1" data-ci-pick-category="product" aria-pressed="false" aria-controls="ci-service-panel-1"><span>Web development</span><span class="ci-service__picker-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="ci-service__picker-item" data-ci-service-pick="2" data-ci-pick-category="product" aria-pressed="false" aria-controls="ci-service-panel-2"><span>Mobile app development</span><span class="ci-service__picker-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="ci-service__picker-item" data-ci-service-pick="3" data-ci-pick-category="intelligence" aria-pressed="false" aria-controls="ci-service-panel-3"><span>AI &amp; intelligent applications</span><span class="ci-service__picker-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="ci-service__picker-item" data-ci-service-pick="4" data-ci-pick-category="intelligence" aria-pressed="false" aria-controls="ci-service-panel-4"><span>Automation &amp; integrations</span><span class="ci-service__picker-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="ci-service__picker-item" data-ci-service-pick="5" data-ci-pick-category="design" aria-pressed="false" aria-controls="ci-service-panel-5"><span>UI/UX design</span><span class="ci-service__picker-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="ci-service__picker-item" data-ci-service-pick="6" data-ci-pick-category="product" aria-pressed="false" aria-controls="ci-service-panel-6"><span>Blockchain development</span><span class="ci-service__picker-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="ci-service__picker-item" data-ci-service-pick="7" data-ci-pick-category="design" aria-pressed="false" aria-controls="ci-service-panel-7"><span>Game development</span><span class="ci-service__picker-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="ci-service__picker-item" data-ci-service-pick="8" data-ci-pick-category="design" aria-pressed="false" aria-controls="ci-service-panel-8"><span>AR/VR development</span><span class="ci-service__picker-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="ci-service__picker-item" data-ci-service-pick="9" data-ci-pick-category="design" aria-pressed="false" aria-controls="ci-service-panel-9"><span>3D design &amp; animation</span><span class="ci-service__picker-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="ci-service__picker-item" data-ci-service-pick="10" data-ci-pick-category="growth" aria-pressed="false" aria-controls="ci-service-panel-10"><span>Digital marketing</span><span class="ci-service__picker-arrow" aria-hidden="true">→</span></button>
         </div>
+        <a class="ci-service__picker-help" href="/start-a-project">Need help choosing? <span aria-hidden="true">↗</span></a>
       </div>
-
-      <div class="row">
-        <div class="col-md-4 mb-4">
-          <div class="services_block">
-            <!-- <em><img src="assets/img/icons/services/Web-Development.svg" alt="Web Development" width="40" /></em> -->
-            <h4 class="h5 mb-2">App Design (UI/UX)</h4>
-            <p>First impressions matter. Our UI/UX designs are more than just aesthetically pleasing; they're intuitive,
-              user-friendly, and aligned with your brand identity. Let's create experiences that captivate and retain
-              your users.</p>
+      <div class="ci-service__grid" data-ci-service-panels>
+      <article id="ci-service-panel-0" class="ci-service__card" data-ci-service-category="product">
+        <a class="ci-service__card-link" href="/saas-development" aria-label="Explore SaaS &amp; product development">
+          <div class="ci-service__card-image"><img src="/assets/img/service-overview/saas.webp" width="760" height="430" alt="" loading="lazy" decoding="async"><span class="ci-service__card-arrow" aria-hidden="true">↗</span></div>
+          <div class="ci-service__card-body">
+            <p class="ci-service__card-category">Product engineering</p>
+            <h3>SaaS &amp; product development</h3>
+            <p class="ci-service__description">Build a new software product or evolve an existing platform, with the architecture and features your business needs to grow.</p>
+            <ul class="ci-service__tags" aria-label="Capabilities"><li>MVP development</li><li>Subscriptions &amp; billing</li><li>Multi-tenant platforms</li></ul>
+            <span class="ci-service__card-cta">Explore service <span aria-hidden="true">↗</span></span>
           </div>
-        </div>
-
-        <div class="col-md-4 mb-4">
-          <div class="services_block">
-            <!-- <em><img src="assets/img/icons/services/Game-Development.svg" alt="" width="40" /></em> -->
-            <h4 class="h5 mb-2">Custom Websites</h4>
-            <p>Your website is the digital face of your brand. We specialize in creating custom websites that stand out
-              for their unique design and compelling user experience, making every visit memorable.</p>
+        </a>
+      </article>
+      <article id="ci-service-panel-1" class="ci-service__card" data-ci-service-category="product">
+        <a class="ci-service__card-link" href="/web-development" aria-label="Explore Web development">
+          <div class="ci-service__card-image"><img src="/assets/img/service-overview/web.webp" width="760" height="430" alt="" loading="lazy" decoding="async"><span class="ci-service__card-arrow" aria-hidden="true">↗</span></div>
+          <div class="ci-service__card-body">
+            <p class="ci-service__card-category">Product engineering</p>
+            <h3>Web development</h3>
+            <p class="ci-service__description">High-performance websites, eCommerce experiences and custom web applications designed around usability and business objectives.</p>
+            <ul class="ci-service__tags" aria-label="Capabilities"><li>Custom web apps</li><li>eCommerce</li><li>CMS development</li></ul>
+            <span class="ci-service__card-cta">Explore service <span aria-hidden="true">↗</span></span>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="cs-height_50 cs-height_lg_80"></div>
-
-  <!-- Start Automation and Extensions-->
-  <section class="cs-shape_wrap_4 cs-parallax">
-    <div class="container">
-      <div class="row">
-        <div class="col-12">
-          <div class="cs-section_heading cs-style1">
-            <h2 class="cs-section_title">Automation and Extensions</h2>
+        </a>
+      </article>
+      <article id="ci-service-panel-2" class="ci-service__card" data-ci-service-category="product">
+        <a class="ci-service__card-link" href="/mobile-development" aria-label="Explore Mobile app development">
+          <div class="ci-service__card-image"><img src="/assets/img/service-overview/mobile.webp" width="760" height="430" alt="" loading="lazy" decoding="async"><span class="ci-service__card-arrow" aria-hidden="true">↗</span></div>
+          <div class="ci-service__card-body">
+            <p class="ci-service__card-category">Product engineering</p>
+            <h3>Mobile app development</h3>
+            <p class="ci-service__description">Create intuitive iOS, Android and cross-platform applications, with reliable backends and a consistent user experience.</p>
+            <ul class="ci-service__tags" aria-label="Capabilities"><li>iOS &amp; Android</li><li>Cross-platform apps</li><li>API integration</li></ul>
+            <span class="ci-service__card-cta">Explore service <span aria-hidden="true">↗</span></span>
           </div>
-          <div class="cs-height_30 cs-height_lg_45"></div>
-        </div>
-      </div>
-
-      <div class="row">
-        <div class="col-md-4 mb-4">
-          <div class="services_block">
-            <!-- <em><img src="assets/img/icons/services/Web-Development.svg" alt="Web Development" width="40" /></em> -->
-            <h4 class="h5 mb-2">Workflow Automation</h4>
-            <p>Streamline your operations with our workflow automation services. By eliminating repetitive tasks, we free up your team to focus on what they do best, driving efficiency and innovation.</p>
+        </a>
+      </article>
+      <article id="ci-service-panel-3" class="ci-service__card" data-ci-service-category="intelligence">
+        <a class="ci-service__card-link" href="/ai-dapps-development" aria-label="Explore AI &amp; intelligent applications">
+          <div class="ci-service__card-image"><img src="/assets/img/service-overview/ai.webp" width="760" height="430" alt="" loading="lazy" decoding="async"><span class="ci-service__card-arrow" aria-hidden="true">↗</span></div>
+          <div class="ci-service__card-body">
+            <p class="ci-service__card-category">AI &amp; automation</p>
+            <h3>AI &amp; intelligent applications</h3>
+            <p class="ci-service__description">Bring AI into your products and operations with practical solutions that consider data quality, user experience and ongoing model costs.</p>
+            <ul class="ci-service__tags" aria-label="Capabilities"><li>AI assistants &amp; chatbots</li><li>LLM integration</li><li>Intelligent search</li></ul>
+            <span class="ci-service__card-cta">Explore service <span aria-hidden="true">↗</span></span>
           </div>
-        </div>
-
-        <div class="col-md-4 mb-4">
-          <div class="services_block">
-            <!-- <em><img src="assets/img/icons/services/Game-Development.svg" alt="" width="40" /></em> -->
-            <h4 class="h5 mb-2">Chrome Extensions</h4>
-            <p>Enhance your browser's functionality with our custom Chrome extensions. Whether it's connecting to your app or functioning standalone, our extensions are designed to improve productivity and user experience.
-            </p>
+        </a>
+      </article>
+      <article id="ci-service-panel-4" class="ci-service__card" data-ci-service-category="intelligence">
+        <a class="ci-service__card-link" href="/automation-integrations" aria-label="Explore Automation &amp; integrations">
+          <div class="ci-service__card-image"><img src="/assets/img/service-overview/automation.webp" width="760" height="430" alt="" loading="lazy" decoding="async"><span class="ci-service__card-arrow" aria-hidden="true">↗</span></div>
+          <div class="ci-service__card-body">
+            <p class="ci-service__card-category">AI &amp; automation</p>
+            <h3>Automation &amp; integrations</h3>
+            <p class="ci-service__description">Connect your business systems, automate repetitive tasks and build dependable workflows that reduce manual effort.</p>
+            <ul class="ci-service__tags" aria-label="Capabilities"><li>API integrations</li><li>Workflow automation</li><li>CRM &amp; ERP connections</li></ul>
+            <span class="ci-service__card-cta">Explore service <span aria-hidden="true">↗</span></span>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  
-  <div class="cs-height_50 cs-height_lg_80"></div>
-
-  <!-- Start Integration and Development-->
-  <section class="cs-shape_wrap_4 cs-parallax">
-    <div class="container">
-      <div class="row">
-        <div class="col-12">
-          <div class="cs-section_heading cs-style1">
-            <h2 class="cs-section_title">Integration and Development</h2>
+        </a>
+      </article>
+      <article id="ci-service-panel-5" class="ci-service__card" data-ci-service-category="design">
+        <a class="ci-service__card-link" href="/ui-ux-design" aria-label="Explore UI/UX design">
+          <div class="ci-service__card-image"><img src="/assets/img/service-overview/ux.webp" width="760" height="430" alt="" loading="lazy" decoding="async"><span class="ci-service__card-arrow" aria-hidden="true">↗</span></div>
+          <div class="ci-service__card-body">
+            <p class="ci-service__card-category">Design &amp; immersive</p>
+            <h3>UI/UX design</h3>
+            <p class="ci-service__description">Transform complex ideas into intuitive digital experiences, with research, user journeys, prototypes and design systems.</p>
+            <ul class="ci-service__tags" aria-label="Capabilities"><li>User research</li><li>Interactive prototypes</li><li>Design systems</li></ul>
+            <span class="ci-service__card-cta">Explore service <span aria-hidden="true">↗</span></span>
           </div>
-          <div class="cs-height_30 cs-height_lg_45"></div>
-        </div>
-      </div>
-
-      <div class="row">
-        <div class="col-md-4 mb-4">
-          <div class="services_block">
-            <!-- <em><img src="assets/img/icons/services/Web-Development.svg" alt="Web Development" width="40" /></em> -->
-            <h4 class="h5 mb-2">API Integrations</h4>
-            <p>Seamless integration is key to system efficiency. Our expertise in API integrations connects your software with almost any third-party application, expanding its functionality and versatility.</p>
+        </a>
+      </article>
+      <article id="ci-service-panel-6" class="ci-service__card" data-ci-service-category="product">
+        <a class="ci-service__card-link" href="/blockchain-development" aria-label="Explore Blockchain development">
+          <div class="ci-service__card-image"><img src="/assets/img/service-overview/blockchain.webp" width="760" height="430" alt="" loading="lazy" decoding="async"><span class="ci-service__card-arrow" aria-hidden="true">↗</span></div>
+          <div class="ci-service__card-body">
+            <p class="ci-service__card-category">Product engineering</p>
+            <h3>Blockchain development</h3>
+            <p class="ci-service__description">Explore distributed-ledger applications, smart contracts and Web3 integrations with a clear focus on feasibility and security requirements.</p>
+            <ul class="ci-service__tags" aria-label="Capabilities"><li>Smart contracts</li><li>dApps</li><li>Web3 integrations</li></ul>
+            <span class="ci-service__card-cta">Explore service <span aria-hidden="true">↗</span></span>
           </div>
-        </div>
-
-        <div class="col-md-4 mb-4">
-          <div class="services_block">
-            <!-- <em><img src="assets/img/icons/services/Game-Development.svg" alt="" width="40" /></em> -->
-            <h4 class="h5 mb-2">Web3 Development</h4>
-            <p>Step into the future of the internet with our Web3 development services. From smart contracts to token-gating, our developers are at the forefront of blockchain technology, ready to bring your ideas to life.</p>
+        </a>
+      </article>
+      <article id="ci-service-panel-7" class="ci-service__card" data-ci-service-category="design">
+        <a class="ci-service__card-link" href="/game-development" aria-label="Explore Game development">
+          <div class="ci-service__card-image"><img src="/assets/img/service-overview/game.webp" width="760" height="430" alt="" loading="lazy" decoding="async"><span class="ci-service__card-arrow" aria-hidden="true">↗</span></div>
+          <div class="ci-service__card-body">
+            <p class="ci-service__card-category">Design &amp; immersive</p>
+            <h3>Game development</h3>
+            <p class="ci-service__description">Create engaging original games, from core gameplay and interactive mechanics to cross-platform implementation and testing.</p>
+            <ul class="ci-service__tags" aria-label="Capabilities"><li>2D &amp; 3D games</li><li>Unity &amp; Unreal</li><li>Gameplay systems</li></ul>
+            <span class="ci-service__card-cta">Explore service <span aria-hidden="true">↗</span></span>
           </div>
-        </div> 
-      </div>
-    </div>
-  </section>
- 
-  <div class="cs-height_50 cs-height_lg_80"></div>
-
-  <!-- Start Ongoing Support -->
-  <section class="cs-shape_wrap_4 cs-parallax">
-    <div class="container">
-      <div class="row">
-        <div class="col-12">
-          <div class="cs-section_heading cs-style1">
-            <h2 class="cs-section_title">Ongoing Support</h2>
+        </a>
+      </article>
+      <article id="ci-service-panel-8" class="ci-service__card" data-ci-service-category="design">
+        <a class="ci-service__card-link" href="/ar-vr-development" aria-label="Explore AR/VR development">
+          <div class="ci-service__card-image"><img src="/assets/img/service-overview/arvr.webp" width="760" height="430" alt="" loading="lazy" decoding="async"><span class="ci-service__card-arrow" aria-hidden="true">↗</span></div>
+          <div class="ci-service__card-body">
+            <p class="ci-service__card-category">Design &amp; immersive</p>
+            <h3>AR/VR development</h3>
+            <p class="ci-service__description">Build immersive learning, product visualisation and interactive experiences across supported AR and VR platforms.</p>
+            <ul class="ci-service__tags" aria-label="Capabilities"><li>AR experiences</li><li>VR simulations</li><li>Interactive training</li></ul>
+            <span class="ci-service__card-cta">Explore service <span aria-hidden="true">↗</span></span>
           </div>
-          <div class="cs-height_30 cs-height_lg_45"></div>
-        </div>
-      </div>
-
-      <div class="row">
-        <div class="col-md-4 mb-4">
-          <div class="services_block">
-            <!-- <em><img src="assets/img/icons/services/Web-Development.svg" alt="Web Development" width="40" /></em> -->
-            <h4 class="h5 mb-2">Software Maintenance</h4>
-            <p>Keep your software in prime condition with our comprehensive maintenance services. From routine updates to adding new features, we ensure your software evolves with your business.</p>
+        </a>
+      </article>
+      <article id="ci-service-panel-9" class="ci-service__card" data-ci-service-category="design">
+        <a class="ci-service__card-link" href="/3d-design-animation" aria-label="Explore 3D design &amp; animation">
+          <div class="ci-service__card-image"><img src="/assets/img/service-overview/3d.webp" width="760" height="430" alt="" loading="lazy" decoding="async"><span class="ci-service__card-arrow" aria-hidden="true">↗</span></div>
+          <div class="ci-service__card-body">
+            <p class="ci-service__card-category">Design &amp; immersive</p>
+            <h3>3D design &amp; animation</h3>
+            <p class="ci-service__description">Bring products, characters and environments to life through purposeful 3D modelling, rendering and animation.</p>
+            <ul class="ci-service__tags" aria-label="Capabilities"><li>3D modelling</li><li>Product visualisation</li><li>Motion graphics</li></ul>
+            <span class="ci-service__card-cta">Explore service <span aria-hidden="true">↗</span></span>
           </div>
-        </div>
-
-        <div class="col-md-4 mb-4">
-          <div class="services_block">
-            <!-- <em><img src="assets/img/icons/services/Game-Development.svg" alt="" width="40" /></em> -->
-            <h4 class="h5 mb-2">Conclusion</h4>
-            <p>At Caron Infotech, we're more than just a service provider; we're your digital transformation partner. With our human-centric approach, cutting-edge technology, and bespoke solutions, we're ready to take your project from vision to victory. Let's embark on this journey together.</p>
+        </a>
+      </article>
+      <article id="ci-service-panel-10" class="ci-service__card" data-ci-service-category="growth">
+        <a class="ci-service__card-link" href="/digital-marketing" aria-label="Explore Digital marketing">
+          <div class="ci-service__card-image"><img src="/assets/img/service-overview/marketing.webp" width="760" height="430" alt="" loading="lazy" decoding="async"><span class="ci-service__card-arrow" aria-hidden="true">↗</span></div>
+          <div class="ci-service__card-body">
+            <p class="ci-service__card-category">Growth</p>
+            <h3>Digital marketing</h3>
+            <p class="ci-service__description">Improve your digital presence with data-informed marketing, SEO, content and campaigns aligned with your business goals.</p>
+            <ul class="ci-service__tags" aria-label="Capabilities"><li>SEO &amp; content</li><li>Campaign strategy</li><li>Analytics</li></ul>
+            <span class="ci-service__card-cta">Explore service <span aria-hidden="true">↗</span></span>
           </div>
-        </div> 
+        </a>
+      </article>
       </div>
     </div>
   </section>
 
-  <div class="cs-height_50 cs-height_lg_50"></div>
-  <!-- Start Pricing Plan -->
-  <section>
-    <div class="container">
-      <div class="cs-tabs cs-style1">
-        <div class="cs-tabs_heading">
-          <div class="cs-section_heading cs-style1">
-            <h3 class="cs-section_subtitle">Pricing & Packaging</h3>
-            <h2 class="cs-section_title">Pricing for client</h2>
-          </div>
-          <!-- <ul class="cs-tab_links cs-style1 cs-mp0 cs-primary_font">
-            <li><a href="#tab_1">Monthly</a></li>
-            <li class="active"><a href="#tab_2">Yearly</a></li>
-          </ul> -->
-        </div><!-- .cs-tabs_heading -->
-        <div class="cs-height_30 cs-height_lg_20"></div>
-        <div class="cs-tab_body">
-          <!-- <div class="cs-tab" id="tab_1">
-            <div class="row">
-              <div class="col-lg-4">
-                <div class="cs-pricing_table cs-style1">
-                  <h2 class="cs-pricing_title">Standard</h2>
-                  <div class="cs-pricing_info">
-                    <div class="cs-price">
-                      <h3 class="cs-white_color">$2000/</h3>
-                      <span class="cs-accent_color">Yearly</span>
-                    </div>
-                    <div class="cs-price_text">Per subscriber per year</div>
-                  </div>
-                  <ul class="cs-pricing_feature cs-mp0">
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Static responsive website</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Video marketing</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Keywords research</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Facebook campaign</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>eCommerce solution</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Google adword</span>
-                    </li>
-                  </ul>
-                  <div class="cs-pricing_btn_wrap">
-                    <a href="#" class="cs-text_btn">
-                      <span>Purchase Now</span>
-                      <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path
-                          d="M25.5303 6.53033C25.8232 6.23744 25.8232 5.76256 25.5303 5.46967L20.7574 0.696699C20.4645 0.403806 19.9896 0.403806 19.6967 0.696699C19.4038 0.989593 19.4038 1.46447 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM0 6.75H25V5.25H0V6.75Z"
-                          fill="currentColor" />
-                      </svg>
-                    </a>
-                  </div>
-                </div>
-                <div class="cs-height_25 cs-height_lg_25"></div>
-              </div>
-              <div class="col-lg-4">
-                <div class="cs-pricing_table cs-style1">
-                  <h2 class="cs-pricing_title">Professional</h2>
-                  <div class="cs-pricing_info">
-                    <div class="cs-price">
-                      <h3 class="cs-white_color">$3500/</h3>
-                      <span class="cs-accent_color">Yearly</span>
-                    </div>
-                    <div class="cs-price_text">Per subscriber per year</div>
-                  </div>
-                  <ul class="cs-pricing_feature cs-mp0">
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Static responsive website</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Content creating</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>High quality keywords</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Facebook campaign</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>eCommerce solution</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Google adword</span>
-                    </li>
-                  </ul>
-                  <div class="cs-pricing_btn_wrap">
-                    <a href="#" class="cs-text_btn">
-                      <span>Purchase Now</span>
-                      <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path
-                          d="M25.5303 6.53033C25.8232 6.23744 25.8232 5.76256 25.5303 5.46967L20.7574 0.696699C20.4645 0.403806 19.9896 0.403806 19.6967 0.696699C19.4038 0.989593 19.4038 1.46447 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM0 6.75H25V5.25H0V6.75Z"
-                          fill="currentColor" />
-                      </svg>
-                    </a>
-                  </div>
-                </div>
-                <div class="cs-height_25 cs-height_lg_25"></div>
-              </div>
-              <div class="col-lg-4">
-                <div class="cs-pricing_table cs-style1">
-                  <h2 class="cs-pricing_title">Ultimate</h2>
-                  <div class="cs-pricing_info">
-                    <div class="cs-price">
-                      <h3 class="cs-white_color">$4000/</h3>
-                      <span class="cs-accent_color">Yearly</span>
-                    </div>
-                    <div class="cs-price_text">Per subscriber per year</div>
-                  </div>
-                  <ul class="cs-pricing_feature cs-mp0">
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Dynamic responsive website</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Video marketing</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Keywords research</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Facebook campaign</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>eCommerce solution</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Google adword</span>
-                    </li>
-                  </ul>
-                  <div class="cs-pricing_btn_wrap">
-                    <a href="#" class="cs-text_btn">
-                      <span>Purchase Now</span>
-                      <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path
-                          d="M25.5303 6.53033C25.8232 6.23744 25.8232 5.76256 25.5303 5.46967L20.7574 0.696699C20.4645 0.403806 19.9896 0.403806 19.6967 0.696699C19.4038 0.989593 19.4038 1.46447 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM0 6.75H25V5.25H0V6.75Z"
-                          fill="currentColor" />
-                      </svg>
-                    </a>
-                  </div>
-                </div>
-                <div class="cs-height_25 cs-height_lg_25"></div>
-              </div>
-            </div>
-          </div>.cs-tab -->
-          <div class="cs-tab active" id="tab_2">
-            <div class="row">
-              <div class="col-lg-4">
-                <div class="cs-pricing_table cs-style1">
-                  <h2 class="cs-pricing_title">Standard</h2>
-                  <div class="cs-pricing_info">
-                    <div class="cs-price">
-                      <h3 class="cs-white_color">$2000/</h3>
-                      <span class="cs-accent_color">Monthly</span>
-                    </div>
-                    <div class="cs-price_text">Per subscriber per month</div>
-                  </div>
-                  <ul class="cs-pricing_feature cs-mp0">
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>1 Active Sprint Per Week</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Dedicated Developer</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Unlimited Task Requests</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Unlimited Revision Requests</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Dedicated UI/UX Designer</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Dedicated Project Manager</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Bi-Weekly Development Meeting</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Pause or cancel at any time</span>
-                    </li>
-                  </ul>
-                  <div class="cs-pricing_btn_wrap">
-                    <a href="#" class="cs-text_btn">
-                      <span>Purchase Now</span>
-                      <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path
-                          d="M25.5303 6.53033C25.8232 6.23744 25.8232 5.76256 25.5303 5.46967L20.7574 0.696699C20.4645 0.403806 19.9896 0.403806 19.6967 0.696699C19.4038 0.989593 19.4038 1.46447 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM0 6.75H25V5.25H0V6.75Z"
-                          fill="currentColor" />
-                      </svg>
-                    </a>
-                  </div>
-                </div>
-                <div class="cs-height_25 cs-height_lg_25"></div>
-              </div>
-              <div class="col-lg-4">
-                <div class="cs-pricing_table cs-style1">
-                  <h2 class="cs-pricing_title">Professional</h2>
-                  <div class="cs-pricing_info">
-                    <div class="cs-price">
-                      <h3 class="cs-white_color">$3500/</h3>
-                      <span class="cs-accent_color">Monthly</span>
-                    </div>
-                    <div class="cs-price_text">Per subscriber per month</div>
-                  </div>
-                  <ul class="cs-pricing_feature cs-mp0">
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <strong>2 Active Sprint Per Week</strong>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <strong>2 Dedicated Developer</strong>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Unlimited Task Requests</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Unlimited Revision Requests</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Dedicated UI/UX Designer</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Dedicated Project Manager</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Bi-Weekly Development Meeting</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Pause or cancel at any time</span>
-                    </li>
-                  </ul>
-                  <div class="cs-pricing_btn_wrap">
-                    <a href="#" class="cs-text_btn">
-                      <span>Purchase Now</span>
-                      <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path
-                          d="M25.5303 6.53033C25.8232 6.23744 25.8232 5.76256 25.5303 5.46967L20.7574 0.696699C20.4645 0.403806 19.9896 0.403806 19.6967 0.696699C19.4038 0.989593 19.4038 1.46447 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM0 6.75H25V5.25H0V6.75Z"
-                          fill="currentColor" />
-                      </svg>
-                    </a>
-                  </div>
-                </div>
-                <div class="cs-height_25 cs-height_lg_25"></div>
-              </div>
-              <div class="col-lg-4">
-                <div class="cs-pricing_table cs-style1">
-                  <h2 class="cs-pricing_title">Ultimate</h2>
-                  <div class="cs-pricing_info">
-                    <div class="cs-price">
-                      <h3 class="cs-white_color">$4000/</h3>
-                      <span class="cs-accent_color">Monthly</span>
-                    </div>
-                    <div class="cs-price_text">Per subscriber per month</div>
-                  </div>
-                  <ul class="cs-pricing_feature cs-mp0">
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <strong>2 Active Sprint Per Week</strong>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <strong>2 Dedicated Developer</strong>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <strong>Unlimited Task Requests</strong>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <strong>Unlimited Revision Requests</strong>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <strong>1 Dedicated UI/UX Designer</strong>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <strong>Dedicated Project Manager</strong>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Bi-Weekly Development Meeting</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Pause or cancel at any time</span>
-                    </li>
-                    <li>
-                      <span class="cs-feature_icon cs-accent_color">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                          <path
-                            d="M2 10C2 5.59 5.59 2 10 2C14.41 2 18 5.59 18 10C18 14.41 14.41 18 10 18C5.59 18 2 14.41 2 10ZM0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0C4.48 0 0 4.48 0 10ZM10 9H6L6 11H10V14L14 10L10 6L10 9Z"
-                            fill="currentColor" />
-                        </svg>
-                      </span>
-                      <span>Mainatainanince and support </span>
-                    </li>
-                  </ul>
-                  <div class="cs-pricing_btn_wrap">
-                    <a href="#" class="cs-text_btn">
-                      <span>Purchase Now</span>
-                      <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path
-                          d="M25.5303 6.53033C25.8232 6.23744 25.8232 5.76256 25.5303 5.46967L20.7574 0.696699C20.4645 0.403806 19.9896 0.403806 19.6967 0.696699C19.4038 0.989593 19.4038 1.46447 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM0 6.75H25V5.25H0V6.75Z"
-                          fill="currentColor" />
-                      </svg>
-                    </a>
-                  </div>
-                </div>
-                <div class="cs-height_25 cs-height_lg_25"></div>
-              </div>
-            </div>
-          </div><!-- .cs-tab -->
-        </div><!-- .cs-tab_body -->
-      </div><!-- .cs-tabs -->
+  <section class="ci-service__solutions ci-service__section" aria-labelledby="ci-service-solutions-title">
+    <div class="container ci-service__solutions-grid">
+      <div class="ci-service__solutions-intro">
+        <p class="ci-service__eyebrow">Solutions for businesses</p>
+        <h2 id="ci-service-solutions-title">Not just software.<br><span>Better ways to work.</span></h2>
+        <p>Tell us what is holding your business back. We can help you identify a practical digital solution and define the roadmap around your users, processes and systems.</p>
+        <a class="ci-service__link" href="/start-a-project">Plan your solution <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="ci-service__solution-list">
+        <article><div class="ci-service__solution-visual ci-service__visual-crm" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none" focusable="false" aria-hidden="true"><defs><linearGradient id="crm-panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#36818d"/><stop offset="1" stop-color="#183e49"/></linearGradient><linearGradient id="crm-depth" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#285d68"/><stop offset="1" stop-color="#102d35"/></linearGradient><linearGradient id="crm-bright" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b1f5ef"/><stop offset=".45" stop-color="#64d4d9"/><stop offset="1" stop-color="#1ca1b0"/></linearGradient></defs>
+<rect x="19" y="13" width="64" height="56" rx="9" fill="url(#crm-depth)" stroke="#3a7781"/>
+<rect x="10" y="23" width="65" height="55" rx="8" fill="url(#crm-panel)" stroke="#65b7c1"/>
+<path d="M10 35H75" stroke="#43818a"/><circle cx="17" cy="29" r="1.5" fill="#72e8ed"/><circle cx="22" cy="29" r="1.5" fill="#4c8c95"/><circle cx="27" cy="29" r="1.5" fill="#4c8c95"/>
+<rect x="17" y="41" width="17" height="13" rx="3" fill="#25616b"/><rect x="17" y="59" width="17" height="12" rx="3" fill="#25505b"/><path d="M21 45h8M21 49h5M21 63h8M21 67h5" stroke="#a0dfe3" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="40" y="41" width="29" height="30" rx="4" fill="#102b33" stroke="#28525c"/>
+<path d="M44 64h20" stroke="#568088"/><rect x="45" y="56" width="4" height="8" rx="1" fill="#43939d"/><rect x="52" y="51" width="4" height="13" rx="1" fill="#60c7ce"/><rect x="59" y="45" width="4" height="19" rx="1" fill="url(#crm-bright)"/>
+<circle cx="78" cy="76" r="12" fill="#113e47" stroke="#60d7de" stroke-width="1.5"/><path d="m73 76 3.5 3.5L83 72" fill="none" stroke="#99f2ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><h3>Custom CRM &amp; ERP systems</h3><p>Manage customers, orders, inventory, operations and reporting in one workflow tailored to your business.</p><a href="/saas-development">Explore business applications ↗</a></div></article>
+        <article><div class="ci-service__solution-visual ci-service__visual-portal" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none" focusable="false" aria-hidden="true"><defs><linearGradient id="portal-panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#36818d"/><stop offset="1" stop-color="#183e49"/></linearGradient><linearGradient id="portal-depth" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#285d68"/><stop offset="1" stop-color="#102d35"/></linearGradient><linearGradient id="portal-bright" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b1f5ef"/><stop offset=".45" stop-color="#64d4d9"/><stop offset="1" stop-color="#1ca1b0"/></linearGradient></defs>
+<rect x="14" y="16" width="64" height="60" rx="9" fill="url(#portal-depth)" stroke="#3a7781"/>
+<rect x="21" y="23" width="64" height="60" rx="9" fill="url(#portal-panel)" stroke="#65b7c1"/>
+<path d="M21 35h64" stroke="#43818a"/><circle cx="28" cy="29" r="1.5" fill="#72e8ed"/><circle cx="33" cy="29" r="1.5" fill="#4c8c95"/><circle cx="38" cy="29" r="1.5" fill="#4c8c95"/>
+<rect x="28" y="42" width="25" height="32" rx="5" fill="#102b33" stroke="#346977"/>
+<circle cx="40.5" cy="52" r="5.5" fill="url(#portal-bright)"/><path d="M31 68v-2a9.5 9.5 0 0 1 19 0v2Z" fill="#459ca7"/>
+<rect x="59" y="44" width="19" height="5" rx="2" fill="#69cbd1"/><rect x="59" y="54" width="16" height="3" rx="1.5" fill="#60949e"/><rect x="59" y="61" width="19" height="3" rx="1.5" fill="#446e78"/>
+<path d="M15 64 28 68v9c0 7-6 12-13 15C8 89 2 84 2 77v-9Z" fill="url(#portal-bright)" stroke="#8ce6e6"/><path d="M10 77h10v7H10z" fill="#123c46"/><path d="M12 77v-3a3 3 0 0 1 6 0v3" stroke="#123c46" fill="none" stroke-width="2"/></svg></div><div><h3>Customer &amp; employee portals</h3><p>Make information, services, documents and communication more accessible through secure, role-based digital experiences.</p><a href="/web-development">Explore web platforms ↗</a></div></article>
+        <article><div class="ci-service__solution-visual ci-service__visual-ai" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none" focusable="false" aria-hidden="true"><defs><linearGradient id="ai-panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#36818d"/><stop offset="1" stop-color="#183e49"/></linearGradient><linearGradient id="ai-depth" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#285d68"/><stop offset="1" stop-color="#102d35"/></linearGradient><linearGradient id="ai-bright" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b1f5ef"/><stop offset=".45" stop-color="#64d4d9"/><stop offset="1" stop-color="#1ca1b0"/></linearGradient></defs>
+<g fill="none" stroke="#4d98a4" stroke-width="2" stroke-linecap="round"><path d="M16 31h11m-14 17h14m-11 17h11M69 31h11m-11 17h14m-14 17h11M31 16v11m17-14v14m17-11v11M31 69v11m17-11v14m17-14v11"/></g>
+<g fill="#69cdd4"><circle cx="13" cy="48" r="3"/><circle cx="83" cy="48" r="3"/><circle cx="48" cy="13" r="3"/><circle cx="48" cy="83" r="3"/></g>
+<rect x="25" y="25" width="48" height="48" rx="11" fill="#0b303a" stroke="#387b87" transform="translate(3 4)"/>
+<rect x="24" y="24" width="48" height="48" rx="11" fill="url(#ai-panel)" stroke="#75cad3" stroke-width="1.4"/><rect x="31" y="31" width="34" height="34" rx="6" fill="#12313a" stroke="#407680"/>
+<path d="M48 33c2 10 5 13 15 15-10 2-13 5-15 15-2-10-5-13-15-15 10-2 13-5 15-15Z" fill="url(#ai-bright)"/>
+<path d="M71 8c1.1 6 3 7.9 9 9-6 1.1-7.9 3-9 9-1.1-6-3-7.9-9-9 6-1.1 7.9-3 9-9Z" fill="#a6f7f0"/></svg></div><div><h3>AI-enabled operations</h3><p>Reduce repetitive work with intelligent assistants, business knowledge search, document processing and workflow automation.</p><a href="/ai-dapps-development">Explore AI solutions ↗</a></div></article>
+        <article><div class="ci-service__solution-visual ci-service__visual-connect" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none" focusable="false" aria-hidden="true"><defs><linearGradient id="connect-panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#36818d"/><stop offset="1" stop-color="#183e49"/></linearGradient><linearGradient id="connect-depth" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#285d68"/><stop offset="1" stop-color="#102d35"/></linearGradient><linearGradient id="connect-bright" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b1f5ef"/><stop offset=".45" stop-color="#64d4d9"/><stop offset="1" stop-color="#1ca1b0"/></linearGradient></defs>
+<path d="M48 48 21 21M48 48l27-27M48 48 21 75M48 48l27 27" stroke="#72bbc4" stroke-width="2.4" stroke-dasharray="3 3" stroke-linecap="round"/>
+<g stroke="#65b7c1" stroke-width="1.2" fill="url(#connect-panel)"><rect x="8" y="8" width="25" height="25" rx="6"/><rect x="63" y="8" width="25" height="25" rx="6"/><rect x="8" y="63" width="25" height="25" rx="6"/><rect x="63" y="63" width="25" height="25" rx="6"/></g>
+<g fill="none" stroke="#9be0e4" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 17h13v10H14zM14 20h13"/><ellipse cx="75.5" cy="17" rx="7" ry="3"/><path d="M68.5 17v8c0 4 14 4 14 0v-8M68.5 21c0 4 14 4 14 0"/><path d="M15 70h11v11H15zM18 75h5M18 78h5"/><path d="m69 75 4 4 9-9"/></g>
+<rect x="31" y="34" width="34" height="34" rx="10" fill="#0e323c" stroke="#337987"/>
+<rect x="31" y="30" width="34" height="34" rx="10" fill="url(#connect-bright)" stroke="#9fe9e9"/>
+<g fill="none" stroke="#153c47" stroke-width="2.5" stroke-linecap="round"><path d="M45 43l4-4a5 5 0 0 1 7 7l-4 4M51 51l-4 4a5 5 0 0 1-7-7l4-4M45 50l6-6"/></g></svg></div><div><h3>Connected business systems</h3><p>Connect your existing software, payments, CRM, ERP and external services through reliable integrations and automation.</p><a href="/automation-integrations">Explore integrations ↗</a></div></article>
+      </div>
     </div>
   </section>
-  <!-- End Pricing Plan -->
-  <div class="cs-height_50 cs-height_lg_30"></div>
 
- <!-- Start Testimonial Section -->
- <section class="cs-gradient_bg_1 cs-shape_wrap_3 cs-parallax">
-  <div class="cs-shape_3 cs-to_up">
-    <svg width="162" height="181" viewBox="0 0 162 181" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path
-        d="M156.833 178.434C156.833 177.053 157.954 175.932 159.335 175.932C160.716 175.932 161.837 177.053 161.837 178.434C161.837 179.814 160.716 180.935 159.335 180.935C157.954 180.935 156.833 179.814 156.833 178.434Z"
-        fill="#05abc3" />
-      <path
-        d="M117.65 178.434C117.65 177.053 118.771 175.932 120.152 175.932C121.533 175.932 122.653 177.053 122.653 178.434C122.653 179.814 121.533 180.935 120.152 180.935C118.771 180.935 117.65 179.814 117.65 178.434Z"
-        fill="#05abc3" />
-      <path
-        d="M78.4694 178.434C78.4694 177.053 79.5902 175.932 80.971 175.932C82.3517 175.932 83.4726 177.053 83.4726 178.434C83.4726 179.814 82.3517 180.935 80.971 180.935C79.5876 180.935 78.4694 179.814 78.4694 178.434Z"
-        fill="#05abc3" />
-      <path
-        d="M39.286 178.434C39.286 177.053 40.4069 175.932 41.7876 175.932C43.1684 175.932 44.2893 177.053 44.2893 178.434C44.2893 179.814 43.1684 180.935 41.7876 180.935C40.4069 180.935 39.286 179.814 39.286 178.434Z"
-        fill="#05abc3" />
-      <path
-        d="M0.102661 178.434C0.102661 177.053 1.22354 175.932 2.60429 175.932C3.98504 175.932 5.10591 177.053 5.10591 178.434C5.10591 179.814 3.98504 180.935 2.60429 180.935C1.22091 180.935 0.102661 179.814 0.102661 178.434Z"
-        fill="#05abc3" />
-      <path
-        d="M156.833 143.419C156.833 142.038 157.954 140.917 159.335 140.917C160.716 140.917 161.837 142.038 161.837 143.419C161.837 144.799 160.716 145.92 159.335 145.92C157.954 145.92 156.833 144.799 156.833 143.419Z"
-        fill="#05abc3" />
-      <path
-        d="M117.65 143.419C117.65 142.038 118.771 140.917 120.152 140.917C121.533 140.917 122.653 142.038 122.653 143.419C122.653 144.799 121.533 145.92 120.152 145.92C118.771 145.92 117.65 144.799 117.65 143.419Z"
-        fill="#05abc3" />
-      <path
-        d="M78.4694 143.419C78.4694 142.038 79.5902 140.917 80.971 140.917C82.3517 140.917 83.4726 142.038 83.4726 143.419C83.4726 144.799 82.3517 145.92 80.971 145.92C79.5876 145.92 78.4694 144.799 78.4694 143.419Z"
-        fill="#05abc3" />
-      <path
-        d="M39.286 143.419C39.286 142.038 40.4069 140.917 41.7876 140.917C43.1684 140.917 44.2893 142.038 44.2893 143.419C44.2893 144.799 43.1684 145.92 41.7876 145.92C40.4069 145.92 39.286 144.799 39.286 143.419Z"
-        fill="#05abc3" />
-      <path
-        d="M0.102661 143.419C0.102661 142.038 1.22354 140.917 2.60429 140.917C3.98504 140.917 5.10591 142.038 5.10591 143.419C5.10591 144.799 3.98504 145.92 2.60429 145.92C1.22091 145.92 0.102661 144.799 0.102661 143.419Z"
-        fill="#05abc3" />
-      <path
-        d="M156.833 108.404C156.833 107.023 157.954 105.902 159.335 105.902C160.716 105.902 161.837 107.023 161.837 108.404C161.837 109.785 160.716 110.906 159.335 110.906C157.954 110.906 156.833 109.787 156.833 108.404Z"
-        fill="#05abc3" />
-      <path
-        d="M120.152 110.906C121.533 110.906 122.653 109.786 122.653 108.404C122.653 107.022 121.533 105.902 120.152 105.902C118.77 105.902 117.65 107.022 117.65 108.404C117.65 109.786 118.77 110.906 120.152 110.906Z"
-        fill="#05abc3" />
-      <path
-        d="M80.9684 110.906C82.35 110.906 83.47 109.786 83.47 108.404C83.47 107.022 82.35 105.902 80.9684 105.902C79.5868 105.902 78.4668 107.022 78.4668 108.404C78.4668 109.786 79.5868 110.906 80.9684 110.906Z"
-        fill="#05abc3" />
-      <path
-        d="M39.286 108.404C39.286 107.023 40.4069 105.902 41.7876 105.902C43.1684 105.902 44.2893 107.023 44.2893 108.404C44.2893 109.785 43.1684 110.906 41.7876 110.906C40.4069 110.906 39.286 109.787 39.286 108.404Z"
-        fill="#05abc3" />
-      <path
-        d="M0.102661 108.404C0.102661 107.023 1.22354 105.902 2.60429 105.902C3.98504 105.902 5.10591 107.023 5.10591 108.404C5.10591 109.785 3.98504 110.906 2.60429 110.906C1.22091 110.906 0.102661 109.787 0.102661 108.404Z"
-        fill="#05abc3" />
-      <path
-        d="M156.833 73.3918C156.833 72.011 157.954 70.8901 159.335 70.8901C160.716 70.8901 161.837 72.011 161.837 73.3918C161.837 74.7725 160.716 75.8934 159.335 75.8934C157.954 75.8908 156.833 74.7725 156.833 73.3918Z"
-        fill="#05abc3" />
-      <path
-        d="M120.152 75.8934C121.533 75.8934 122.653 74.7734 122.653 73.3918C122.653 72.0102 121.533 70.8901 120.152 70.8901C118.77 70.8901 117.65 72.0102 117.65 73.3918C117.65 74.7734 118.77 75.8934 120.152 75.8934Z"
-        fill="#05abc3" />
-      <path
-        d="M80.9684 75.8934C82.35 75.8934 83.47 74.7734 83.47 73.3918C83.47 72.0102 82.35 70.8901 80.9684 70.8901C79.5868 70.8901 78.4668 72.0102 78.4668 73.3918C78.4668 74.7734 79.5868 75.8934 80.9684 75.8934Z"
-        fill="#05abc3" />
-      <path
-        d="M39.286 73.3918C39.286 72.011 40.4069 70.8901 41.7876 70.8901C43.1684 70.8901 44.2893 72.011 44.2893 73.3918C44.2893 74.7725 43.1684 75.8934 41.7876 75.8934C40.4069 75.8934 39.286 74.7725 39.286 73.3918Z"
-        fill="#05abc3" />
-      <path
-        d="M0.102661 73.3918C0.102661 72.011 1.22354 70.8901 2.60429 70.8901C3.98504 70.8901 5.10591 72.011 5.10591 73.3918C5.10591 74.7725 3.98504 75.8934 2.60429 75.8934C1.22091 75.8908 0.102661 74.7725 0.102661 73.3918Z"
-        fill="#05abc3" />
-      <path
-        d="M156.833 38.3766C156.833 36.9959 157.954 35.875 159.335 35.875C160.716 35.875 161.837 36.9959 161.837 38.3766C161.837 39.7574 160.716 40.8782 159.335 40.8782C157.954 40.8756 156.833 39.7574 156.833 38.3766Z"
-        fill="#05abc3" />
-      <path
-        d="M120.152 40.8782C121.533 40.8782 122.653 39.7582 122.653 38.3766C122.653 36.995 121.533 35.875 120.152 35.875C118.77 35.875 117.65 36.995 117.65 38.3766C117.65 39.7582 118.77 40.8782 120.152 40.8782Z"
-        fill="#05abc3" />
-      <path
-        d="M80.9684 40.8782C82.35 40.8782 83.47 39.7582 83.47 38.3766C83.47 36.995 82.35 35.875 80.9684 35.875C79.5868 35.875 78.4668 36.995 78.4668 38.3766C78.4668 39.7582 79.5868 40.8782 80.9684 40.8782Z"
-        fill="#05abc3" />
-      <path
-        d="M39.286 38.3766C39.286 36.9959 40.4069 35.875 41.7876 35.875C43.1684 35.875 44.2893 36.9959 44.2893 38.3766C44.2893 39.7574 43.1684 40.8782 41.7876 40.8782C40.4069 40.8782 39.286 39.7574 39.286 38.3766Z"
-        fill="#05abc3" />
-      <path
-        d="M0.102661 38.3766C0.102661 36.9959 1.22354 35.875 2.60429 35.875C3.98504 35.875 5.10591 36.9959 5.10591 38.3766C5.10591 39.7574 3.98504 40.8782 2.60429 40.8782C1.22091 40.8756 0.102661 39.7574 0.102661 38.3766Z"
-        fill="#05abc3" />
-      <path
-        d="M156.833 3.36198C156.833 1.98123 157.954 0.860352 159.335 0.860352C160.716 0.860352 161.837 1.98123 161.837 3.36198C161.837 4.74273 160.716 5.8636 159.335 5.8636C157.954 5.8636 156.833 4.74273 156.833 3.36198Z"
-        fill="#05abc3" />
-      <path
-        d="M117.65 3.36198C117.65 1.98123 118.771 0.860352 120.152 0.860352C121.533 0.860352 122.653 1.98123 122.653 3.36198C122.653 4.74273 121.533 5.8636 120.152 5.8636C118.771 5.8636 117.65 4.74273 117.65 3.36198Z"
-        fill="#05abc3" />
-      <path
-        d="M78.4694 3.36198C78.4694 1.98123 79.5902 0.860352 80.971 0.860352C82.3517 0.860352 83.4726 1.98123 83.4726 3.36198C83.4726 4.74273 82.3517 5.8636 80.971 5.8636C79.5876 5.8636 78.4694 4.74273 78.4694 3.36198Z"
-        fill="#05abc3" />
-      <path
-        d="M39.286 3.36198C39.286 1.98123 40.4069 0.860352 41.7876 0.860352C43.1684 0.860352 44.2893 1.98123 44.2893 3.36198C44.2893 4.74273 43.1684 5.8636 41.7876 5.8636C40.4069 5.8636 39.286 4.74273 39.286 3.36198Z"
-        fill="#05abc3" />
-      <path
-        d="M0.102661 3.36198C0.102661 1.98123 1.22354 0.860352 2.60429 0.860352C3.98504 0.860352 5.10591 1.98123 5.10591 3.36198C5.10591 4.74273 3.98504 5.8636 2.60429 5.8636C1.22091 5.8636 0.102661 4.74273 0.102661 3.36198Z"
-        fill="#05abc3" />
-    </svg>
-  </div>
-  <div class="cs-height_100 cs-height_lg_80"></div>
-  <div class="container">
-    <div class="cs-testimonial_slider">
-      <!-- <div class="cs-testimonial_slider_left">
-        <div class="slider-nav cs-style1">
-          <div class="slider-for_item item-nav">
-            <div class="slider-nav_item">
-              <div class="cs-rotate_img">
-                <div class="cs-rotate_img_in">
-                  <img src="assets/img/testimonial_1.jpeg" alt="Nav Image">
-                </div>
-              </div>
+  <section class="ci-service__section container" aria-labelledby="ci-service-context-title">
+    <div class="ci-service__section-head">
+      <div><p class="ci-service__eyebrow">Built for real-world needs</p><h2 id="ci-service-context-title">Different industries.<br><span>Distinct challenges.</span></h2></div>
+      <p>Software should reflect the way your industry operates. These are examples of solutions we can explore with you, based on your requirements and applicable regulations.</p>
+    </div>
+    <div class="ci-service__industry-grid">
+      <article><h3>Retail &amp; eCommerce</h3><p>Online stores, custom checkout, order management and inventory integrations.</p></article>
+      <article><h3>Healthcare &amp; wellness</h3><p>Appointment systems, customer portals and workflow tools with appropriate data safeguards.</p></article>
+      <article><h3>Education &amp; training</h3><p>Learning applications, assessments, student dashboards and interactive experiences.</p></article>
+      <article><h3>Fintech &amp; business services</h3><p>Payment integrations, administrative dashboards and workflow automation.</p></article>
+      <article><h3>Real estate &amp; logistics</h3><p>Property platforms, booking workflows, asset tracking and operational portals.</p></article>
+      <article><h3>Gaming &amp; entertainment</h3><p>Interactive games, immersive content, 3D visualisation and digital experiences.</p></article>
+    </div>
+  </section>
+
+  <section class="ci-service__section ci-service__technology ci-service__stack" aria-labelledby="ci-service-tech-title">
+    <div class="container">
+      <div class="ci-service__section-head">
+        <div><p class="ci-service__eyebrow">Technology expertise</p><h2 id="ci-service-tech-title">The right stack for<br><span>the right problem.</span></h2></div>
+        <p>From custom storefronts and complex applications to cloud infrastructure and emerging platforms, we select the technologies that fit your product and its goals.</p>
+      </div>
+      <div class="ci-service__stack-directory" data-ci-stack-directory>
+        <div class="ci-service__stack-toolbar" data-ci-stack-controls hidden>
+          <div class="ci-service__stack-toolbar-top">
+            <p class="ci-service__stack-results" data-ci-stack-results role="status" aria-live="polite">14 technology stacks</p>
+            <div class="ci-service__stack-search">
+              <label for="ci-stack-search" class="ci-service__stack-search-label">Search technologies</label>
+              <input id="ci-stack-search" type="search" data-ci-stack-search placeholder="Search technologies…" autocomplete="off">
             </div>
           </div>
-          <div class="slider-for_item item-nav">
-            <div class="slider-nav_item">
-              <div class="cs-rotate_img">
-                <div class="cs-rotate_img_in">
-                  <img src="assets/img/testimonial_2.jpeg" alt="Nav Image">
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="slider-for_item item-nav">
-            <div class="slider-nav_item">
-              <div class="cs-rotate_img">
-                <div class="cs-rotate_img_in">
-                  <img src="assets/img/testimonial_3.jpeg" alt="Nav Image">
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="slider-for_item item-nav">
-            <div class="slider-nav_item">
-              <div class="cs-rotate_img">
-                <div class="cs-rotate_img_in">
-                  <img src="assets/img/testimonial_1.jpeg" alt="Nav Image">
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="slider-for_item item-nav">
-            <div class="slider-nav_item">
-              <div class="cs-rotate_img">
-                <div class="cs-rotate_img_in">
-                  <img src="assets/img/testimonial_2.jpeg" alt="Nav Image">
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="slider-for_item item-nav">
-            <div class="slider-nav_item">
-              <div class="cs-rotate_img">
-                <div class="cs-rotate_img_in">
-                  <img src="assets/img/testimonial_3.jpeg" alt="Nav Image">
-                </div>
-              </div>
-            </div>
+          <div class="ci-service__stack-filters" role="group" aria-label="Filter technology stacks">
+              <button type="button" data-ci-stack-filter="all" aria-pressed="true">All stacks</button>
+              <button type="button" data-ci-stack-filter="web" aria-pressed="false">Web engineering</button>
+              <button type="button" data-ci-stack-filter="commerce" aria-pressed="false">Commerce &amp; CMS</button>
+              <button type="button" data-ci-stack-filter="mobile" aria-pressed="false">Mobile &amp; immersive</button>
+              <button type="button" data-ci-stack-filter="infrastructure" aria-pressed="false">Data &amp; cloud</button>
+              <button type="button" data-ci-stack-filter="emerging" aria-pressed="false">AI &amp; Web3</button>
+              <button type="button" data-ci-stack-filter="quality" aria-pressed="false">Design &amp; testing</button>
           </div>
         </div>
-      </div> -->
-
-      <div class="cs-testimonial_slider_right">
-        <div class="slider-for cs-style1">
-          <div class="slider-for_item">
-            <div class="cs-testimonial cs-style1">
-              <div class="cs-testimonial_quote">
-                <svg width="42" height="38" viewBox="0 0 42 38" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path
-                    d="M37.928 18.9982H31.4175V13.7899C31.4175 10.9172 33.7532 8.58154 36.6259 8.58154H37.2769C38.3593 8.58154 39.23 7.71077 39.23 6.62842V2.72217C39.23 1.63981 38.3593 0.769043 37.2769 0.769043H36.6259C29.4319 0.769043 23.605 6.59587 23.605 13.7899V33.3211C23.605 35.4777 25.3547 37.2274 27.5113 37.2274H37.928C40.0845 37.2274 41.8342 35.4777 41.8342 33.3211V22.9045C41.8342 20.7479 40.0845 18.9982 37.928 18.9982ZM14.4905 18.9982H7.98004V13.7899C7.98004 10.9172 10.3157 8.58154 13.1884 8.58154H13.8394C14.9218 8.58154 15.7925 7.71077 15.7925 6.62842V2.72217C15.7925 1.63981 14.9218 0.769043 13.8394 0.769043H13.1884C5.99436 0.769043 0.167542 6.59587 0.167542 13.7899V33.3211C0.167542 35.4777 1.91722 37.2274 4.07379 37.2274H14.4905C16.647 37.2274 18.3967 35.4777 18.3967 33.3211V22.9045C18.3967 20.7479 16.647 18.9982 14.4905 18.9982Z"
-                    fill="white" />
-                </svg>
-              </div>
-              <div class="cs-testimonial_text">They brought a wealth of knowledge and expertise to the project,
-                offering valuable insights and suggestions that greatly enhanced the final product. The attention to
-                detail and dedication to meeting deadlines were particularly impressive, ensuring that the project was
-                completed on schedule and to a high standard.</div>
-              <div class="cs-rating" data-rating="4">
-                <div class="cs-rating_bg" data-src="assets/img/icons/rating.svg"></div>
-                <div class="cs-rating_percentage" data-src="assets/img/icons/rating.svg"></div>
-              </div>
-              <h2 class="cs-testimonial_avatar_name">Brian CS</h2>
-              <div class="cs-testimonial_avatar_designation text-uppercase">HTC website </div>
-            </div>
-          </div>
-          <div class="slider-for_item">
-            <div class="cs-testimonial cs-style1">
-              <div class="cs-testimonial_quote">
-                <svg width="42" height="38" viewBox="0 0 42 38" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path
-                    d="M37.928 18.9982H31.4175V13.7899C31.4175 10.9172 33.7532 8.58154 36.6259 8.58154H37.2769C38.3593 8.58154 39.23 7.71077 39.23 6.62842V2.72217C39.23 1.63981 38.3593 0.769043 37.2769 0.769043H36.6259C29.4319 0.769043 23.605 6.59587 23.605 13.7899V33.3211C23.605 35.4777 25.3547 37.2274 27.5113 37.2274H37.928C40.0845 37.2274 41.8342 35.4777 41.8342 33.3211V22.9045C41.8342 20.7479 40.0845 18.9982 37.928 18.9982ZM14.4905 18.9982H7.98004V13.7899C7.98004 10.9172 10.3157 8.58154 13.1884 8.58154H13.8394C14.9218 8.58154 15.7925 7.71077 15.7925 6.62842V2.72217C15.7925 1.63981 14.9218 0.769043 13.8394 0.769043H13.1884C5.99436 0.769043 0.167542 6.59587 0.167542 13.7899V33.3211C0.167542 35.4777 1.91722 37.2274 4.07379 37.2274H14.4905C16.647 37.2274 18.3967 35.4777 18.3967 33.3211V22.9045C18.3967 20.7479 16.647 18.9982 14.4905 18.9982Z"
-                    fill="white" />
-                </svg>
-              </div>
-              <div class="cs-testimonial_text">Work was completed to a high standard and in accordance with our brief.
-                We can highly recommend Caron Infotech</div>
-              <div class="cs-rating" data-rating="4">
-                <div class="cs-rating_bg" data-src="assets/img/icons/rating.svg"></div>
-                <div class="cs-rating_percentage" data-src="assets/img/icons/rating.svg"></div>
-              </div>
-              <h2 class="cs-testimonial_avatar_name">WetSpot group</h2>
-              <div class="cs-testimonial_avatar_designation text-uppercase">Mini Hearts</div>
-            </div>
-          </div>
-          <div class="slider-for_item">
-            <div class="cs-testimonial cs-style1">
-              <div class="cs-testimonial_quote">
-                <svg width="42" height="38" viewBox="0 0 42 38" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path
-                    d="M37.928 18.9982H31.4175V13.7899C31.4175 10.9172 33.7532 8.58154 36.6259 8.58154H37.2769C38.3593 8.58154 39.23 7.71077 39.23 6.62842V2.72217C39.23 1.63981 38.3593 0.769043 37.2769 0.769043H36.6259C29.4319 0.769043 23.605 6.59587 23.605 13.7899V33.3211C23.605 35.4777 25.3547 37.2274 27.5113 37.2274H37.928C40.0845 37.2274 41.8342 35.4777 41.8342 33.3211V22.9045C41.8342 20.7479 40.0845 18.9982 37.928 18.9982ZM14.4905 18.9982H7.98004V13.7899C7.98004 10.9172 10.3157 8.58154 13.1884 8.58154H13.8394C14.9218 8.58154 15.7925 7.71077 15.7925 6.62842V2.72217C15.7925 1.63981 14.9218 0.769043 13.8394 0.769043H13.1884C5.99436 0.769043 0.167542 6.59587 0.167542 13.7899V33.3211C0.167542 35.4777 1.91722 37.2274 4.07379 37.2274H14.4905C16.647 37.2274 18.3967 35.4777 18.3967 33.3211V22.9045C18.3967 20.7479 16.647 18.9982 14.4905 18.9982Z"
-                    fill="white" />
-                </svg>
-              </div>
-              <div class="cs-testimonial_text">Manish was very knowledgeable and on point with my project. 5 stars
-                isn't enough!</div>
-              <div class="cs-rating" data-rating="4">
-                <div class="cs-rating_bg" data-src="assets/img/icons/rating.svg"></div>
-                <div class="cs-rating_percentage" data-src="assets/img/icons/rating.svg"></div>
-              </div>
-              <h2 class="cs-testimonial_avatar_name">Astrology Website</h2>
-              <div class="cs-testimonial_avatar_designation text-uppercase">Psychic Wayne</div>
-            </div>
-          </div>
-          <div class="slider-for_item">
-            <div class="cs-testimonial cs-style1">
-              <div class="cs-testimonial_quote">
-                <svg width="42" height="38" viewBox="0 0 42 38" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path
-                    d="M37.928 18.9982H31.4175V13.7899C31.4175 10.9172 33.7532 8.58154 36.6259 8.58154H37.2769C38.3593 8.58154 39.23 7.71077 39.23 6.62842V2.72217C39.23 1.63981 38.3593 0.769043 37.2769 0.769043H36.6259C29.4319 0.769043 23.605 6.59587 23.605 13.7899V33.3211C23.605 35.4777 25.3547 37.2274 27.5113 37.2274H37.928C40.0845 37.2274 41.8342 35.4777 41.8342 33.3211V22.9045C41.8342 20.7479 40.0845 18.9982 37.928 18.9982ZM14.4905 18.9982H7.98004V13.7899C7.98004 10.9172 10.3157 8.58154 13.1884 8.58154H13.8394C14.9218 8.58154 15.7925 7.71077 15.7925 6.62842V2.72217C15.7925 1.63981 14.9218 0.769043 13.8394 0.769043H13.1884C5.99436 0.769043 0.167542 6.59587 0.167542 13.7899V33.3211C0.167542 35.4777 1.91722 37.2274 4.07379 37.2274H14.4905C16.647 37.2274 18.3967 35.4777 18.3967 33.3211V22.9045C18.3967 20.7479 16.647 18.9982 14.4905 18.9982Z"
-                    fill="white" />
-                </svg>
-              </div>
-              <div class="cs-testimonial_text">Very hard working and excellent communication. We will continue to work
-                with Caron Infotech on this project and many others</div>
-              <div class="cs-rating" data-rating="4">
-                <div class="cs-rating_bg" data-src="assets/img/icons/rating.svg"></div>
-                <div class="cs-rating_percentage" data-src="assets/img/icons/rating.svg"></div>
-              </div>
-              <h2 class="cs-testimonial_avatar_name">Alejandro Anilo</h2>
-              <div class="cs-testimonial_avatar_designation text-uppercase">T-Shirt design app</div>
-            </div>
-          </div>
-          <div class="slider-for_item">
-            <div class="cs-testimonial cs-style1">
-              <div class="cs-testimonial_quote">
-                <svg width="42" height="38" viewBox="0 0 42 38" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path
-                    d="M37.928 18.9982H31.4175V13.7899C31.4175 10.9172 33.7532 8.58154 36.6259 8.58154H37.2769C38.3593 8.58154 39.23 7.71077 39.23 6.62842V2.72217C39.23 1.63981 38.3593 0.769043 37.2769 0.769043H36.6259C29.4319 0.769043 23.605 6.59587 23.605 13.7899V33.3211C23.605 35.4777 25.3547 37.2274 27.5113 37.2274H37.928C40.0845 37.2274 41.8342 35.4777 41.8342 33.3211V22.9045C41.8342 20.7479 40.0845 18.9982 37.928 18.9982ZM14.4905 18.9982H7.98004V13.7899C7.98004 10.9172 10.3157 8.58154 13.1884 8.58154H13.8394C14.9218 8.58154 15.7925 7.71077 15.7925 6.62842V2.72217C15.7925 1.63981 14.9218 0.769043 13.8394 0.769043H13.1884C5.99436 0.769043 0.167542 6.59587 0.167542 13.7899V33.3211C0.167542 35.4777 1.91722 37.2274 4.07379 37.2274H14.4905C16.647 37.2274 18.3967 35.4777 18.3967 33.3211V22.9045C18.3967 20.7479 16.647 18.9982 14.4905 18.9982Z"
-                    fill="white" />
-                </svg>
-              </div>
-              <div class="cs-testimonial_text">Very good experience working with Caron Infotech
-              </div>
-              <div class="cs-rating" data-rating="4">
-                <div class="cs-rating_bg" data-src="assets/img/icons/rating.svg"></div>
-                <div class="cs-rating_percentage" data-src="assets/img/icons/rating.svg"></div>
-              </div>
-              <h2 class="cs-testimonial_avatar_name">Bible Quiz App</h2>
-              <div class="cs-testimonial_avatar_designation text-uppercase"> EMMANUEL AKPAKWU </div>
-            </div>
-          </div>
-
-          <div class="slider-for_item">
-            <div class="cs-testimonial cs-style1">
-              <div class="cs-testimonial_quote">
-                <svg width="42" height="38" viewBox="0 0 42 38" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path
-                    d="M37.928 18.9982H31.4175V13.7899C31.4175 10.9172 33.7532 8.58154 36.6259 8.58154H37.2769C38.3593 8.58154 39.23 7.71077 39.23 6.62842V2.72217C39.23 1.63981 38.3593 0.769043 37.2769 0.769043H36.6259C29.4319 0.769043 23.605 6.59587 23.605 13.7899V33.3211C23.605 35.4777 25.3547 37.2274 27.5113 37.2274H37.928C40.0845 37.2274 41.8342 35.4777 41.8342 33.3211V22.9045C41.8342 20.7479 40.0845 18.9982 37.928 18.9982ZM14.4905 18.9982H7.98004V13.7899C7.98004 10.9172 10.3157 8.58154 13.1884 8.58154H13.8394C14.9218 8.58154 15.7925 7.71077 15.7925 6.62842V2.72217C15.7925 1.63981 14.9218 0.769043 13.8394 0.769043H13.1884C5.99436 0.769043 0.167542 6.59587 0.167542 13.7899V33.3211C0.167542 35.4777 1.91722 37.2274 4.07379 37.2274H14.4905C16.647 37.2274 18.3967 35.4777 18.3967 33.3211V22.9045C18.3967 20.7479 16.647 18.9982 14.4905 18.9982Z"
-                    fill="white" />
-                </svg>
-              </div>
-              <div class="cs-testimonial_text">They very SKILLED at work, He completes the work and helps the project
-                with his ROBUST approach. Will re-hire again
-              </div>
-              <div class="cs-rating" data-rating="4">
-                <div class="cs-rating_bg" data-src="assets/img/icons/rating.svg"></div>
-                <div class="cs-rating_percentage" data-src="assets/img/icons/rating.svg"></div>
-              </div>
-              <h2 class="cs-testimonial_avatar_name">Elgun Karimov</h2>
-              <div class="cs-testimonial_avatar_designation text-uppercase">CELT English QUİZ app</div>
-            </div>
-          </div>
-          <div class="slider-for_item">
-            <div class="cs-testimonial cs-style1">
-              <div class="cs-testimonial_quote">
-                <svg width="42" height="38" viewBox="0 0 42 38" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path
-                    d="M37.928 18.9982H31.4175V13.7899C31.4175 10.9172 33.7532 8.58154 36.6259 8.58154H37.2769C38.3593 8.58154 39.23 7.71077 39.23 6.62842V2.72217C39.23 1.63981 38.3593 0.769043 37.2769 0.769043H36.6259C29.4319 0.769043 23.605 6.59587 23.605 13.7899V33.3211C23.605 35.4777 25.3547 37.2274 27.5113 37.2274H37.928C40.0845 37.2274 41.8342 35.4777 41.8342 33.3211V22.9045C41.8342 20.7479 40.0845 18.9982 37.928 18.9982ZM14.4905 18.9982H7.98004V13.7899C7.98004 10.9172 10.3157 8.58154 13.1884 8.58154H13.8394C14.9218 8.58154 15.7925 7.71077 15.7925 6.62842V2.72217C15.7925 1.63981 14.9218 0.769043 13.8394 0.769043H13.1884C5.99436 0.769043 0.167542 6.59587 0.167542 13.7899V33.3211C0.167542 35.4777 1.91722 37.2274 4.07379 37.2274H14.4905C16.647 37.2274 18.3967 35.4777 18.3967 33.3211V22.9045C18.3967 20.7479 16.647 18.9982 14.4905 18.9982Z"
-                    fill="white" />
-                </svg>
-              </div>
-              <div class="cs-testimonial_text">They are incredibly good, he had already seen that the work needed to
-                be done, communicated the need and did it by the time I wrote up the contract. Look, hes a hard worker
-                and ensures that you get what you need in order to go live, thats all that any client wants."
-              </div>
-              <div class="cs-rating" data-rating="4">
-                <div class="cs-rating_bg" data-src="assets/img/icons/rating.svg"></div>
-                <div class="cs-rating_percentage" data-src="assets/img/icons/rating.svg"></div>
-              </div>
-              <h2 class="cs-testimonial_avatar_name">Hiria Te Rangi</h2>
-              <div class="cs-testimonial_avatar_designation text-uppercase">Custom sensor App build
-              </div>
-            </div>
-          </div>
-
-          <div class="slider-for_item">
-            <div class="cs-testimonial cs-style1">
-              <div class="cs-testimonial_quote">
-                <svg width="42" height="38" viewBox="0 0 42 38" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path
-                    d="M37.928 18.9982H31.4175V13.7899C31.4175 10.9172 33.7532 8.58154 36.6259 8.58154H37.2769C38.3593 8.58154 39.23 7.71077 39.23 6.62842V2.72217C39.23 1.63981 38.3593 0.769043 37.2769 0.769043H36.6259C29.4319 0.769043 23.605 6.59587 23.605 13.7899V33.3211C23.605 35.4777 25.3547 37.2274 27.5113 37.2274H37.928C40.0845 37.2274 41.8342 35.4777 41.8342 33.3211V22.9045C41.8342 20.7479 40.0845 18.9982 37.928 18.9982ZM14.4905 18.9982H7.98004V13.7899C7.98004 10.9172 10.3157 8.58154 13.1884 8.58154H13.8394C14.9218 8.58154 15.7925 7.71077 15.7925 6.62842V2.72217C15.7925 1.63981 14.9218 0.769043 13.8394 0.769043H13.1884C5.99436 0.769043 0.167542 6.59587 0.167542 13.7899V33.3211C0.167542 35.4777 1.91722 37.2274 4.07379 37.2274H14.4905C16.647 37.2274 18.3967 35.4777 18.3967 33.3211V22.9045C18.3967 20.7479 16.647 18.9982 14.4905 18.9982Z"
-                    fill="white" />
-                </svg>
-              </div>
-              <div class="cs-testimonial_text"> Postpartum doula & Lactation Counselor website work done: <br />
-                "Caron Infotech was able to help me start from scratch and put together some mock up designs for all
-                of the pages on my website. He was a very fast worker and responded very quickly to any questions I
-                had. He is very knowledgeable and was able to make several designs for me to choose from. I
-                unfortunately could not afford to have him fully develop my website because I had a problem with my
-                bank. I had to end the project after the mock up portion was completed. But I would use him again in
-                the future and will highly recommend him to people who are looking for a fast competent developer who
-                is versed in all of the code languages
-
-              </div>
-              <div class="cs-rating" data-rating="4">
-                <div class="cs-rating_bg" data-src="assets/img/icons/rating.svg"></div>
-                <div class="cs-rating_percentage" data-src="assets/img/icons/rating.svg"></div>
-              </div>
-              <h2 class="cs-testimonial_avatar_name">Kelly Arias</h2>
-            </div>
-          </div>
-
-          <div class="slider-for_item">
-            <div class="cs-testimonial cs-style1">
-              <div class="cs-testimonial_quote">
-                <svg width="42" height="38" viewBox="0 0 42 38" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path
-                    d="M37.928 18.9982H31.4175V13.7899C31.4175 10.9172 33.7532 8.58154 36.6259 8.58154H37.2769C38.3593 8.58154 39.23 7.71077 39.23 6.62842V2.72217C39.23 1.63981 38.3593 0.769043 37.2769 0.769043H36.6259C29.4319 0.769043 23.605 6.59587 23.605 13.7899V33.3211C23.605 35.4777 25.3547 37.2274 27.5113 37.2274H37.928C40.0845 37.2274 41.8342 35.4777 41.8342 33.3211V22.9045C41.8342 20.7479 40.0845 18.9982 37.928 18.9982ZM14.4905 18.9982H7.98004V13.7899C7.98004 10.9172 10.3157 8.58154 13.1884 8.58154H13.8394C14.9218 8.58154 15.7925 7.71077 15.7925 6.62842V2.72217C15.7925 1.63981 14.9218 0.769043 13.8394 0.769043H13.1884C5.99436 0.769043 0.167542 6.59587 0.167542 13.7899V33.3211C0.167542 35.4777 1.91722 37.2274 4.07379 37.2274H14.4905C16.647 37.2274 18.3967 35.4777 18.3967 33.3211V22.9045C18.3967 20.7479 16.647 18.9982 14.4905 18.9982Z"
-                    fill="white" />
-                </svg>
-              </div>
-              <div class="cs-testimonial_text"> Manish was very responsive and completed the work quickly and was able
-                to adapt when changes were required.</div>
-              <div class="cs-rating" data-rating="4">
-                <div class="cs-rating_bg" data-src="assets/img/icons/rating.svg"></div>
-                <div class="cs-rating_percentage" data-src="assets/img/icons/rating.svg"></div>
-              </div>
-              <h2 class="cs-testimonial_avatar_name">Jarryd Christnsen</h2>
-            </div>
-          </div>
-          <!-- <div class="slider-for_item">
-            <div class="cs-testimonial cs-style1">
-              <div class="cs-testimonial_quote">
-                <svg width="42" height="38" viewBox="0 0 42 38" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path
-                    d="M37.928 18.9982H31.4175V13.7899C31.4175 10.9172 33.7532 8.58154 36.6259 8.58154H37.2769C38.3593 8.58154 39.23 7.71077 39.23 6.62842V2.72217C39.23 1.63981 38.3593 0.769043 37.2769 0.769043H36.6259C29.4319 0.769043 23.605 6.59587 23.605 13.7899V33.3211C23.605 35.4777 25.3547 37.2274 27.5113 37.2274H37.928C40.0845 37.2274 41.8342 35.4777 41.8342 33.3211V22.9045C41.8342 20.7479 40.0845 18.9982 37.928 18.9982ZM14.4905 18.9982H7.98004V13.7899C7.98004 10.9172 10.3157 8.58154 13.1884 8.58154H13.8394C14.9218 8.58154 15.7925 7.71077 15.7925 6.62842V2.72217C15.7925 1.63981 14.9218 0.769043 13.8394 0.769043H13.1884C5.99436 0.769043 0.167542 6.59587 0.167542 13.7899V33.3211C0.167542 35.4777 1.91722 37.2274 4.07379 37.2274H14.4905C16.647 37.2274 18.3967 35.4777 18.3967 33.3211V22.9045C18.3967 20.7479 16.647 18.9982 14.4905 18.9982Z"
-                    fill="white" />
-                </svg>
-              </div>
-              <div class="cs-testimonial_text"> </div>
-              <div class="cs-rating" data-rating="4">
-                <div class="cs-rating_bg" data-src="assets/img/icons/rating.svg"></div>
-                <div class="cs-rating_percentage" data-src="assets/img/icons/rating.svg"></div>
-              </div>
-              <h2 class="cs-testimonial_avatar_name">Alfred Matias</h2>
-              <div class="cs-testimonial_avatar_designation text-uppercase"> 0dbPRO LLC</div>
-            </div>
-          </div> -->
+        <div class="ci-service__stack-grid" data-ci-stack-list>
+          <article class="ci-service__stack-card" data-ci-stack-group="web"><div class="ci-service__stack-heading"><h3>Frontend development</h3><p>Responsive interfaces and interactive web applications.</p></div><ul class="ci-service__stack-items" aria-label="Frontend development technologies"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>Vue.js</li><li>Nuxt.js</li><li>Angular</li><li>Tailwind CSS</li><li>Bootstrap</li><li>Svelte</li></ul></article>
+          <article class="ci-service__stack-card" data-ci-stack-group="web"><div class="ci-service__stack-heading"><h3>Backend development</h3><p>Application logic, APIs, authentication and business systems.</p></div><ul class="ci-service__stack-items" aria-label="Backend development technologies"><li>PHP</li><li>Laravel</li><li>Symfony</li><li>Node.js</li><li>Express.js</li><li>NestJS</li><li>Python</li><li>Django</li><li>FastAPI</li><li>Flask</li><li>ASP.NET Core</li><li>Java / Spring Boot</li></ul></article>
+          <article class="ci-service__stack-card" data-ci-stack-group="commerce"><div class="ci-service__stack-heading"><h3>Shopify development</h3><p>Custom storefronts, theme engineering, Shopify Plus solutions, app development and headless commerce.</p></div><ul class="ci-service__stack-items" aria-label="Shopify development technologies"><li>Shopify</li><li>Shopify Plus</li><li>Liquid</li><li>Online Store 2.0</li><li>Shopify Themes</li><li>Shopify Apps</li><li>Hydrogen</li><li>Oxygen</li><li>GraphQL</li><li>Storefront API</li><li>Admin API</li><li>Shopify Functions</li><li>Checkout Extensions</li><li>Theme App Extensions</li><li>Shopify CLI</li><li>Polaris</li><li>App Bridge</li><li>Webhooks</li></ul></article>
+          <article class="ci-service__stack-card" data-ci-stack-group="commerce"><div class="ci-service__stack-heading"><h3>CMS &amp; website platforms</h3><p>Flexible websites, content management, visual builders and eCommerce platforms.</p></div><ul class="ci-service__stack-items" aria-label="CMS &amp; website platforms technologies"><li>WordPress</li><li>Framer</li><li>Wix</li><li>Webflow</li><li>Magento</li><li>WooCommerce</li><li>Drupal</li><li>Joomla</li><li>Squarespace</li><li>Ghost</li><li>HubSpot CMS</li><li>BigCommerce</li><li>Elementor</li><li>Gutenberg</li><li>ACF</li></ul></article>
+          <article class="ci-service__stack-card" data-ci-stack-group="web"><div class="ci-service__stack-heading"><h3>Full-stack architectures</h3><p>Combine frontend, backend and data services around your product.</p></div><ul class="ci-service__stack-items" aria-label="Full-stack architectures technologies"><li>MERN</li><li>MEAN</li><li>LAMP</li><li>Laravel + React</li><li>Laravel + Vue</li><li>Next.js + Node.js</li></ul></article>
+          <article class="ci-service__stack-card" data-ci-stack-group="infrastructure"><div class="ci-service__stack-heading"><h3>Databases &amp; data platforms</h3><p>Relational and document databases, caching and managed data services.</p></div><ul class="ci-service__stack-items" aria-label="Databases &amp; data platforms technologies"><li>MySQL</li><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li><li>SQLite</li><li>Firebase</li><li>Supabase</li></ul></article>
+          <article class="ci-service__stack-card" data-ci-stack-group="mobile"><div class="ci-service__stack-heading"><h3>Mobile app development</h3><p>Native and cross-platform mobile experiences.</p></div><ul class="ci-service__stack-items" aria-label="Mobile app development technologies"><li>React Native</li><li>Flutter</li><li>Swift</li><li>Kotlin</li><li>Android</li><li>iOS</li><li>Expo</li></ul></article>
+          <article class="ci-service__stack-card" data-ci-stack-group="commerce"><div class="ci-service__stack-heading"><h3>Headless CMS</h3><p>Structured content with flexible frontend delivery across websites, apps and digital products.</p></div><ul class="ci-service__stack-items" aria-label="Headless CMS technologies"><li>Strapi</li><li>Contentful</li><li>Sanity</li><li>Directus</li><li>Payload CMS</li><li>Storyblok</li></ul></article>
+          <article class="ci-service__stack-card" data-ci-stack-group="emerging"><div class="ci-service__stack-heading"><h3>AI &amp; machine learning</h3><p>Model integration, intelligent search and AI-enabled workflows.</p></div><ul class="ci-service__stack-items" aria-label="AI &amp; machine learning technologies"><li>Python</li><li>OpenAI API</li><li>LLM integration</li><li>RAG</li><li>LangChain</li><li>TensorFlow</li><li>PyTorch</li></ul></article>
+          <article class="ci-service__stack-card" data-ci-stack-group="infrastructure"><div class="ci-service__stack-heading"><h3>Cloud &amp; DevOps</h3><p>Cloud infrastructure, application delivery and monitoring.</p></div><ul class="ci-service__stack-items" aria-label="Cloud &amp; DevOps technologies"><li>AWS</li><li>Microsoft Azure</li><li>Google Cloud</li><li>Docker</li><li>Kubernetes</li><li>GitHub Actions</li><li>Linux</li><li>Apache</li><li>Nginx</li><li>CI/CD</li></ul></article>
+          <article class="ci-service__stack-card" data-ci-stack-group="infrastructure"><div class="ci-service__stack-heading"><h3>APIs &amp; automation</h3><p>Reliable connections between services, payments and business workflows.</p></div><ul class="ci-service__stack-items" aria-label="APIs &amp; automation technologies"><li>REST APIs</li><li>GraphQL</li><li>Webhooks</li><li>OAuth 2.0</li><li>Stripe</li><li>PayPal</li><li>Zapier</li><li>Make</li><li>n8n</li></ul></article>
+          <article class="ci-service__stack-card" data-ci-stack-group="mobile"><div class="ci-service__stack-heading"><h3>Game, AR/VR &amp; 3D</h3><p>Interactive applications, simulations and immersive experiences.</p></div><ul class="ci-service__stack-items" aria-label="Game, AR/VR &amp; 3D technologies"><li>Unity</li><li>Unreal Engine</li><li>C#</li><li>C++</li><li>Blender</li><li>WebXR</li></ul></article>
+          <article class="ci-service__stack-card" data-ci-stack-group="emerging"><div class="ci-service__stack-heading"><h3>Blockchain &amp; Web3</h3><p>Smart-contract and decentralised application integrations.</p></div><ul class="ci-service__stack-items" aria-label="Blockchain &amp; Web3 technologies"><li>Solidity</li><li>Ethereum</li><li>EVM</li><li>Web3.js</li><li>ethers.js</li><li>WalletConnect</li></ul></article>
+          <article class="ci-service__stack-card" data-ci-stack-group="quality"><div class="ci-service__stack-heading"><h3>Design, quality &amp; testing</h3><p>Design collaboration, prototypes and software validation.</p></div><ul class="ci-service__stack-items" aria-label="Design, quality &amp; testing technologies"><li>Figma</li><li>Adobe XD</li><li>Playwright</li><li>Cypress</li><li>Jest</li><li>Postman</li><li>Selenium</li></ul></article>
+        </div>
+        <div class="ci-service__stack-empty" data-ci-stack-empty hidden>
+          <h3>No matching technologies</h3>
+          <p>Try a different keyword or browse all stacks.</p>
+          <button type="button" data-ci-stack-reset>Show all stacks</button>
         </div>
       </div>
     </div>
-  </div>
-  <div class="cs-height_100 cs-height_lg_80"></div>
-</section>
-<!-- End Testimonial Section -->
+  </section>
 
-<div class="cs-height_50 cs-height_lg_30"></div>
+  <section class="ci-service__section container" aria-labelledby="ci-service-delivery-title">
+    <div class="ci-service__delivery">
+      <div><p class="ci-service__eyebrow">More than development</p><h2 id="ci-service-delivery-title">Built to last.<br><span>Designed to evolve.</span></h2><p>We take a long-term view of software delivery, considering what happens before, during and after launch.</p><a class="ci-service__button" href="/start-a-project#ci-start-process">Explore our development process <span aria-hidden="true">↗</span></a></div>
+      <div class="ci-service__delivery-list">
+        <article><span aria-hidden="true">✓</span><div><h3>Strategy &amp; architecture</h3><p>A clear scope, technical approach and priorities before development starts.</p></div></article>
+        <article><span aria-hidden="true">✓</span><div><h3>Quality &amp; security</h3><p>Considered access controls, testing, performance reviews and maintainable code.</p></div></article>
+        <article><span aria-hidden="true">✓</span><div><h3>Launch &amp; handover</h3><p>Deployment, agreed documentation and access to the deliverables included in your project.</p></div></article>
+        <article><span aria-hidden="true">✓</span><div><h3>Maintenance &amp; growth</h3><p>Discuss ongoing support, dependency updates, feature improvements and scaling as your product evolves.</p></div></article>
+      </div>
+    </div>
+  </section>
 
+  <section class="ci-service__section ci-service__reviews" aria-labelledby="ci-service-review-title">
+    <div class="container">
+      <div class="ci-service__section-head">
+        <div><p class="ci-service__eyebrow">Client feedback</p><h2 id="ci-service-review-title">What clients <span>say about us.</span></h2></div>
+        <div><p>Hear from clients who've worked with Caron Infotech.</p><div class="ci-service__review-controls" data-ci-review-controls hidden><button type="button" data-ci-review-prev aria-label="Previous reviews">←</button><button type="button" data-ci-review-next aria-label="Next reviews">→</button></div></div>
+      </div>
+      <div class="ci-service__review-track" data-ci-review-track tabindex="0" aria-label="Client testimonials">
+        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>They brought a wealth of knowledge and expertise to the project, offering valuable insights and suggestions that greatly enhanced the final product. The attention to detail and dedication to meeting deadlines were particularly impressive, ensuring that the project was completed on schedule and to a high standard.</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">BC</span><span><strong>Brian CS</strong><small>HTC website</small></span></figcaption></figure>
+        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>Work was completed to a high standard and in accordance with our brief. We can highly recommend Caron Infotech</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">WG</span><span><strong>WetSpot group</strong><small>Mini Hearts</small></span></figcaption></figure>
+        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>Manish was very knowledgeable and on point with my project. 5 stars isn&#x27;t enough!</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">AW</span><span><strong>Astrology Website</strong><small>Psychic Wayne</small></span></figcaption></figure>
+        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>Very hard working and excellent communication. We will continue to work with Caron Infotech on this project and many others</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">AA</span><span><strong>Alejandro Anilo</strong><small>T-Shirt design app</small></span></figcaption></figure>
+        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>Very good experience working with Caron Infotech</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">BQ</span><span><strong>Bible Quiz App</strong><small>EMMANUEL AKPAKWU</small></span></figcaption></figure>
+        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>They very SKILLED at work, He completes the work and helps the project with his ROBUST approach. Will re-hire again</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">EK</span><span><strong>Elgun Karimov</strong><small>CELT English QUİZ app</small></span></figcaption></figure>
+        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>They are incredibly good, he had already seen that the work needed to be done, communicated the need and did it by the time I wrote up the contract. Look, hes a hard worker and ensures that you get what you need in order to go live, thats all that any client wants.&quot;</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">HT</span><span><strong>Hiria Te Rangi</strong><small>Custom sensor App build</small></span></figcaption></figure>
+        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>Postpartum doula &amp; Lactation Counselor website work done: &quot;Caron Infotech was able to help me start from scratch and put together some mock up designs for all of the pages on my website. He was a very fast worker and responded very quickly to any questions I had. He is very knowledgeable and was able to make several designs for me to choose from. I unfortunately could not afford to have him fully develop my website because I had a problem with my bank. I had to end the project after the mock up portion was completed. But I would use him again in the future and will highly recommend him to people who are looking for a fast competent developer who is versed in all of the code languages</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">KA</span><span><strong>Kelly Arias</strong></span></figcaption></figure>
+        <figure class="ci-service__review"><span class="ci-service__quote" aria-hidden="true">“</span><blockquote>Manish was very responsive and completed the work quickly and was able to adapt when changes were required.</blockquote><figcaption><span class="ci-service__avatar" aria-hidden="true">JC</span><span><strong>Jarryd Christnsen</strong></span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="/assets/js/service-overview.js?v=8" defer></script>
 <?php include 'includes/footer.php'; ?>

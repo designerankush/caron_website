@@ -133,9 +133,6 @@
 }
 
 /*--------------------------------------------------------------
-## Basic Color
-----------------------------------------------------------------*/
-/*--------------------------------------------------------------
 >> TABLE OF CONTENTS:
 ----------------------------------------------------------------
 1. Typography
@@ -151,7 +148,7 @@
 12. Iconbox
 13. Card
 14. Posts
-15. Team
+
 16. Imagebox
 17. CTA
 18. Timeline
@@ -163,7 +160,6 @@
 /*--------------------------------------------------------------
 1. Typography
 ----------------------------------------------------------------*/ 
-
 body,
 html {
   color: rgba(254, 254, 254, 0.7);
@@ -3355,201 +3351,6 @@ label {
     margin-left: -38px;
   }
 }
-/*--------------------------------------------------------------
-6. Video Popup
-----------------------------------------------------------------*/
-.cs-pd_video .cs-video_open,
-.cs-sample_img .cs-video_open {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  -webkit-transform: translate(-50%, -50%);
-          transform: translate(-50%, -50%);
-  color: #fff;
-  font-size: 68px;
-  -webkit-transition: all 0.3s ease;
-  transition: all 0.3s ease;
-  line-height: 48px;
-}
-
-.cs-pd_video .cs-video_open:hover,
-.cs-sample_img .cs-video_open:hover {
-  color: rgba(255, 255, 255, 0.7);
-}
-
-.cs-video_popup {
-  position: fixed;
-  z-index: 1000;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  left: -100%;
-  -webkit-transition-delay: 0.3s;
-          transition-delay: 0.3s;
-}
-
-.cs-video_popup.active {
-  left: 0;
-  -webkit-transition-delay: 0s;
-          transition-delay: 0s;
-  left: 0;
-}
-
-.cs-video_popup_overlay {
-  position: absolute;
-  left: 0;
-  right: 0;
-  background: #000;
-  -webkit-transition: all 0.4s ease-out;
-  transition: all 0.4s ease-out;
-  opacity: 0;
-}
-
-.cs-video_popup.active .cs-video_popup_overlay {
-  opacity: 0.8;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.5);
-}
-
-.cs-video_popup_content {
-  position: absolute;
-  left: 0;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  overflow: auto;
-  -webkit-overflow-scrolling: touch;
-  font-size: 0;
-  text-align: center;
-  -webkit-transition: all 0.4s ease-out;
-  transition: all 0.4s ease-out;
-  -webkit-transform: translateY(100px);
-          transform: translateY(100px);
-  opacity: 0;
-  visibility: hidden;
-  padding: 15px;
-}
-
-.cs-video_popup.active .cs-video_popup_content {
-  -webkit-transform: translateY(0);
-          transform: translateY(0);
-  opacity: 1;
-  visibility: visible;
-}
-
-.cs-video_popup_content:after {
-  content: "";
-  display: inline-block;
-  height: 100%;
-  vertical-align: middle;
-}
-
-.cs-video_popup_container {
-  display: inline-block;
-  position: relative;
-  text-align: left;
-  background: #fff;
-  max-width: 1380px;
-  width: 100%;
-  vertical-align: middle;
-}
-
-.cs-video_popup_container .embed-responsive {
-  width: 100%;
-}
-
-.embed-responsive {
-  position: relative;
-  display: block;
-  height: 0;
-  padding: 0;
-  overflow: hidden;
-  height: 100%;
-}
-
-.embed-responsive-16by9::before {
-  display: block;
-  content: "";
-  padding-top: 56.25%;
-}
-
-.embed-responsive iframe,
-.embed-responsive video {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
-}
-
-.cs-video_popup_close {
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 40px;
-  height: 40px;
-  background: #d90d0d;
-  cursor: pointer;
-  -webkit-transition: all 0.4s ease-in-out;
-  transition: all 0.4s ease-in-out;
-}
-
-.cs-video_popup iframe {
-  width: 100%;
-  height: 100%;
-  position: absolute;
-}
-
-.cs-video_popup_close:before {
-  content: "";
-  display: block;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 20px;
-  height: 1px;
-  background: #fff;
-  margin-left: -10px;
-  -webkit-transform: rotate(-45deg);
-          transform: rotate(-45deg);
-  -webkit-transition: all 0.4s ease-in-out;
-  transition: all 0.4s ease-in-out;
-}
-
-.cs-video_popup_close:after {
-  content: "";
-  display: block;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 20px;
-  height: 1px;
-  background: #fff;
-  margin-left: -10px;
-  -webkit-transform: rotate(45deg);
-          transform: rotate(45deg);
-  -webkit-transition: all 0.4s ease-in-out;
-  transition: all 0.4s ease-in-out;
-}
-
-.cs-video_popup_close:hover:before,
-.cs-video_popup_close:hover:after {
-  background: #000;
-}
-
-.cs-video_popup_layer {
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  right: 0;
-}
-
-.cs-video_popup_align {
-  overflow: hidden;
-}
-/*End Video Popup*/
 
 /*--------------------------------------------------------------
 9. Isotope
@@ -3558,7 +3359,6 @@ label {
   -webkit-transition: all 0.4s ease;
   transition: all 0.4s ease;
 }
-
 .cs-isotop.cs-has_gutter_24 {
   margin-left: -12px;
   margin-right: -12px;
@@ -4738,93 +4538,7 @@ label {
     max-width: 300px;
   }
 }
-/*--------------------------------------------------------------
-  15. Team
-----------------------------------------------------------------*/
-.cs-team.cs-style1 {
-  overflow: hidden;
-  position: relative;
-}
-.cs-team.cs-style1 .cs-member_thumb {
-  border-radius: 15px;
-  position: relative;
-  overflow: inherit;
-  overflow: hidden;
-}
-.cs-team.cs-style1 .cs-member_thumb img {
-  width: 100%;
-  position: relative;
-  z-index: 1;
-  border-radius: inherit;
-  -webkit-transition: all 0.8s ease;
-  transition: all 0.8s ease;
-}
-.cs-team.cs-style1 .cs-member_overlay {
-  position: absolute;
-  height: 100%;
-  width: 100%;
-  left: 0;
-  top: 0;
-  border-radius: inherit;
-  background: -webkit-gradient(linear, left bottom, left top, from(#000000), to(rgba(77, 77, 77, 0)));
-  background: linear-gradient(360deg, #000000 0%, rgba(77, 77, 77, 0) 100%);
-}
-.cs-team.cs-style1 .cs-member_social svg {
-  height: 20px;
-  width: 20px;
-}
-.cs-team.cs-style1 .cs-member_name {
-  font-size: 22px;
-  margin-bottom: 0;
-}
-.cs-team.cs-style1 .cs-member_info {
-  background-color: rgba(0, 0, 0, 0.3);
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  z-index: 3;
-  padding: 15px;
-}
-.cs-team.cs-style1 .cs-member_social {
-  position: absolute;
-  z-index: 2;
-  left: 13px;
-  top: 50px;
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-  -webkit-box-orient: vertical;
-  -webkit-box-direction: normal;
-      -ms-flex-direction: column;
-          flex-direction: column;
-}
-.cs-team.cs-style1 .cs-member_social a {
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-  margin: 12px;
-  -webkit-transform: scale(0) rotate(45deg);
-          transform: scale(0) rotate(45deg);
-  opacity: 0;
-  -webkit-transition: all 0.4s ease;
-  transition: all 0.4s ease;
-}
-.cs-team.cs-style1:hover .cs-member_social a {
-  -webkit-transform: scale(1) rotate(0deg);
-          transform: scale(1) rotate(0deg);
-  opacity: 1;
-}
-.cs-team.cs-style1:hover .cs-member_thumb img {
-  -webkit-transform: scale(1.06) translateY(8px);
-          transform: scale(1.06) translateY(8px);
-}
 
-@media screen and (max-width: 1380px) {
-  .cs-team.cs-style1 .cs-member_name {
-    font-size: 20px;
-  }
-}
 /*--------------------------------------------------------------
   16. Imagebox
 ----------------------------------------------------------------*/
@@ -7339,13 +7053,11 @@ html .ui-button.ui-state-disabled:active {
   font-weight: 600;
 }
 
-
 /* style for pagination */
 
 /* ============================
    BLOG PAGINATION
 ============================ */
-
 .ci-pagination-wrap {
   display: flex;
   justify-content: center;
