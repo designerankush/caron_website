@@ -7,7 +7,7 @@
 .ci-service [hidden]{display:none!important}
 .ci-service :is(a,button,[tabindex]):focus-visible{outline:2px solid var(--primary-color);outline-offset:4px}
 .ci-service :is(h1,h2,h3){line-height:1.12;letter-spacing:-.04em}
-.ci-service h1{font-size: clamp(44px, 4vw, 70px);line-height:1.04}
+.ci-service h1{font-size: clamp(44px, 4vw, 50px);line-height:1.04}
 .ci-service h2{font-size:clamp(32px,4vw,56px)}
 .ci-service h3{font-size:clamp(21px,2vw,30px)}
 .ci-service :is(h1,h2)>span{color:var(--primary-color)}
