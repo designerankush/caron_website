@@ -1,146 +1,96 @@
 <?php
+$loadTurnstile = true;
 include 'includes/header.php';
 
-$faqCategories = include __DIR__ . '/data/faqs.php';
-
-function ci_h($v) { return htmlspecialchars((string)$v, ENT_QUOTES, 'UTF-8'); }
-
-function ci_find_category($cats, $slug) {
-  foreach ($cats as $c) {
-    if (($c['slug'] ?? '') === $slug) return $c;
-  }
-  return null;
-}
-
-// Selected category (default: first)
-$selectedSlug = $_GET['cat'] ?? ($faqCategories[0]['slug'] ?? '');
-$selected     = ci_find_category($faqCategories, $selectedSlug);
-if (!$selected) {
-  $selectedSlug = $faqCategories[0]['slug'] ?? '';
-  $selected = ci_find_category($faqCategories, $selectedSlug);
-}
-
-// Build FAQPage JSON-LD from ALL categories (better for SEO)
-$faqSchema = [
-  "@context" => "https://schema.org",
-  "@type"    => "FAQPage",
-  "mainEntity" => []
-];
-
+$faqCategories = require __DIR__ . '/data/faqs.php';
+$faqEsc = static fn($value) => htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8');
+$faqTotal = 0;
+$faqSchema = ['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => []];
 foreach ($faqCategories as $cat) {
-  foreach (($cat['items'] ?? []) as $it) {
-    $q = trim($it['q'] ?? '');
-    $a = trim($it['a'] ?? '');
-    if ($q === '' || $a === '') continue;
-
-    $faqSchema["mainEntity"][] = [
-      "@type" => "Question",
-      "name"  => $q,
-      "acceptedAnswer" => [
-        "@type" => "Answer",
-        "text"  => $a
-      ]
-    ];
-  }
+    foreach ($cat['items'] as $item) {
+        $faqTotal++;
+        $faqSchema['mainEntity'][] = [
+            '@type' => 'Question',
+            'name' => $item['q'],
+            'acceptedAnswer' => ['@type' => 'Answer', 'text' => $item['a']]
+        ];
+    }
 }
 ?>
-<script type="application/ld+json"><?= json_encode($faqSchema, JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE) ?></script>
+<link rel="stylesheet" href="/assets/css/faq-page.css">
 
-<div class="cs-page_heading cs-style1 cs-center text-center cs-bg" data-src="assets/img/contact_hero_bg.jpeg">
-  <div class="container">
-    <div class="cs-page_heading_in">
-      <h1 class="cs-page_title cs-font_50 cs-white_color">Frequently Asked Questions</h1>
-      <ol class="breadcrumb text-uppercase">
-        <li class="breadcrumb-item"><a href="index.php">Home</a></li>
-        <li class="breadcrumb-item active">FAQ</li>
-      </ol>
-    </div>
-  </div>
-</div>
+<script type="application/ld+json"><?= json_encode($faqSchema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?></script>
 
-<div class="cs-height_100 cs-height_lg_80"></div>
-
-<div class="container">
-  <div class="row">
-    <!-- Left Category Menu -->
-    <div class="col-lg-4">
-      <div class="cs-faq_nav cs-radius_15" style="background:#0f1318;border:1px solid rgba(255,255,255,.08);padding:18px;">
-        <h3 class="cs-font_20 cs-white_color mb-3">Browse Topics</h3>
-        <ul class="cs-faq_nav_list m-0 p-0" style="list-style:none;">
-          <?php foreach ($faqCategories as $cat): ?>
-            <?php
-              $slug = $cat['slug'] ?? '';
-              $isActive = ($slug === $selectedSlug);
-              $url = 'faq.php?cat=' . urlencode($slug);
-            ?>
-            <li style="margin-bottom:10px;">
-              <a
-                href="<?= ci_h($url) ?>"
-                class="<?= $isActive ? 'active' : '' ?>"
-                style="
-                  display:block;
-                  padding:12px 14px;
-                  border-radius:12px;
-                  text-decoration:none;
-                  color: <?= $isActive ? '#fff' : '#a9b0b8' ?>;
-                  background: <?= $isActive ? '#121821' : 'transparent' ?>;
-                  border: 1px solid <?= $isActive ? 'rgba(255,255,255,.12)' : 'rgba(255,255,255,.06)' ?>;
-                "
-              >
-                <?= ci_h($cat['title'] ?? 'FAQ') ?>
-              </a>
-            </li>
-          <?php endforeach; ?>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Right Accordion Area -->
-    <div class="col-lg-8">
-      <div class="cs-faq_content cs-radius_15" style="background:#0f1318;border:1px solid rgba(255,255,255,.08);padding:22px;">
-        <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
-          <h2 class="cs-font_28 cs-white_color m-0"><?= ci_h($selected['title'] ?? 'FAQ') ?></h2>
-          <span style="color:#a9b0b8;font-size:.95rem;">
-            <?= count($selected['items'] ?? []) ?> question<?= (count($selected['items'] ?? []) === 1 ? '' : 's') ?>
-          </span>
-        </div>
-
-        <?php if (!empty($selected['items'])): ?>
-          <div class="cs-accordians cs-style1">
-            <?php $i = 0; foreach (($selected['items'] ?? []) as $it): $i++; ?>
-              <div class="cs-accordian cs-style1 <?= $i === 1 ? 'active' : '' ?>">
-                <div class="cs-accordian_head">
-                  <h3 class="cs-accordian_title cs-font_18 cs-white_color m-0"><?= ci_h($it['q'] ?? '') ?></h3>
-                  <span class="cs-accordian_toggle cs-white_color"></span>
-                </div>
-                <div class="cs-accordian_body" style="<?= $i === 1 ? 'display:block;' : 'display:none;' ?>">
-                  <p class="m-0" style="color:#a9b0b8;line-height:1.7;"><?= ci_h($it['a'] ?? '') ?></p>
-                </div>
-              </div>
-            <?php endforeach; ?>
+<main class="ci-faq">
+  <section class="ci-faq__hero" aria-labelledby="ci-faq-title">
+    <div class="container ci-faq__hero-grid">
+      <div>
+        <nav class="ci-faq__crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">FAQ</span></nav>
+        <div class="ci-faq__eyebrow">Frequently asked questions</div>
+        <h1 id="ci-faq-title">Good questions.<br><span>Clear answers.</span></h1>
+        <p class="ci-faq__lead">Planning your next digital product? Get the answers you need about software development, project costs, our process and what happens after launch.</p>
+        <div class="ci-faq__search" hidden>
+          <label for="ci-faq-search">Search our FAQs</label>
+          <div class="ci-faq__search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+            <input id="ci-faq-search" type="search" placeholder="Try “pricing”, “AI” or “source code”" autocomplete="off">
+            <button type="button" data-faq-clear hidden>Clear</button>
           </div>
-        <?php else: ?>
-          <?php if (!empty($selected['note']) && is_array($selected['note'])): ?>
-            <div class="cs-radius_15" style="background:#121821;border:1px solid rgba(255,255,255,.10);padding:18px;">
-              <?php foreach ($selected['note'] as $p): ?>
-                <p class="m-0 mb-2" style="color:#a9b0b8;line-height:1.7;"><?= ci_h($p) ?></p>
-              <?php endforeach; ?>
-              <a href="contact.php" class="cs-text_btn mt-2" style="display:inline-flex;">
-                <span>Contact us</span>
-                <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M25.5303 6.53033C25.8232 6.23744 25.8232 5.76256 25.5303 5.46967L20.7574 0.696699C20.4645 0.403806 19.9896 0.403806 19.6967 0.696699C19.4038 0.989593 19.4038 1.46447 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM0 6.75H25V5.25H0V6.75Z" fill="currentColor"/>
-                </svg>
-              </a>
-            </div>
-          <?php else: ?>
-            <p class="m-0" style="color:#a9b0b8;">No FAQs found for this category.</p>
-          <?php endif; ?>
-        <?php endif; ?>
+        </div>
+      </div>
+      <aside class="ci-faq__hero-card" aria-labelledby="ci-faq-popular">
+        <div class="ci-faq__eyebrow">Start here</div>
+        <h2 id="ci-faq-popular">What would you like to know?</h2>
+        <p>Explore the topics that matter most when choosing your development partner.</p>
+        <div class="ci-faq__quick">
+          <a href="#pricing-faqs" data-faq-filter="pricing-faqs">Project costs and estimates <span aria-hidden="true">↗</span></a>
+          <a href="#project-delivery-faqs" data-faq-filter="project-delivery-faqs">Development process and timelines <span aria-hidden="true">↗</span></a>
+          <a href="#documentation-faqs" data-faq-filter="documentation-faqs">Source code and confidentiality <span aria-hidden="true">↗</span></a>
+          <a href="#hosting-support" data-faq-filter="hosting-support">Hosting and ongoing support <span aria-hidden="true">↗</span></a>
+        </div>
+      </aside>
+    </div>
+  </section>
+  <div class="container ci-faq__layout">
+    <aside class="ci-faq__side">
+      <h2 id="ci-faq-topics">Browse by topic</h2>
+      <nav class="ci-faq__nav" aria-labelledby="ci-faq-topics">
+        <a href="#ci-faq-list" data-faq-filter="all" aria-current="true"><span>All questions</span><small><?= $faqTotal ?></small></a>
+        <?php foreach ($faqCategories as $cat): ?>
+        <a href="#<?= $faqEsc($cat['slug']) ?>" data-faq-filter="<?= $faqEsc($cat['slug']) ?>"><span><?= $faqEsc($cat['title']) ?></span><small><?= count($cat['items']) ?></small></a>
+        <?php endforeach; ?>
+      </nav>
+      <div class="ci-faq__help">
+        <h3>Still have questions?</h3>
+        <p>Tell us what you're planning. We'll help you figure out the right next step.</p>
+        <a class="ci-faq__link" href="/contact">Talk to our team <span aria-hidden="true">↗</span></a>
+      </div>
+    </aside>
+    <div id="ci-faq-list" class="ci-faq__list">
+      <div class="ci-faq__result"><span data-faq-result role="status" aria-live="polite"><?= $faqTotal ?> questions · All topics</span><a href="/contact">Ask a question <span aria-hidden="true">↗</span></a></div>
+      <?php foreach ($faqCategories as $categoryIndex => $cat): ?>
+      <section class="ci-faq__group" id="<?= $faqEsc($cat['slug']) ?>" data-faq-group="<?= $faqEsc($cat['slug']) ?>" aria-labelledby="<?= $faqEsc($cat['slug']) ?>-title">
+        <div class="ci-faq__group-head">
+          <div><h2 id="<?= $faqEsc($cat['slug']) ?>-title"><?= $faqEsc($cat['title']) ?></h2><p><?= $faqEsc($cat['intro']) ?></p></div>
+          <span class="ci-faq__count" data-faq-count><?= count($cat['items']) ?> questions</span>
+        </div>
+        <?php foreach ($cat['items'] as $itemIndex => $item): ?>
+        <details class="ci-faq__item" data-faq-item<?= $categoryIndex === 0 && $itemIndex === 0 ? ' open' : '' ?>>
+          <summary><?= $faqEsc($item['q']) ?><span class="ci-faq__toggle" aria-hidden="true"></span></summary>
+          <div class="ci-faq__answer"><p><?= $faqEsc($item['a']) ?></p></div>
+        </details>
+        <?php endforeach; ?>
+      </section>
+      <?php endforeach; ?>
+      <div data-faq-empty class="ci-faq__empty" hidden>
+        <h2>No matching questions</h2>
+        <p>Try another keyword or browse all questions.</p>
+        <button type="button" data-faq-reset>Show all questions</button>
       </div>
     </div>
   </div>
-</div>
+</main>
 
-<div class="cs-height_150 cs-height_lg_80"></div>
+<script src="/assets/js/faq-page.js" defer></script>
 
 <?php include 'includes/footer.php'; ?>
