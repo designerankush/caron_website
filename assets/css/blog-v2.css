@@ -1,7 +1,7 @@
 .ci-blog{--blog-accent:#12b5cc;--blog-text:#eaf2f4;--blog-muted:#a8b7bc;--blog-border:#2d4248;--blog-panel:#111b1e;background:#0a0e10;color:var(--blog-text);line-height:1.6}
 .ci-blog h1,.ci-blog h2,.ci-blog h3,.ci-blog h4,.ci-blog p{margin:0;color:inherit}
 .ci-blog h1,.ci-blog h2,.ci-blog h3{letter-spacing:-.035em;line-height:1.13}
-.ci-blog h1{font-size: clamp(44px, 4vw, 70px);}
+.ci-blog h1{font-size: 60px;}
 .ci-blog h2{font-size:clamp(31px,4vw,54px)}
 .ci-blog h3{font-size:clamp(19px,2vw,30px)}
 .ci-blog em{font-style:normal;color:var(--blog-accent)}
