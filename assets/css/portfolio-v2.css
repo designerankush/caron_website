@@ -16,7 +16,7 @@
     content:"";width:7px;height:7px;border-radius:50%;background:var(--primary-color)
 }
 .ci-pf-hero-grid{display:grid;grid-template-columns:1.35fr .65fr;align-items:end;gap:50px}
-.ci-pf h1{font-size:clamp(45px,6.4vw,100px);line-height:1.03;font-weight:650}
+.ci-pf h1{font-size: clamp(44px, 4vw, 70px);line-height:1.03;}
 .ci-pf h1 em{color:var(--primary-color);font-style:normal}
 .ci-pf-hero-copy{padding-bottom:8px}.ci-pf-hero-copy p{font-size:clamp(16px,1.4vw,21px);max-width:440px}
 .ci-pf-text-link{display:inline-flex;align-items:center;gap:15px;font-weight:600;padding:0 0 7px;border-bottom:1px solid #647276;margin-top:24px}
@@ -74,6 +74,7 @@
     .ci-pf .container{max-width:1680px;width:calc(100% - 100px)}.ci-pf-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
 @media(max-width:991px){
+    .ci-pf h1{font-size: 40px;}
     .ci-pf-hero{padding:30px 0;}
     .ci-pf-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
     .ci-pf-hero-grid,.ci-pf-overview{grid-template-columns:1fr;gap:25px}
