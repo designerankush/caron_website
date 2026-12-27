@@ -1,16 +1,18 @@
 <?php
 $loadTurnstile = true;
-include '/includes/header.php';
+include 'includes/header.php';
 ?>
 <link rel="stylesheet" href="/assets/css/about-us.css">
 
 <main class="ci-about">
   <section class="ci-about__hero" aria-labelledby="ci-about-title">
     <div class="container">
-      <nav class="ci-about__crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span aria-current="page">About us</span></nav>
+      <nav class="ci-about__crumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span>/</span><span aria-current="page">About us</span>
+      </nav>
       
       <div class="ci-about__hero-stage">
-        <img class="ci-about__hero-image" src=" assets/img/about/about-hero-studio.webp" alt="Illustrative modern software development workspace" fetchpriority="high">
+        <img class="ci-about__hero-image" src="/assets/img/about/about-hero-studio.webp" alt="Illustrative modern software development workspace" fetchpriority="high">
         <div class="ci-about__hero-copy">
           <p class="ci-about__eyebrow"><span></span> About Caron Infotech</p>
           <h1 id="ci-about-title">Technology<br>with purpose.<br><em>People at heart.</em></h1>
