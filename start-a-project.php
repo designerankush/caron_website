@@ -9,7 +9,10 @@
   <section class="ci-start__hero" aria-labelledby="ci-start-title">
     <div class="container ci-start__hero-grid">
       <div class="ci-start__hero-copy">
-        <nav class="ci-start__crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Start a project</span></nav>
+        <nav class="bread__crumb" aria-label="Breadcrumb">
+          <a href="/">Home</a><span aria-hidden="true">/</span>
+          <span aria-current="page">Start a project</span>
+        </nav>
         
         <p class="ci-start__eyebrow">Build with Caron Infotech</p>
         <h1 id="ci-start-title">Your next big idea.<br><span>Let's make it real.</span></h1>

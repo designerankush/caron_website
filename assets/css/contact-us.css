@@ -35,27 +35,7 @@
 .ci-contact button:focus-visible {
   outline: 2px solid var(--primary-color);
   outline-offset: 5px;
-}
-.ci-contact__breadcrumb {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  color: var(--ci-muted);
-  font-size: 13px;
-  margin-bottom: 20px;
-}
-.ci-contact__breadcrumb a {
-  color: var(--ci-muted);
-}
-.ci-contact__breadcrumb a:hover,
-.ci-contact__breadcrumb span {
-  color: var(--ci-text);
-}
-.ci-contact__breadcrumb svg {
-  width: 14px;
-  height: 14px;
-  opacity: .6;
-}
+} 
 .ci-contact__layout {
   display: grid;
   grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
@@ -422,10 +402,7 @@
   }
   .ci-contact__wrap {
     width: calc(100% - 36px);
-  }
-  .ci-contact__breadcrumb {
-    margin-bottom: 28px;
-  }
+  } 
   .ci-contact__layout {
     grid-template-columns: 1fr;
     gap: 33px;

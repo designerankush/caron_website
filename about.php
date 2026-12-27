@@ -8,8 +8,10 @@
 <main class="ci-about">
   <section class="ci-about__hero" aria-labelledby="ci-about-title">
     <div class="container">
-      <nav class="ci-about__crumb" aria-label="Breadcrumb">
-        <a href="/">Home</a><span>/</span><span aria-current="page">About us</span>
+      <nav class="bread__crumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span>/</span>
+        <span aria-current="page">About us</span>
       </nav>
       
       <div class="ci-about__hero-stage">

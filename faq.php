@@ -25,7 +25,10 @@ foreach ($faqCategories as $cat) {
   <section class="ci-faq__hero" aria-labelledby="ci-faq-title">
     <div class="container ci-faq__hero-grid">
       <div>
-        <nav class="ci-faq__crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">FAQ</span></nav>
+        <nav class="bread__crumb" aria-label="Breadcrumb">
+          <a href="/">Home</a><span aria-hidden="true">/</span>
+          <span aria-current="page">FAQ</span>
+        </nav>
         <div class="ci-faq__eyebrow">Frequently asked questions</div>
         <h1 id="ci-faq-title">Good questions.<br><span>Clear answers.</span></h1>
         <p class="ci-faq__lead">Planning your next digital product? Get the answers you need about software development, project costs, our process and what happens after launch.</p>

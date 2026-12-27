@@ -21,7 +21,9 @@ $page_title = 'Careers at Caron Infotech | Explore Open Roles';
 $meta_description = 'Explore software engineering and product design opportunities at Caron Infotech. Find a role and apply with your resume.';
 include 'includes/header.php';
 ?>
-<link rel="stylesheet" href="/assets/css/careers-v2.css?v=1">
+
+<link rel="stylesheet" href="/assets/css/careers-v2.css">
+
 <main class="cr-page" id="cr-careers">
 <section class="cr-hero">
  <div class="container cr-hero-grid">
