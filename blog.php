@@ -1,165 +1,57 @@
 <?php
-include 'includes/header.php';
-
-/**
- * Load blog index JSON
- */
-function ci_load_blog_index($path = 'data/blogs/index.json') {
-  if (!is_file($path)) return [];
-  $json = file_get_contents($path);
-  $list = json_decode($json, true);
-  return is_array($list) ? $list : [];
+require_once __DIR__.'/includes/blog-data.php';
+$posts = ci_blog_all();
+$q = ci_blog_param('q'); $category = ci_blog_param('category');
+$categories = [];
+foreach($posts as $p) $categories[$p['category']] = ($categories[$p['category']] ?? 0)+1;
+ksort($categories);
+if (!isset($categories[$category])) $category = '';
+$filtered = array_values(array_filter($posts,function($p) use($q,$category) {
+    if ($category !== '' && $p['category'] !== $category) return false;
+    return $q === '' || stripos($p['title'].' '.$p['excerpt'].' '.$p['category'].' '.implode(' ',$p['tags']), $q) !== false;
+}));
+$featured=null;
+if ($q==='' && $category==='' && $posts) {
+    foreach($posts as $p) if($p['featured']) { $featured=$p; break; }
+    if (!$featured) $featured=$posts[0];
+    if (count($posts)>1) $filtered=array_values(array_filter($filtered,function($p)use($featured){return $p['slug']!==$featured['slug'];}));
 }
-
-$blogs = ci_load_blog_index();
-
-/**
- * Sort by date DESC (latest first)
- */
-usort($blogs, function ($a, $b) {
-  $dateA = strtotime($a['date'] ?? '1970-01-01');
-  $dateB = strtotime($b['date'] ?? '1970-01-01');
-  return $dateB <=> $dateA;
-});
-
-/**
- * Pagination setup
- */
-$perPage     = 9; // posts per page
-$totalPosts = count($blogs);
-$totalPages = (int) ceil($totalPosts / $perPage);
-
-$page = isset($_GET['page']) && is_numeric($_GET['page']) && $_GET['page'] > 0
-  ? (int) $_GET['page']
-  : 1;
-
-$page = min($page, $totalPages);
-$offset = ($page - 1) * $perPage;
-
-$pagedBlogs = array_slice($blogs, $offset, $perPage);
+$perPage=6; $total=count($filtered); $pages=max(1,(int)ceil($total/$perPage));
+$page=max(1,min($pages,(int)ci_blog_param('page')));
+if ($page!==1) $featured=null;
+$paged=array_slice($filtered,($page-1)*$perPage,$perPage);
+$page_title='Technology Insights & Blog | Caron Infotech';
+$meta_description='Explore practical perspectives on software development, SaaS, design, AI, mobile apps and digital innovation from Caron Infotech.';
+include 'includes/header.php';
 ?>
-
-<!-- Hero -->
-<div class="cs-page_heading cs-style1 cs-center text-center cs-bg" data-src="assets/img/contact_hero_bg.jpeg">
-  <div class="container">
-    <div class="cs-page_heading_in">
-      <h1 class="cs-page_title cs-font_50 cs-white_color">Blog</h1>
-      <ol class="breadcrumb text-uppercase">
-        <li class="breadcrumb-item"><a href="index.php">Home</a></li>
-        <li class="breadcrumb-item active">Blog</li>
-      </ol>
-    </div>
+<link rel="stylesheet" href="/assets/css/blog-v2.css?v=1">
+<main class="ci-blog">
+<section class="ci-blog-hero"><div class="container">
+ <div class="ci-blog-hero-top"><p class="ci-blog-kicker"><span></span> Caron insights</p><div class="ci-blog-hero-copy"><h1>Ideas for a<br><em>digital future.</em></h1><p>Practical insights on design, engineering and emerging technology to help you make better product decisions.</p></div></div>
+ <?php if($featured): ?>
+ <article class="ci-blog-feature">
+  <a class="ci-blog-feature-image" href="<?=ci_blog_e(ci_blog_url($featured['slug']))?>" aria-label="<?=ci_blog_e($featured['title'])?>">
+   <?php if($featured['image']): ?><img src="<?=ci_blog_e($featured['image'])?>" alt="<?=ci_blog_e(ci_blog_text($featured['image_alt'] ?? '') ?: $featured['title'])?>" fetchpriority="high" width="1000" height="650"><?php else: ?><span class="ci-blog-image-fallback"><?=ci_blog_e($featured['category'])?></span><?php endif; ?>
+  </a>
+  <div class="ci-blog-feature-content"><div class="ci-blog-feature-top"><span class="ci-blog-kicker"><span></span> Featured article</span><span><?=ci_blog_e($featured['category'])?></span></div>
+  <h2><a href="<?=ci_blog_e(ci_blog_url($featured['slug']))?>"><?=ci_blog_e($featured['title'])?></a></h2><p><?=ci_blog_e($featured['excerpt'])?></p>
+  <div class="ci-blog-feature-footer"><div class="ci-blog-author"><span class="ci-blog-author-mark">C</span><div><strong><?=ci_blog_e($featured['author'])?></strong><small><?=ci_blog_e(ci_blog_display_date($featured))?> · <?=$featured['minutes']?> min read</small></div></div><a class="ci-blog-round" href="<?=ci_blog_e(ci_blog_url($featured['slug']))?>" aria-label="Read featured article">↗</a></div>
   </div>
-</div>
-
-<div class="cs-height_120 cs-height_lg_80"></div>
-
-<div class="container">
-
-  <?php if (empty($blogs)): ?>
-    <p class="text-center">No posts yet. Please check back soon.</p>
-
-  <?php else: ?>
-    <div class="row gy-4">
-
-      <?php foreach ($pagedBlogs as $post): ?>
-        <div class="col-md-6 col-lg-4">
-          <article class="cs-card h-100"
-            style="background:#0f1318;border:1px solid rgba(255,255,255,.08);border-radius:18px;overflow:hidden">
-
-            <a href="blog-detail.php?slug=<?= urlencode($post['slug']) ?>" class="d-block">
-              <div class="ratio ratio-16x9">
-                <img
-                  src="<?= htmlspecialchars($post['image']) ?>"
-                  alt="<?= htmlspecialchars($post['title']) ?>"
-                  loading="lazy"
-                  style="object-fit:cover;width:100%;height:100%">
-              </div>
-            </a>
-
-            <div class="p-4">
-              <div class="d-flex gap-2 mb-2 flex-wrap align-items-center">
-                <?php foreach (($post['tags'] ?? []) as $tag): ?>
-                  <span class="badge"
-                    style="background:#121821;border:1px solid rgba(255,255,255,.08)">
-                    <?= htmlspecialchars(trim($tag)) ?>
-                  </span>
-                <?php endforeach; ?>
-
-                <?php if (!empty($post['date'])): ?>
-                  <span class="text-muted ms-auto" style="font-size:.9rem">
-                    <?= date('M j, Y', strtotime($post['date'])) ?>
-                  </span>
-                <?php endif; ?>
-              </div>
-
-              <h2 class="h5 mb-2">
-                <a class="text-white" href="blog-detail.php?slug=<?= urlencode($post['slug']) ?>">
-                  <?= htmlspecialchars($post['title']) ?>
-                </a>
-              </h2>
-
-              <?php if (!empty($post['excerpt'])): ?>
-                <p class="mb-3" style="color:#a9b0b8">
-                  <?= htmlspecialchars($post['excerpt']) ?>
-                </p>
-              <?php endif; ?>
-
-              <a class="cs-text_btn" href="blog-detail.php?slug=<?= urlencode($post['slug']) ?>">
-                <span>Read more</span>
-                <svg width="26" height="12" viewBox="0 0 26 12" fill="none">
-                  <path
-                    d="M25.53 6.53a.75.75 0 000-1.06L20.76.7a.75.75 0 00-1.06 1.06L23.94 6l-4.24 4.24a.75.75 0 001.06 1.06l4.77-4.77zM0 6.75h25v-1.5H0v1.5z"
-                    fill="currentColor" />
-                </svg>
-              </a>
-            </div>
-          </article>
-        </div>
-      <?php endforeach; ?>
-
-    </div>
-
-    <!-- Pagination -->
-    <?php if ($totalPages > 1): ?>
-      <div class="cs-height_80"></div>
-
-      <nav class="ci-pagination-wrap" aria-label="Blog pagination">
-        <ul class="ci-pagination">
-
-          <!-- Prev -->
-          <li class="ci-page-item <?= $page <= 1 ? 'disabled' : '' ?>">
-            <a class="ci-page-link"
-              href="<?= $page > 1 ? 'blog.php?page=' . ($page - 1) : '#' ?>"
-              aria-label="Previous page">
-              ‹
-            </a>
-          </li>
-
-          <!-- Page numbers -->
-          <?php for ($i = 1; $i <= $totalPages; $i++): ?>
-            <li class="ci-page-item <?= $i === $page ? 'active' : '' ?>">
-              <a class="ci-page-link" href="blog.php?page=<?= $i ?>">
-                <?= $i ?>
-              </a>
-            </li>
-          <?php endfor; ?>
-
-          <!-- Next -->
-          <li class="ci-page-item <?= $page >= $totalPages ? 'disabled' : '' ?>">
-            <a class="ci-page-link"
-              href="<?= $page < $totalPages ? 'blog.php?page=' . ($page + 1) : '#' ?>"
-              aria-label="Next page">
-              ›
-            </a>
-          </li>
-
-        </ul>
-      </nav>
-    <?php endif; ?>
-
-  <?php endif; ?>
-
-</div>
-
+ </article>
+ <?php endif; ?>
+</div></section>
+<section class="ci-blog-section" id="articles"><div class="container">
+ <div class="ci-blog-section-head"><div><p class="ci-blog-kicker"><span></span> Explore our knowledge</p><h2><?=($q!==''||$category!=='')?'Explore <em>articles.</em>':'Latest <em>perspectives.</em>'?></h2></div>
+ <form action="/blog#articles" method="get" class="ci-blog-search"><label class="ci-blog-sr" for="ci-blog-search">Search articles</label><input type="search" id="ci-blog-search" name="q" value="<?=ci_blog_e($q)?>" placeholder="Search articles…"><?php if($category!==''): ?><input type="hidden" name="category" value="<?=ci_blog_e($category)?>"><?php endif; ?><button type="submit" aria-label="Search">Search ↗</button></form></div>
+ <nav class="ci-blog-filters" aria-label="Article categories"><a href="<?=ci_blog_e(ci_blog_list_url($q))?>#articles" <?= $category===''?'aria-current="page"':'' ?>>All articles <small><?=count($posts)?></small></a>
+ <?php foreach($categories as $name=>$n): ?><a href="<?=ci_blog_e(ci_blog_list_url($q,$name))?>#articles" <?= $category===$name?'aria-current="page"':'' ?>><?=ci_blog_e($name)?> <small><?=$n?></small></a><?php endforeach; ?></nav>
+ <div class="ci-blog-results"><span><?=$total?> <?= $total===1?'article':'articles' ?><?= $q!==''?' matching “'.ci_blog_e($q).'”':'' ?></span><?php if($q!==''||$category!==''): ?><a href="/blog#articles">Clear filters ↗</a><?php else: ?><span>Newest first</span><?php endif; ?></div>
+ <?php if($paged): ?><div class="ci-blog-grid"><?php foreach($paged as $card) include __DIR__.'/includes/blog-card.php'; ?></div><?php else: ?><div class="ci-blog-empty"><h3>No matching articles</h3><p>Try a different keyword or explore another topic.</p><a class="ci-blog-btn" href="/blog#articles">View all articles ↗</a></div><?php endif; ?>
+ <?php if($pages>1): ?><nav class="ci-blog-pagination" aria-label="Blog pagination">
+ <?php if($page>1): ?><a href="<?=ci_blog_e(ci_blog_list_url($q,$category,$page-1))?>#articles" aria-label="Previous page">←</a><?php endif; ?>
+ <?php for($i=1;$i<=$pages;$i++): ?><a href="<?=ci_blog_e(ci_blog_list_url($q,$category,$i))?>#articles" <?=$i===$page?'aria-current="page"':''?>><?=$i?></a><?php endfor; ?>
+ <?php if($page<$pages): ?><a href="<?=ci_blog_e(ci_blog_list_url($q,$category,$page+1))?>#articles" aria-label="Next page">→</a><?php endif; ?></nav><?php endif; ?>
+</div></section>
+<section class="ci-blog-topic-band"><div class="container"><div><p class="ci-blog-kicker"><span></span> From insight to execution</p><h2>Build with <em>the right team.</em></h2><p>Explore the services behind our articles and how we can help you turn an idea into a digital product.</p></div><a href="/service" class="ci-blog-btn">Explore our services ↗</a></div></section>
+</main>
 <?php include 'includes/footer.php'; ?>

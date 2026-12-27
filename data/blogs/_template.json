@@ -1,0 +1,16 @@
+{
+  "slug": "your-new-blog-title",
+  "status": "draft",
+  "title": "Your blog title",
+  "category": "Web Development",
+  "date": "2026-12-28",
+  "author": "Caron Infotech",
+  "image": "assets/img/blogs/your-new-blog-title.jpg",
+  "image_alt": "Describe the article cover image",
+  "excerpt": "Write a concise summary of the article.",
+  "tags": ["Web Development", "Software"],
+  "meta_title": "Your SEO title | Caron Infotech",
+  "meta_desc": "Write a useful search description for your article.",
+  "featured": false,
+  "content_html": "<p>Write your introduction here.</p><h2>First section</h2><p>Write your content here.</p><h2>Second section</h2><p>Add more details here.</p>"
+}
