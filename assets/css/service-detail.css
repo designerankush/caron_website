@@ -1,4 +1,3 @@
-/* Caron service detail pages — shared, scoped, responsive. Inherits the site font. */
 .ci-detail{--ci-text:#edf4f5;--ci-muted:#a4b0b3;--ci-line:#293b40;--ci-bg:#0a0d0e;color:var(--ci-text);background:var(--ci-bg);overflow:clip}
 .ci-detail h1,.ci-detail h2,.ci-detail h3,.ci-detail p{margin:0}
 .ci-detail h1,.ci-detail h2,.ci-detail h3{letter-spacing:-.04em;line-height:1.12;color:var(--ci-text)}
@@ -12,7 +11,7 @@
 .ci-detail .ci-detail__section{padding:86px 0}
 .ci-detail .ci-detail__eyebrow{color:var(--primary-color);font-size:12px;line-height:1.3;letter-spacing:.14em;text-transform:uppercase;font-weight:700;display:flex;align-items:center;gap:9px;margin-bottom:19px}
 .ci-detail__eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--primary-color);box-shadow:0 0 13px #10afc64d}
-.ci-detail__hero{padding:138px 0 73px;background:radial-gradient(ellipse at 90% 25%,#15383e 0,transparent 55%),#0a0d0e}
+.ci-detail__hero{padding:45px 0 50px;background:radial-gradient(ellipse at 90% 25%,#15383e 0,transparent 55%),#0a0d0e}
 .ci-detail__crumb{display:flex;align-items:center;flex-wrap:wrap;gap:9px;font-size:13px;color:#a4b0b3;margin-bottom:40px}
 .ci-detail__crumb a:hover{color:var(--primary-color)}
 .ci-detail__hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:clamp(26px,4vw,70px)}
@@ -73,9 +72,20 @@
 .ci-detail__related .ci-detail__section-head{align-items:center}
 .ci-detail__related .ci-detail__section-head .ci-detail__link{justify-self:end}
 .ci-detail [id]{scroll-margin-top:105px}
-@media(max-width:991px){.ci-detail__hero{padding-top:115px}.ci-detail__hero-grid{gap:26px}.ci-detail__visual{min-height:320px}.ci-detail__cap-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ci-detail__section-head{grid-template-columns:1fr;gap:13px}.ci-detail .ci-detail__section{padding:65px 0}.ci-detail__case{padding:21px}}
-@media(max-width:767px){.ci-detail__hero{padding:105px 0 40px}.ci-detail__crumb{margin-bottom:23px}.ci-detail__hero-grid,.ci-detail__faq-grid{grid-template-columns:1fr;gap:23px}.ci-detail__visual{min-height:245px;aspect-ratio:1.35;border-radius:15px}.ci-detail__visual figcaption{padding:18px}.ci-detail__lead{margin-top:17px!important}.ci-detail__actions{margin-top:23px;gap:17px}.ci-detail__focus .container{flex-direction:column;align-items:flex-start;gap:6px}.ci-detail .ci-detail__section{padding:49px 0}.ci-detail__cap-grid,.ci-detail__tech-grid,.ci-detail__related-grid,.ci-detail__case-grid{grid-template-columns:1fr;gap:10px}.ci-detail__case-grid{gap:0}.ci-detail__case+.ci-detail__case{border-left:0;border-top:1px solid #34494e}.ci-detail__cap{padding:21px}.ci-detail__cap::before{margin-bottom:20px}.ci-detail__section-head{margin-bottom:24px}.ci-detail__faq-intro{position:static}.ci-detail__related .ci-detail__section-head .ci-detail__link{justify-self:start}.ci-detail__related-card img{height:180px}.ci-detail__tech-card{padding:20px}}
-@media(prefers-reduced-motion:reduce){.ci-detail *,.ci-detail *::before,.ci-detail *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:991px){
+    .ci-detail__hero{padding-top:35px; padding-bottom: 40px;}
+    .ci-detail__hero-grid{gap:26px}
+    .ci-detail__visual{min-height:320px}
+    .ci-detail__cap-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .ci-detail__section-head{grid-template-columns:1fr;gap:13px}
+    .ci-detail .ci-detail__section{padding:65px 0}.ci-detail__case{padding:21px}
+}
+@media(max-width:767px){
+    .ci-detail__crumb{margin-bottom:23px}.ci-detail__hero-grid,.ci-detail__faq-grid{grid-template-columns:1fr;gap:23px}.ci-detail__visual{min-height:245px;aspect-ratio:1.35;border-radius:15px}.ci-detail__visual figcaption{padding:18px}.ci-detail__lead{margin-top:17px!important}.ci-detail__actions{margin-top:23px;gap:17px}.ci-detail__focus .container{flex-direction:column;align-items:flex-start;gap:6px}.ci-detail .ci-detail__section{padding:49px 0}.ci-detail__cap-grid,.ci-detail__tech-grid,.ci-detail__related-grid,.ci-detail__case-grid{grid-template-columns:1fr;gap:10px}.ci-detail__case-grid{gap:0}.ci-detail__case+.ci-detail__case{border-left:0;border-top:1px solid #34494e}.ci-detail__cap{padding:21px}.ci-detail__cap::before{margin-bottom:20px}.ci-detail__section-head{margin-bottom:24px}.ci-detail__faq-intro{position:static}.ci-detail__related .ci-detail__section-head .ci-detail__link{justify-self:start}.ci-detail__related-card img{height:180px}.ci-detail__tech-card{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){
+    .ci-detail *,.ci-detail *::before,.ci-detail *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
 
 /* Service switcher: beside the breadcrumb, aligned right on desktop. */
 .ci-detail__top-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:40px}
