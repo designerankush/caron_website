@@ -42,7 +42,7 @@
   gap: 8px;
   color: var(--ci-muted);
   font-size: 13px;
-  margin: 0 0 clamp(32px, 4.2vw, 66px);
+  margin-bottom: 20px;
 }
 .ci-contact__breadcrumb a {
   color: var(--ci-muted);
