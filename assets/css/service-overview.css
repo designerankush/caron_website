@@ -15,8 +15,7 @@
 .ci-service :is(h1,h2)>span{color:var(--primary-color)}
 .ci-service__hero{padding:40px 0 50px;background:radial-gradient(ellipse at 83% 20%,#183b41,transparent 58%),#0a0e0f;border-bottom:1px solid var(--sv-line)}
 .ci-service__hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}
-.ci-service__crumb{display:flex;gap:12px;color:var(--sv-muted);align-items:center;font-size:13px;margin-bottom:28px}
-.ci-service__crumb a:hover{color:var(--primary-color)}
+
 .ci-service__eyebrow{display:flex;align-items:center;gap:9px;font-weight:700;text-transform:uppercase;letter-spacing:.13em;font-size:12px;color:var(--primary-color);margin-bottom:18px!important}
 .ci-service__eyebrow::before{
     content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--primary-color)
@@ -127,7 +126,7 @@
 @media(max-width:767px){
     .ci-service__hero{padding:35px 0 45px;}
     .ci-service__hero-grid,.ci-service__section-head,.ci-service__delivery{grid-template-columns:1fr;gap:23px}
-    .ci-service__crumb{margin-bottom:23px}
+    .bread__crumb{margin-bottom:23px}
     .ci-service h1{font-size:40px}
     .ci-service__lead{font-size:16px}
     .ci-service__actions{gap:17px;margin-top:26px}
