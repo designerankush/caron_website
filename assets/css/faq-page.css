@@ -4,7 +4,7 @@
 .ci-faq button,.ci-faq input{font:inherit}
 .ci-faq [hidden]{display:none!important}
 .ci-faq :is(a,button,input,summary):focus-visible{outline:2px solid var(--faq-accent);outline-offset:4px}
-.ci-faq__hero{padding:35px 0 64px;background:radial-gradient(ellipse at 82% 13%,#133338 0,transparent 53%);border-bottom:1px solid var(--faq-line)}
+.ci-faq__hero{padding:35px 0 60px;background:radial-gradient(ellipse at 82% 13%,#133338 0,transparent 53%);border-bottom:1px solid var(--faq-line)}
 .ci-faq__hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:64px;align-items:center}
 .ci-faq__crumb{display:flex;gap:12px;align-items:center;color:var(--faq-muted);font-size:14px;margin-bottom:32px}
 .ci-faq__crumb a:hover,.ci-faq__link:hover{color:var(--faq-accent)}
@@ -30,7 +30,7 @@
 .ci-faq__search input::placeholder{color:#99a7aa}
 .ci-faq__search button{border:0;background:none;color:var(--faq-muted);cursor:pointer;padding:8px;font-size:13px}
 .ci-faq__layout{display:grid;grid-template-columns:minmax(230px,.34fr) minmax(0,1fr);gap:66px;align-items:start;padding-top:72px}
-.ci-faq__side{position:sticky;top:120px;align-self:start}
+.ci-faq__side{position:sticky;top:100px;align-self:start}
 .ci-faq__side h2{font-size:18px;letter-spacing:-.02em;margin-bottom:18px}
 .ci-faq__nav{display:grid;gap:6px}
 .ci-faq__nav a{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid transparent;border-radius:11px;padding:13px 14px;color:#aeb8ba;font-size:15px;transition:background .2s,color .2s,border-color .2s}
