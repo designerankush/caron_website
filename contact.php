@@ -11,7 +11,7 @@
   <div class="container">
     <nav class="bread__crumb" aria-label="Breadcrumb">
       <a href="/">Home</a>
-      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m9 18 6-6-6-6"/></svg>
+      <span aria-hidden="true">/</span>
       <span aria-current="page">Contact</span>
     </nav>
 
