@@ -41,7 +41,7 @@
             <div class="col-lg-3 col-6">
               <div class="cs-hobble">
                 <a href="saas-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="/assets/img/saas-development.jpg" alt="SaaS and cloud software development" loading="lazy" decoding="async">
+                  <img src="/assets/img/saas-development.jpg" alt="SaaS and cloud software development" width="196" height="196" loading="lazy" decoding="async">
                   <div class="cs-card_overlay"></div>
                   <div class="cs-card_info">
                     <span class="cs-hover_layer3 cs-accent_bg"></span>
@@ -55,7 +55,7 @@
             <div class="col-lg-3 col-6">
               <div class="cs-hobble">
                 <a href="web-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="/assets/img/service_4.jpeg" alt="Web and eCommerce development services" loading="lazy" decoding="async">
+                  <img src="/assets/img/service_4.jpeg" alt="Web and eCommerce development services" width="196" height="196" loading="lazy" decoding="async">
                   <div class="cs-card_overlay"></div>
                   <div class="cs-card_info">
                     <span class="cs-hover_layer3 cs-accent_bg"></span>
@@ -68,7 +68,7 @@
             <div class="col-lg-3 col-6">
               <div class="cs-hobble">
                 <a href="game-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="/assets/img/service_3.jpeg" alt="2D and 3D game development" loading="lazy" decoding="async">
+                  <img src="/assets/img/service_3.jpeg" alt="2D and 3D game development" width="196" height="196" loading="lazy" decoding="async">
                   <div class="cs-card_overlay"></div>
                   <div class="cs-card_info">
                     <span class="cs-hover_layer3 cs-accent_bg"></span>
@@ -82,7 +82,7 @@
             <div class="col-lg-3 col-6">
               <div class="cs-hobble">
                 <a href="mobile-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="/assets/img/mobile-dev.jpg" alt="iOS and Android mobile app development" loading="lazy" decoding="async">
+                  <img src="/assets/img/mobile-dev.jpg" alt="iOS and Android mobile app development" width="196" height="196" loading="lazy" decoding="async">
                   <div class="cs-card_overlay"></div>
                   <div class="cs-card_info">
                     <span class="cs-hover_layer3 cs-accent_bg"></span>
@@ -97,7 +97,7 @@
             <div class="col-lg-3 col-6">
               <div class="cs-hobble">
                 <a href="ar-vr-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="/assets/img/vr-dev.jpg" alt="Augmented and virtual reality development" loading="lazy" decoding="async">
+                  <img src="/assets/img/vr-dev.jpg" alt="Augmented and virtual reality development" width="196" height="196" loading="lazy" decoding="async">
                   <div class="cs-card_overlay"></div>
                   <div class="cs-card_info">
                     <span class="cs-hover_layer3 cs-accent_bg"></span>
@@ -111,7 +111,7 @@
             <div class="col-lg-3 col-6">
               <div class="cs-hobble">
                 <a href="ai-dapps-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="/assets/img/ai-dev.jpg" alt="Artificial intelligence application development" loading="lazy" decoding="async">
+                  <img src="/assets/img/ai-dev.jpg" alt="Artificial intelligence application development" width="196" height="196" loading="lazy" decoding="async">
                   <div class="cs-card_overlay"></div>
                   <div class="cs-card_info">
                     <span class="cs-hover_layer3 cs-accent_bg"></span>
@@ -124,7 +124,7 @@
             <div class="col-lg-3 col-6">
               <div class="cs-hobble">
                 <a href="blockchain-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="/assets/img/blockchain-dev.jpg" alt="Blockchain and Web3 development" loading="lazy" decoding="async">
+                  <img src="/assets/img/blockchain-dev.jpg" alt="Blockchain and Web3 development" width="196" height="196" loading="lazy" decoding="async">
                   <div class="cs-card_overlay"></div>
                   <div class="cs-card_info">
                     <span class="cs-hover_layer3 cs-accent_bg"></span>
@@ -232,7 +232,7 @@
             <a href="portfolio.php" class="cs-portfolio cs-style1 cs-bg">
               <div class="cs-portfolio_hover"></div>
               <div class="cs-portfolio_bg">
-                <img src="/assets/img/portfolios/plumeo/plumeo_thumb.jpg" alt="Plumeo" width="" height="" loading="lazy" decoding="async">
+                <img src="/assets/img/portfolios/plumeo/plumeo_thumb.jpg" alt="Plumeo" width="842" height="512" loading="lazy" decoding="async">
               </div>
               <div class="cs-portfolio_bg" data-src=""></div>
               <div class="cs-portfolio_info">
@@ -247,7 +247,7 @@
             <a href="level-up-case-study.php" class="cs-portfolio cs-style1 cs-bg">
               <div class="cs-portfolio_hover"></div>
               <div class="cs-portfolio_bg">
-                <img src="/assets/img/portfolios/Level-Up-Mobile.jpg" alt="Level Up" loading="lazy" decoding="async">
+                <img src="/assets/img/portfolios/Level-Up-Mobile.jpg" alt="Level Up" width="842" height="512" loading="lazy" decoding="async">
               </div>
               <div class="cs-portfolio_bg" data-src=""></div>
               <div class="cs-portfolio_info">
@@ -355,7 +355,8 @@
                 <path id="Path_1487529" data-name="Path 1487529"
                   d="M542.348,1353.029H522.873c-.142,0-.284.006-.426,0a.944.944,0,0,1-.019-1.888c.141-.01.284,0,.425,0h19.6c-.171-.184-.27-.3-.376-.4-.949-.946-1.9-1.887-2.846-2.839a.957.957,0,0,1-.066-1.391.936.936,0,0,1,1.388.044q2.423,2.392,4.829,4.8a.927.927,0,0,1,.014,1.456q-2.42,2.429-4.862,4.835a.927.927,0,0,1-1.354.039.951.951,0,0,1,.039-1.39q1.4-1.412,2.815-2.8a3.557,3.557,0,0,1,.415-.307Z"
                   transform="translate(-521.511 -1346.214)" fill="#000"></path>
-              </svg> </a>
+              </svg> 
+            </a>
           </div>
           <div class="col-lg-7 col-xl-8 case_study_thumb order-lg-1">
             <figure class="mb-0 w-100">
@@ -398,138 +399,7 @@
         </div>
       </div>
     </div>
-  </section>
-
-  <!-- Start Blog Section -->
-  <!-- <section class="cs-shape_wrap_4 cs-parallax">
-    <div class="cs-shape_4 cs-to_up"></div>
-    <div class="cs-shape_4 cs-to_right"></div>
-    <div class="cs-height_150 cs-height_lg_80"></div>
-    <div class="container">
-      <div class="cs-slider cs-style1 cs-gap-24">
-        <div class="cs-slider_left">
-          <div class="cs-section_heading cs-style1">
-            <h3 class="cs-section_subtitle">Our Blog</h3>
-            <h2 class="cs-section_title">Explore recent publication</h2>
-            <div class="cs-height_45 cs-height_lg_20"></div>
-            <a href="blog.html" class="cs-text_btn wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay="0.2s">
-              <span>View More Blog</span>
-              <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M25.5303 6.53033C25.8232 6.23744 25.8232 5.76256 25.5303 5.46967L20.7574 0.696699C20.4645 0.403806 19.9896 0.403806 19.6967 0.696699C19.4038 0.989593 19.4038 1.46447 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM0 6.75H25V5.25H0V6.75Z"
-                  fill="currentColor"></path>
-              </svg>
-            </a>
-          </div>
-        </div>
-        <div class="cs-slider_right">
-          <div class="cs-post_wrap">
-            <div class="cs-slider_container" data-autoplay="1" data-loop="1" data-speed="1000" data-center="0"
-              data-variable-width="1" data-slides-per-view="responsive" data-xs-slides="1" data-sm-slides="2"
-              data-md-slides="2" data-lg-slides="2" data-add-slides="3">
-              <div class="cs-slider_wrapper">
-                <div class="cs-slide">
-                  <div class="cs-post cs-style1">
-                    <a href="blog-details.php" class="cs-post_thumb">
-                      <img src="/assets/img/post_1.jpeg" alt="Post" loading="lazy" decoding="async">
-                      <div class="cs-post_overlay"></div>
-                    </a>
-                    <div class="cs-post_info">
-                      <div class="cs-posted_by">07 Mar 2022</div>
-                      <h2 class="cs-post_title">
-                        <a href="blog-details.php">How to keep fear from ruining your art business with confident</a>
-                      </h2>
-                    </div>
-                  </div>
-                </div>
-           
-                <div class="cs-slide">
-                  <div class="cs-post cs-style1">
-                    <a href="blog-details.php" class="cs-post_thumb">
-                      <img src="/assets/img/post_2.jpeg" alt="Post" loading="lazy" decoding="async">
-                      <div class="cs-post_overlay"></div>
-                    </a>
-                    <div class="cs-post_info">
-                      <div class="cs-posted_by">10 Feb 2022</div>
-                      <h2 class="cs-post_title">
-                        <a href="blog-details.php">Artistic mind will be great for creation anything</a>
-                      </h2>
-                    </div>
-                  </div>
-                </div>
-             
-                <div class="cs-slide">
-                  <div class="cs-post cs-style1">
-                    <a href="blog-details.php" class="cs-post_thumb">
-                      <img src="/assets/img/post_3.jpeg" alt="Post" loading="lazy" decoding="async">
-                      <div class="cs-post_overlay"></div>
-                    </a>
-                    <div class="cs-post_info">
-                      <div class="cs-posted_by">05 Apr 2022</div>
-                      <h2 class="cs-post_title">
-                        <a href="blog-details.php">A.I will take over all job for human within next year</a>
-                      </h2>
-                    </div>
-                  </div>
-                </div>
-  
-                <div class="cs-slide">
-                  <div class="cs-post cs-style1">
-                    <a href="blog-details.php" class="cs-post_thumb">
-                      <img src="/assets/img/post_1.jpeg" alt="Post" loading="lazy" decoding="async">
-                      <div class="cs-post_overlay"></div>
-                    </a>
-                    <div class="cs-post_info">
-                      <div class="cs-posted_by">07 Mar 2022</div>
-                      <h2 class="cs-post_title">
-                        <a href="blog-details.php">How to keep fear from ruining your art business with confident</a>
-                      </h2>
-                    </div>
-                  </div>
-                </div>
-                
-                <div class="cs-slide">
-                  <div class="cs-post cs-style1">
-                    <a href="blog-details.php" class="cs-post_thumb">
-                      <img src=" loading="lazy" decoding="async">assets/img/post_2.jpeg" alt="Post" loading="lazy" decoding="async">
-                      <div class="cs-post_overlay"></div>
-                    </a>
-                    <div class="cs-post_info">
-                      <div class="cs-posted_by">10 Feb 2022</div>
-                      <h2 class="cs-post_title">
-                        <a href="blog-details.php">Artistic mind will be great for creation anything</a>
-                      </h2>
-                    </div>
-                  </div>
-                </div>
-           
-                <div class="cs-slide">
-                  <div class="cs-post cs-style1">
-                    <a href="blog-details.php" class="cs-post_thumb">
-                      <img src="/assets/img/post_3.jpeg" alt="Post" loading="lazy" decoding="async">
-                      <div class="cs-post_overlay"></div>
-                    </a>
-                    <div class="cs-post_info">
-                      <div class="cs-posted_by">05 Apr 2022</div>
-                      <h2 class="cs-post_title">
-                        <a href="blog-details.php">A.I will take over all job for human within next year</a>
-                      </h2>
-                    </div>
-                  </div>
-                </div>
-                
-              </div>
-            </div>
-      
-            <div class="cs-pagination cs-style1 cs-hidden_desktop"></div>
-          </div>
-        </div>
-      </div>
-   
-    </div>
-    <div class="cs-height_125 cs-height_lg_70"></div>
-  </section> -->
-  <!-- End Blog Section -->
+  </section> 
 
   <div class="cs-height_50 cs-height_lg_70"></div>
   
