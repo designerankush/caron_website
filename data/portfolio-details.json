@@ -615,5 +615,61 @@
         "caption": "Desktop and mobile storefront presentation"
       }
     ]
+  },
+  "fragrance-fables": {
+    "headline": "A luxury digital shopping experience inspired by the art of fragrance.",
+    "overview": "Fragrance Fables is a Canadian online perfume store featuring curated Middle Eastern fragrances. Its Shopify storefront combines immersive product photography, elegant visual storytelling and intuitive navigation to create an engaging shopping experience.",
+    "objective": "Create a premium digital shopping experience that reflects the brand's identity, simplifies fragrance discovery and provides a seamless path from product exploration to checkout.",
+    "features": [
+      {
+        "title": "Luxury storefront experience",
+        "description": "An elegant storefront with immersive fragrance imagery, promotional banners and a distinctive brand identity."
+      },
+      {
+        "title": "Curated fragrance collections",
+        "description": "Organized perfume collections that help customers discover bold, elegant and versatile fragrances."
+      },
+      {
+        "title": "Responsive e-commerce design",
+        "description": "A consistent shopping experience across desktop, tablet and mobile devices."
+      },
+      {
+        "title": "Product discovery and quick add",
+        "description": "Product listings, search and quick-add functionality that simplify the shopping journey."
+      },
+      {
+        "title": "Currency and regional selection",
+        "description": "Country and currency selection to support customers browsing from different markets."
+      },
+      {
+        "title": "Shopify cart and checkout",
+        "description": "Integrated cart functionality and Shopify checkout for convenient online purchasing."
+      },
+      {
+        "title": "Customer engagement",
+        "description": "Newsletter subscriptions, promotional announcements and customer support navigation."
+      }
+    ],
+    "platform": "Shopify, Desktop & Mobile Web",
+    "industry": "Perfume, Beauty & Luxury Retail",
+    "technologies": [
+      "Shopify",
+      "Liquid",
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Shopify Checkout"
+    ],
+    "website_url": "https://fragrancefables.ca/",
+    "gallery": [
+      {
+        "image": "assets/img/portfolio-v2/FragranceFables-thumbnail.webp",
+        "caption": "Luxury Shopify storefront showcase"
+      },
+      {
+        "image": "assets/img/portfolio-v2/fragrance-fables-02.webp",
+        "caption": "Responsive e-commerce design showcase"
+      }
+    ]
   }
 }

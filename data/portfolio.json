@@ -490,5 +490,19 @@
     "image": "assets/img/portfolio-v2/petlovelle.webp",
     "thumb": "assets/img/portfolio-v2/petlovelle-v2.webp",
     "link": "https://petlovelle.com/"
+  },
+  {
+    "slug": "fragrance-fables",
+    "title": "Fragrance Fables",
+    "description": "A luxury Shopify e-commerce storefront showcasing curated Middle Eastern perfumes and premium fragrance collections.",
+    "categories": [
+      "shopify",
+      "ecommerce",
+      "web",
+      "design"
+    ],
+    "image": "assets/img/portfolio-v2/FragranceFables-thumbnail.webp",
+    "thumb": "assets/img/portfolio-v2/fragrance-fables-01.webp",
+    "link": "https://fragrancefables.ca/"
   }
 ]
