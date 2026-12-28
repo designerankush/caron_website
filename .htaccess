@@ -19,7 +19,8 @@ RewriteRule ^404/?$ - [R=404,L]
 # Preserve PWA files
 RewriteRule ^(404|offline)\.html$ - [L]
 
-# Dynamic SEO sitemap
+# Dynamic sitemap with static fallback
+RewriteCond %{DOCUMENT_ROOT}/sitemap.php -f
 RewriteRule ^sitemap\.xml$ sitemap.php [END]
 
 # ==========================================
