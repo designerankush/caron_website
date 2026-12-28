@@ -563,5 +563,57 @@
         "caption": "Shopify storefront homepage"
       }
     ]
+  },
+  "petlovelle": {
+    "headline": "A better shopping experience for pet lovers.",
+    "overview": "PetLovelle is a Shopify-powered e-commerce platform offering pet care essentials, grooming products, toys, comfortable bedding, strollers, carriers and lifestyle accessories for cats and dogs.",
+    "objective": "Create an engaging online shopping experience that simplifies product discovery, improves navigation and provides a convenient purchasing journey across desktop and mobile devices.",
+    "industry": "Pet Care & E-commerce",
+    "platform": "Desktop & Mobile Web",
+    "technologies": [
+      "Shopify",
+      "Liquid",
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "JSON"
+    ],
+    "features": [
+      {
+        "title": "Shopify Storefront",
+        "description": "A branded storefront with interactive banners and curated product displays."
+      },
+      {
+        "title": "Product Collections",
+        "description": "Dedicated collections for pet care, grooming, toys, fashion and travel accessories."
+      },
+      {
+        "title": "Responsive Design",
+        "description": "A shopping interface designed for desktop, tablet and mobile devices."
+      },
+      {
+        "title": "Product Discovery",
+        "description": "Organized navigation, product search and detailed product information."
+      },
+      {
+        "title": "Shopping Cart & Checkout",
+        "description": "Integrated Shopify shopping cart and checkout experience."
+      },
+      {
+        "title": "Customer Support",
+        "description": "FAQ, contact and shipping information to support customers throughout their shopping journey."
+      }
+    ],
+    "website_url": "https://petlovelle.com/",
+    "gallery": [
+      {
+        "image": "assets/img/portfolio-v2/petlovelle.webp",
+        "caption": "PetLovelle storefront showcase"
+      },
+      {
+        "image": "assets/img/portfolio-v2/petlovelle-v2.webp",
+        "caption": "Desktop and mobile storefront presentation"
+      }
+    ]
   }
 }

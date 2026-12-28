@@ -481,5 +481,14 @@
     "image": "assets/img/portfolio-v2/novusyes-cover.webp",
     "thumb": "assets/img/portfolio-v2/novusyes-cover.webp",
     "link": "https://novusyes.shop/"
+  },
+  {
+    "slug": "petlovelle",
+    "title": "PetLovelle",
+    "description": "Shopify e-commerce storefront for premium pet supplies, grooming essentials, pet accessories, toys, strollers and carriers.",
+    "categories": ["shopify", "ecommerce", "web", "design"],
+    "image": "assets/img/portfolio-v2/petlovelle.webp",
+    "thumb": "assets/img/portfolio-v2/petlovelle-v2.webp",
+    "link": "https://petlovelle.com/"
   }
 ]
