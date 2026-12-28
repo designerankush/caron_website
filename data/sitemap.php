@@ -1,5 +1,4 @@
 <?php
-
 require_once __DIR__ . '/includes/blog-data.php';
 require_once __DIR__ . '/includes/portfolio-data.php';
 
