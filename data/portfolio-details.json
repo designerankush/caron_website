@@ -1,0 +1,41 @@
+{
+  "level-up": {
+    "headline": "Connecting customers with skilled service providers.",
+    "overview": "LevelUP brings home maintenance and improvement services into a single digital platform, connecting customers with professionals in plumbing, carpentry, electrical work, cleaning, painting and beauty services.",
+    "objective": "Simplify the process of finding and booking service providers, making a wide range of home services accessible from desktop and mobile.",
+    "features": [
+      {"title": "Service discovery", "description": "Organized service categories with interactive menus and clear service information."},
+      {"title": "Booking experience", "description": "A user-friendly interface designed to help customers locate and book professionals."},
+      {"title": "Cross-platform access", "description": "A web experience and mobile apps for iOS and Android."}
+    ],
+    "platform": "Web, iOS & Android",
+    "industry": "Home services",
+    "technologies": ["React", "Next.js", "Node.js", "Express", "MongoDB", "AWS"],
+    "gallery": [
+      {"image": "assets/img/portfolios/levelup/Levelup-1.jpg", "caption": "Web interface"},
+      {"image": "assets/img/portfolios/levelup/Levelup-2.jpg", "caption": "Web experience"},
+      {"image": "assets/img/portfolios/levelup/LevelupMobile.jpg", "caption": "Mobile application"},
+      {"image": "assets/img/portfolios/levelup/LevelUpMobile-2.jpg", "caption": "Mobile screens"}
+    ]
+  },
+  "blushbar": {
+    "headline": "An elegant digital experience for beauty and wellness.",
+    "overview": "BlushBar showcases luxury beauty services in an approachable digital experience, helping clients discover treatments and book appointments on desktop or mobile.",
+    "objective": "Present the salon's service range with a clean, sophisticated visual identity and accessible navigation across devices.",
+    "features": [
+      {"title": "Service exploration", "description": "Thoughtfully organized treatment offerings with clear imagery and typography."},
+      {"title": "Responsive experience", "description": "A compact mobile layout with simplified navigation and larger controls."},
+      {"title": "Appointment access", "description": "An experience designed around browsing services and booking appointments."}
+    ],
+    "platform": "Desktop & mobile web",
+    "industry": "Beauty & wellness",
+    "technologies": ["React", "Node.js", "UI/UX Design"],
+    "duration": "2 months",
+    "gallery": [
+      {"image": "assets/img/portfolios/blushbar/blushbar1.jpg", "caption": "Project artwork"},
+      {"image": "assets/img/portfolios/blushbar/blushbar2.jpg", "caption": "Project artwork"},
+      {"image": "assets/img/portfolios/blushbar/blushbar3.jpg", "caption": "Interface showcase"},
+      {"image": "assets/img/portfolios/blushbar/blushbar6.jpg", "caption": "Interface showcase"}
+    ]
+  }
+}

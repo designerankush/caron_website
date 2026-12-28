@@ -1,26 +1,85 @@
 <?php
-require_once __DIR__.'/includes/portfolio-data.php';
-$slug=$_GET['slug']??'';
-$projects=ci_pf_projects();
-$project=null;
-foreach($projects as $item){if(is_string($slug)&&$item['slug']===$slug&&ci_pf_link($item)){ $project=$item;break; }}
-if(!$project){http_response_code(404);$page_title='Project not found | Caron Infotech';include __DIR__.'/includes/header.php';echo '<main class="container" style="padding:140px 0"><h1>Project not found</h1><a href="/portfolio">Back to portfolio</a></main>';include __DIR__.'/includes/footer.php';exit;}
-$page_title=$project['title'].' | Caron Infotech Portfolio';
-$meta_description=$project['description']??'Explore this project by Caron Infotech.';
-$og_image='https://caroninfotech.com/'.ltrim($project['thumb'],'/');
-$labels=ci_pf_categories();$link=ci_pf_link($project);$external=str_starts_with($link,'https://');
-$related=array_values(array_filter($projects,static fn($p)=>$p['slug']!==$project['slug']&&count(array_intersect($p['categories'],$project['categories']))>0));
-include __DIR__.'/includes/header.php';
+  require_once __DIR__.'/includes/portfolio-data.php';
+  $slug = $_GET['slug'] ?? '';
+  $projects = array_values(array_filter(ci_pf_projects(), static fn($p) => ci_pf_link($p) !== ''));
+  $project = null;
+  $index = 0;
+  foreach ($projects as $i=>$item) {
+      if (is_string($slug) && $item['slug'] === $slug) { $project=$item; $index=$i; break; }
+  }
+  if (!$project) {
+      http_response_code(404);
+      $page_title='Project not found | Caron Infotech';
+      include __DIR__.'/includes/header.php';
+      echo '<main class="container" style="padding:140px 0"><h1>Project not found</h1><a href="/portfolio">Back to portfolio</a></main>';
+      include __DIR__.'/includes/footer.php'; exit;
+  }
+  $extraFile=__DIR__.'/data/portfolio-details.json';
+  $extra=is_file($extraFile)?json_decode(file_get_contents($extraFile),true):[];
+  $detail=is_array($extra)&&is_array($extra[$slug]??null)?$extra[$slug]:[];
+  $e='ci_pf_escape';
+  $labels=ci_pf_categories();
+  $disciplines=array_values(array_map(static fn($c)=>$labels[$c]??$c,$project['categories']));
+  $link=ci_pf_link($project);
+  $external=str_starts_with($link,'https://');
+  $title=$project['title'];
+  $headline=$detail['headline']??'';
+  $overview=$detail['overview']??'';
+  $features=is_array($detail['features']??null)?$detail['features']:[];
+  $tech=is_array($detail['technologies']??null)?$detail['technologies']:[];
+  $gallery=array_values(array_filter(is_array($detail['gallery']??null)?$detail['gallery']:[],static function($item){
+      return is_array($item)&&is_string($item['image']??null)&&preg_match('~^assets/img/[a-zA-Z0-9_ /.-]+\.(?:jpg|jpeg|png|webp)$~iD',$item['image'])&&!str_contains($item['image'],'..');
+  }));
+  $previous=$projects[($index-1+count($projects))%count($projects)];
+  $next=$projects[($index+1)%count($projects)];
+  $related=array_filter($projects,static fn($p)=>$p['slug']!==$slug);
+  usort($related,static fn($a,$b)=>count(array_intersect($b['categories'],$project['categories']))<=>count(array_intersect($a['categories'],$project['categories'])));
+  $related=array_slice($related,0,3);
+  $page_title=$title.' | Caron Infotech Portfolio';
+  $meta_description=$project['description']??$headline;
+  $og_image='https://caroninfotech.com/'.ltrim($project['thumb'],'/');
+  include __DIR__.'/includes/header.php';
 ?>
+
 <link rel="stylesheet" href="/assets/css/portfolio-v2.css">
-<main class="ci-pf ci-pf-detail">
-  <section class="ci-pf-detail-head container">
-    <nav class="ci-pf-crumb" aria-label="Breadcrumb"><a href="/portfolio">Portfolio</a><span>/</span><span><?= ci_pf_escape($project['title']) ?></span></nav>
-    <div class="ci-pf-detail-intro"><div><span class="ci-pf-kicker"><?= ci_pf_escape($labels[$project['categories'][0]]??'Project showcase') ?></span><h1><?= ci_pf_escape($project['title']) ?></h1><p><?= ci_pf_escape($meta_description) ?></p></div><a class="ci-pf-primary" href="<?= ci_pf_escape($link) ?>" <?= $external?'target="_blank" rel="noopener noreferrer"':'' ?>><?= $external?'Visit project website':'Read case study' ?> ↗</a></div>
-    <button class="ci-pf-detail-image" type="button" data-pf-preview="<?= ci_pf_escape($project['image']) ?>" data-pf-title="<?= ci_pf_escape($project['title']) ?>"><img src="<?= ci_pf_escape($project['image']) ?>" alt="<?= ci_pf_escape($project['title']) ?> project artwork"><span>Expand image ⤢</span></button>
+<link rel="stylesheet" href="/assets/css/portfolio-detail-v3.css">
+
+<main class="ci-pf ci-pf-detail ci-project">
+  <section class="ci-project-hero">
+    <div class="container">
+      <nav class="ci-project-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/portfolio">Portfolio</a><span>/</span><span><?= $e($title) ?></span></nav>
+      <div class="ci-project-intro">
+        <div><p class="ci-project-category"><?= $e(implode(' / ',$disciplines)) ?></p><h1><?= $e($title) ?><span>.</span></h1><?php if($headline): ?><p class="ci-project-lead"><?= $e($headline) ?></p><?php endif; ?></div>
+        <div class="ci-project-intro-side"><a class="ci-project-visit" href="<?= $e($link) ?>" <?= $external?'target="_blank" rel="noopener noreferrer"':'' ?>><?= $external?'Visit website':'Read full case study' ?> <span aria-hidden="true">↗</span></a><a class="ci-project-back" href="/portfolio">← All projects</a></div>
+      </div>
+      <figure class="ci-project-showcase">
+        <button type="button" class="ci-pf-detail-image ci-project-art" data-pf-preview="<?= $e($project['image']) ?>" data-pf-title="<?= $e($title) ?>"><img src="<?= $e($project['image']) ?>" alt="<?= $e($title) ?> project showcase"><span>Expand image ⤢</span></button>
+        <figcaption><span><?= $e($title) ?></span><span>Project showcase</span></figcaption>
+      </figure>
+    </div>
   </section>
-  <section class="ci-pf-overview container"><div><span class="ci-pf-kicker">Project overview</span><h2>About the project.</h2><p><?= ci_pf_escape($meta_description) ?></p></div><aside><h3>Project disciplines</h3><div class="ci-pf-tags"><?php foreach($project['categories'] as $c): ?><span><?= ci_pf_escape($labels[$c]??$c) ?></span><?php endforeach; ?></div><a href="/start-a-project" class="ci-pf-text-link">Discuss a similar project ↗</a></aside></section>
-  <?php if($related): ?><section class="ci-pf-gallery container"><div class="ci-pf-gallery-head"><h2>Explore related work.</h2><a href="/portfolio" class="ci-pf-text-link">All projects ↗</a></div><div class="ci-pf-grid"><?php foreach(array_slice($related,0,4) as $p):$ciHidden=false;$ciEager=false;include __DIR__.'/includes/portfolio-card.php';endforeach; ?></div></section><?php endif; ?>
+  <section class="ci-project-story container">
+    <div class="ci-project-story-main">
+      <h2>About the project<span>.</span></h2>
+      <p><?= $e($overview?:($project['description']??$headline)) ?></p>
+      <?php if(!empty($detail['objective'])): ?><div class="ci-project-objective"><h3>The objective</h3><p><?= $e($detail['objective']) ?></p></div><?php endif; ?>
+      <?php if($features): ?><div class="ci-project-features"><h3>Key features</h3><div class="ci-project-feature-grid"><?php foreach($features as $feature): ?><article><span aria-hidden="true">✓</span><h4><?= $e($feature['title']??'') ?></h4><p><?= $e($feature['description']??'') ?></p></article><?php endforeach; ?></div></div><?php endif; ?>
+    </div>
+    <aside class="ci-project-facts" aria-label="Project information">
+      <h3>Project information</h3>
+      <dl>
+        <div><dt>Project</dt><dd><?= $e($title) ?></dd></div>
+        <?php foreach(['industry'=>'Industry','platform'=>'Platform','duration'=>'Duration'] as $key=>$label):if(!empty($detail[$key])): ?><div><dt><?= $label ?></dt><dd><?= $e($detail[$key]) ?></dd></div><?php endif;endforeach; ?>
+        <div><dt>Disciplines</dt><dd class="ci-project-tags"><?php foreach($disciplines as $d): ?><span><?= $e($d) ?></span><?php endforeach; ?></dd></div>
+        <?php if($tech): ?><div><dt>Technology stack</dt><dd class="ci-project-tags"><?php foreach($tech as $t): ?><span><?= $e($t) ?></span><?php endforeach; ?></dd></div><?php endif; ?>
+      </dl>
+      <a class="ci-project-text-link" href="/start-a-project">Discuss a similar project <span>↗</span></a>
+    </aside>
+  </section>
+  <?php if($gallery): ?><section class="ci-project-gallery container"><div class="ci-project-section-heading"><h2>A closer look<span>.</span></h2><p>Explore the project screens in detail.</p></div><div class="ci-project-gallery-grid"><?php foreach($gallery as $item): ?><figure><button type="button" class="ci-pf-detail-image ci-project-gallery-image" data-pf-preview="<?= $e($item['image']) ?>" data-pf-title="<?= $e($title.' — '.($item['caption']??'Project screen')) ?>"><img src="<?= $e($item['image']) ?>" loading="lazy" decoding="async" alt="<?= $e($item['caption']??$title) ?>"><span>⤢</span></button><figcaption><?= $e($item['caption']??'Project screen') ?></figcaption></figure><?php endforeach; ?></div></section><?php endif; ?>
+  <?php if($related): ?><section class="ci-project-related container"><div class="ci-project-section-heading"><h2>Related work<span>.</span></h2><a class="ci-project-text-link" href="/portfolio">All projects ↗</a></div><div class="ci-project-related-grid"><?php foreach($related as $p): ?><article><a href="<?= $e(ci_pf_detail($p)) ?>"><div class="ci-project-related-art"><img src="<?= $e($p['thumb']) ?>" alt="<?= $e($p['title']) ?>" loading="lazy"><span>↗</span></div><div class="ci-project-related-info"><span><?= $e($labels[$p['categories'][0]]??'Project') ?></span><h3><?= $e($p['title']) ?></h3></div></a></article><?php endforeach; ?></div></section><?php endif; ?>
+  <?php if(count($projects)>1): ?><section class="ci-project-nav container" aria-label="Project navigation"><a href="<?= $e(ci_pf_detail($previous)) ?>"><span aria-hidden="true" class="ci-project-nav-arrow">←</span><div><small>Previous project</small><strong><?= $e($previous['title']) ?></strong></div></a><a href="<?= $e(ci_pf_detail($next)) ?>"><div><small>Next project</small><strong><?= $e($next['title']) ?></strong></div><span aria-hidden="true" class="ci-project-nav-arrow">→</span></a></section><?php endif; ?>
 </main>
+
 <script src="/assets/js/portfolio-v2.js" defer></script>
 <?php include __DIR__.'/includes/footer.php'; ?>

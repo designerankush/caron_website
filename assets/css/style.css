@@ -196,20 +196,19 @@ input, textarea {
   height: 100vh;
   background-color: #181818;
 }
-
 .cs-preloader_bg {
   text-align: center;
   height: 100%;
   width: 100%;
 }
-
 .cs-preloader_in {
   width: 280px;  
 }
+
 @media (max-width: 992px) {
   .cs-preloader_in {
-  width: 150px; 
-}
+    width: 150px; 
+  }
 }
  
 /*--------------------------------------------------------------
