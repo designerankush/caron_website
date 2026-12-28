@@ -171,21 +171,7 @@
     "image": "assets/img/portfolios/snewbeginnings.myshopify.com.jpg",
     "thumb": "assets/img/portfolio-v2/snewbeginning-shopify.webp",
     "link": ""
-  },
-  {
-    "slug": "stackkicks-alt",
-    "title": "StackKicks",
-    "description": "Premium sporty design featuring navy and yellow branding, sneaker display boxes, and desktop and mobile Shopify mockups.",
-    "categories": [
-      "shopify",
-      "ecommerce",
-      "web",
-      "design"
-    ],
-    "image": "assets/img/portfolios/stackkicks_thumb.jpg",
-    "thumb": "assets/img/portfolio-v2/stackkicks-alt.webp",
-    "link": ""
-  },
+  }, 
   {
     "slug": "tsck-black",
     "title": "TSCK (Black)",
