@@ -73,7 +73,16 @@
     "headline": "A storefront built around sneaker drops.",
     "overview": "Sneaker e-commerce featuring product drops and stock alerts for shoppers.",
     "industry": "Footwear retail",
-    "technologies": ["Shopify"],
+    "technologies": [
+      "Shopify",
+      "Liquid",
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "JSON",
+      "Klaviyo",
+      "Shop Pay"
+    ],
     "platform": "Web",
     "features": [
       {
@@ -83,6 +92,17 @@
       {
         "title": "Stock alerts",
         "description": ""
+      }
+    ],
+    "website_url": "https://stackkicks.nl/",
+    "gallery": [
+      {
+        "image": "assets/img/portfolio-v2/stackkicks-thumbnail.webp",
+        "caption": "PetLovelle storefront showcase"
+      },
+      {
+        "image": "assets/img/portfolio-v2/stackkicks-thumb.webp",
+        "caption": "Desktop and mobile storefront presentation"
       }
     ]
   },
@@ -137,22 +157,6 @@
       }
     ]
   },
-  "4dfitness-alt": {
-    "headline": "A different approach to product discovery.",
-    "overview": "An alternate 4DFitness layout centered on the presentation and discovery of products.",
-    "industry": "Fitness retail",
-    "platform": "Web",
-    "features": [
-      {
-        "title": "Product discovery",
-        "description": ""
-      },
-      {
-        "title": "Alternate storefront layout",
-        "description": ""
-      }
-    ]
-  },
   "filtary": {
     "headline": "A streamlined product browsing experience.",
     "overview": "A storefront with a clean product grid, filtering and quick-cart functionality.",
@@ -184,23 +188,7 @@
         "description": ""
       }
     ]
-  },
-  "petlovelle": {
-    "headline": "Curated shopping for pet essentials.",
-    "overview": "A pet supplies storefront presenting products through curated collections.",
-    "industry": "Pet supplies",
-    "platform": "Web",
-    "features": [
-      {
-        "title": "Curated collections",
-        "description": ""
-      },
-      {
-        "title": "Pet product storefront",
-        "description": ""
-      }
-    ]
-  },
+  }, 
   "snewbeginning-shopify": {
     "headline": "A lightweight Shopify shopping experience.",
     "overview": "A Shopify theme focused on responsive product detail pages and checkout.",
@@ -217,34 +205,7 @@
         "description": ""
       }
     ]
-  },
-  "stackkicks-alt": {
-    "headline": "Sneaker discovery and stock visibility.",
-    "overview": "An alternate sneaker storefront showcasing drops, product sizing and stock alerts.",
-    "industry": "Footwear retail",
-    "technologies": ["Shopify"],
-    "platform": "Web",
-    "features": [
-      {
-        "title": "Size selection",
-        "description": ""
-      },
-      {
-        "title": "Stock alerts",
-        "description": ""
-      },
-      {
-        "title": "Sneaker drops",
-        "description": ""
-      }
-    ]
-  },
-  "tsck-black": {
-    "headline": "A bold, dark storefront design.",
-    "overview": "A black-themed storefront concept with a conversion-focused layout.",
-    "industry": "E-commerce",
-    "platform": "Web"
-  },
+  },  
   "tsck": {
     "headline": "An organized storefront with collection highlights.",
     "overview": "A modern storefront showcasing product collections through a structured layout.",

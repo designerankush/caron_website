@@ -64,9 +64,9 @@
       "web",
       "design"
     ],
-    "image": "assets/img/portfolios/stack-kicks.jpeg",
-    "thumb": "assets/img/portfolio-v2/stack-kicks.webp",
-    "link": ""
+    "image": "assets/img/portfolio-v2/stackkicks-thumbnail.webp",
+    "thumb": "assets/img/portfolio-v2/stackkicks-thumb.webp",
+    "link": "https://stackkicks.nl/"
   },
   {
     "slug": "tequila-pos",
