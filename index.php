@@ -37,12 +37,11 @@
         </div>
         <div class="col-xl-8">
           <div class="row gx-2 gx-lg-4 services_list">
-
             <div class="col-lg-3 col-sm-6 cs-hidden_mobile"></div>
             <div class="col-lg-3 col-6">
               <div class="cs-hobble">
                 <a href="saas-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="assets/img/saas-development.jpg" alt="Service">
+                  <img src="/assets/img/saas-development.jpg" alt="SaaS and cloud software development" loading="lazy" decoding="async">
                   <div class="cs-card_overlay"></div>
                   <div class="cs-card_info">
                     <span class="cs-hover_layer3 cs-accent_bg"></span>
@@ -56,7 +55,7 @@
             <div class="col-lg-3 col-6">
               <div class="cs-hobble">
                 <a href="web-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="assets/img/service_4.jpeg" alt="Service">
+                  <img src="/assets/img/service_4.jpeg" alt="Web and eCommerce development services" loading="lazy" decoding="async">
                   <div class="cs-card_overlay"></div>
                   <div class="cs-card_info">
                     <span class="cs-hover_layer3 cs-accent_bg"></span>
@@ -69,7 +68,7 @@
             <div class="col-lg-3 col-6">
               <div class="cs-hobble">
                 <a href="game-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="assets/img/service_3.jpeg" alt="Service">
+                  <img src="/assets/img/service_3.jpeg" alt="2D and 3D game development" loading="lazy" decoding="async">
                   <div class="cs-card_overlay"></div>
                   <div class="cs-card_info">
                     <span class="cs-hover_layer3 cs-accent_bg"></span>
@@ -83,7 +82,7 @@
             <div class="col-lg-3 col-6">
               <div class="cs-hobble">
                 <a href="mobile-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="assets/img/mobile-dev.jpg" alt="Service">
+                  <img src="/assets/img/mobile-dev.jpg" alt="iOS and Android mobile app development" loading="lazy" decoding="async">
                   <div class="cs-card_overlay"></div>
                   <div class="cs-card_info">
                     <span class="cs-hover_layer3 cs-accent_bg"></span>
@@ -98,7 +97,7 @@
             <div class="col-lg-3 col-6">
               <div class="cs-hobble">
                 <a href="ar-vr-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="assets/img/vr-dev.jpg" alt="Service">
+                  <img src="/assets/img/vr-dev.jpg" alt="Augmented and virtual reality development" loading="lazy" decoding="async">
                   <div class="cs-card_overlay"></div>
                   <div class="cs-card_info">
                     <span class="cs-hover_layer3 cs-accent_bg"></span>
@@ -112,7 +111,7 @@
             <div class="col-lg-3 col-6">
               <div class="cs-hobble">
                 <a href="ai-dapps-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="assets/img/ai-dev.jpg" alt="AI, Dapps Development">
+                  <img src="/assets/img/ai-dev.jpg" alt="Artificial intelligence application development" loading="lazy" decoding="async">
                   <div class="cs-card_overlay"></div>
                   <div class="cs-card_info">
                     <span class="cs-hover_layer3 cs-accent_bg"></span>
@@ -125,7 +124,7 @@
             <div class="col-lg-3 col-6">
               <div class="cs-hobble">
                 <a href="blockchain-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="assets/img/blockchain-dev.jpg" alt="BlockChain">
+                  <img src="/assets/img/blockchain-dev.jpg" alt="Blockchain and Web3 development" loading="lazy" decoding="async">
                   <div class="cs-card_overlay"></div>
                   <div class="cs-card_info">
                     <span class="cs-hover_layer3 cs-accent_bg"></span>
@@ -138,7 +137,7 @@
             <div class="col-lg-3 col-6">
               <div class="cs-hobble">
                 <a href="3d-design-animation.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="assets/img/3d-design.jpg" alt="3D Design and Animation">
+                  <img src="/assets/img/3d-design.jpg" alt="3D modeling and animation" loading="lazy" decoding="async">
                   <div class="cs-card_overlay"></div>
                   <div class="cs-card_info">
                     <span class="cs-hover_layer3 cs-accent_bg"></span>
@@ -174,7 +173,7 @@
             <a href="portfolio.php" class="cs-portfolio cs-style1 cs-bg">
               <div class="cs-portfolio_hover"></div>
               <div class="cs-portfolio_bg">
-                <img src="assets/img/portfolios/nextGen/nextGen_thumb.jpg" alt="nextGen" width="842" height="505">
+                <img src="/assets/img/portfolios/nextGen/nextGen_thumb.jpg" alt="nextGen" width="842" height="505" loading="lazy" decoding="async">
               </div>
               <div class="cs-portfolio_info">
                 <div class="cs-portfolio_info_bg cs-accent_bg"></div>
@@ -188,7 +187,7 @@
             <a href="portfolio.php" class="cs-portfolio cs-style1 cs-bg">
               <div class="cs-portfolio_hover"></div>
               <div class="cs-portfolio_bg">
-                <img src="assets/img/portfolios/cribbage/Cribbage-thumbnail.jpg" alt="Cribbage" width="842" height="512"> 
+                <img src="/assets/img/portfolios/cribbage/Cribbage-thumbnail.jpg" alt="Cribbage" width="842" height="512" loading="lazy" decoding="async"> 
               </div>
               <div class="cs-portfolio_info">
                 <div class="cs-portfolio_info_bg cs-accent_bg"></div>
@@ -204,7 +203,7 @@
             <a href="portfolio.php" class="cs-portfolio cs-style1 cs-bg">
               <div class="cs-portfolio_hover"></div>
               <div class="cs-portfolio_bg">
-                <img src="assets/img/portfolios/inside-injury/Inside_Injury_thumb.jpg" alt="inside Injury" width="842" height="512"> 
+                <img src="/assets/img/portfolios/inside-injury/Inside_Injury_thumb.jpg" alt="inside Injury" width="842" height="512" loading="lazy" decoding="async">
               </div>
               <div class="cs-portfolio_info">
                 <div class="cs-portfolio_info_bg cs-accent_bg"></div>
@@ -219,7 +218,7 @@
               <div class="cs-portfolio_hover"></div>
               <div class="cs-portfolio_bg" data-src=""></div>
               <div class="cs-portfolio_bg">
-                <img src="assets/img/portfolios/Mazakins-kids.jpg" alt="Moodsters" />
+                <img src="/assets/img/portfolios/Mazakins-kids.jpg" alt="Moodsters" loading="lazy" decoding="async">
               </div>
               <div class="cs-portfolio_info">
                 <div class="cs-portfolio_info_bg cs-accent_bg"></div>
@@ -233,13 +232,13 @@
             <a href="portfolio.php" class="cs-portfolio cs-style1 cs-bg">
               <div class="cs-portfolio_hover"></div>
               <div class="cs-portfolio_bg">
-                <img src="assets/img/portfolios/plumeo/plumeo_thumb.jpg" alt="Plumeo" width="" height="">
+                <img src="/assets/img/portfolios/plumeo/plumeo_thumb.jpg" alt="Plumeo" width="" height="" loading="lazy" decoding="async">
               </div>
               <div class="cs-portfolio_bg" data-src=""></div>
               <div class="cs-portfolio_info">
                 <div class="cs-portfolio_info_bg cs-accent_bg"></div>
                 <h2 class="cs-portfolio_title">Plumeo</h2>
-                <div class="cs-portfolio_subtitle">Children’s writing improvement platform developed in Shopify  <span class="text-decoration-underline">See More</span></div>
+                <div class="cs-portfolio_subtitle">Children’s writing improvement platform developed in Shopify <span class="text-decoration-underline">See More</span></div>
               </div>
             </a>
           </div>
@@ -248,7 +247,7 @@
             <a href="level-up-case-study.php" class="cs-portfolio cs-style1 cs-bg">
               <div class="cs-portfolio_hover"></div>
               <div class="cs-portfolio_bg">
-                <img src="assets/img/portfolios/Level-Up-Mobile.jpg" alt="Level Up" />
+                <img src="/assets/img/portfolios/Level-Up-Mobile.jpg" alt="Level Up" loading="lazy" decoding="async">
               </div>
               <div class="cs-portfolio_bg" data-src=""></div>
               <div class="cs-portfolio_info">
@@ -323,8 +322,8 @@
           </div>
           <div class="col-md-7 col-xl-8 case_study_thumb">
             <figure class="mb-0 w-100">
-              <img src="assets/img/portfolios/mini-heart_thumb.jpg" alt="Mini Heart" width="400" height="400"
-                class="w-100" />
+              <img src="/assets/img/portfolios/mini-heart_thumb.jpg" alt="Mini Heart" width="400" height="400"
+                class="w-100" loading="lazy" decoding="async">
             </figure>
           </div>
         </div>
@@ -360,8 +359,8 @@
           </div>
           <div class="col-lg-7 col-xl-8 case_study_thumb order-lg-1">
             <figure class="mb-0 w-100">
-              <img src="assets/img/portfolios/blockchain-development.jpg" alt="Blockchain Development" width="400"
-                height="400" class="w-100" />
+              <img src="/assets/img/portfolios/blockchain-development.jpg" alt="Blockchain Development" width="400"
+                height="400" class="w-100" loading="lazy" decoding="async">
             </figure>
           </div>
         </div>
@@ -393,7 +392,7 @@
           </div>
           <div class="col-lg-7 col-xl-8 case_study_thumb order-lg-1">
             <figure class="mb-0 w-100">
-              <img src="assets/img/portfolios/app_thumb.jpg" alt="Development" width="400" height="400" class="w-100" />
+              <img src="/assets/img/portfolios/app_thumb.jpg" alt="Development" width="400" height="400" class="w-100" loading="lazy" decoding="async">
             </figure>
           </div>
         </div>
@@ -432,7 +431,7 @@
                 <div class="cs-slide">
                   <div class="cs-post cs-style1">
                     <a href="blog-details.php" class="cs-post_thumb">
-                      <img src="assets/img/post_1.jpeg" alt="Post">
+                      <img src="/assets/img/post_1.jpeg" alt="Post" loading="lazy" decoding="async">
                       <div class="cs-post_overlay"></div>
                     </a>
                     <div class="cs-post_info">
@@ -447,7 +446,7 @@
                 <div class="cs-slide">
                   <div class="cs-post cs-style1">
                     <a href="blog-details.php" class="cs-post_thumb">
-                      <img src="assets/img/post_2.jpeg" alt="Post">
+                      <img src="/assets/img/post_2.jpeg" alt="Post" loading="lazy" decoding="async">
                       <div class="cs-post_overlay"></div>
                     </a>
                     <div class="cs-post_info">
@@ -462,7 +461,7 @@
                 <div class="cs-slide">
                   <div class="cs-post cs-style1">
                     <a href="blog-details.php" class="cs-post_thumb">
-                      <img src="assets/img/post_3.jpeg" alt="Post">
+                      <img src="/assets/img/post_3.jpeg" alt="Post" loading="lazy" decoding="async">
                       <div class="cs-post_overlay"></div>
                     </a>
                     <div class="cs-post_info">
@@ -477,7 +476,7 @@
                 <div class="cs-slide">
                   <div class="cs-post cs-style1">
                     <a href="blog-details.php" class="cs-post_thumb">
-                      <img src="assets/img/post_1.jpeg" alt="Post">
+                      <img src="/assets/img/post_1.jpeg" alt="Post" loading="lazy" decoding="async">
                       <div class="cs-post_overlay"></div>
                     </a>
                     <div class="cs-post_info">
@@ -492,7 +491,7 @@
                 <div class="cs-slide">
                   <div class="cs-post cs-style1">
                     <a href="blog-details.php" class="cs-post_thumb">
-                      <img src="assets/img/post_2.jpeg" alt="Post">
+                      <img src=" loading="lazy" decoding="async">assets/img/post_2.jpeg" alt="Post" loading="lazy" decoding="async">
                       <div class="cs-post_overlay"></div>
                     </a>
                     <div class="cs-post_info">
@@ -507,7 +506,7 @@
                 <div class="cs-slide">
                   <div class="cs-post cs-style1">
                     <a href="blog-details.php" class="cs-post_thumb">
-                      <img src="assets/img/post_3.jpeg" alt="Post">
+                      <img src="/assets/img/post_3.jpeg" alt="Post" loading="lazy" decoding="async">
                       <div class="cs-post_overlay"></div>
                     </a>
                     <div class="cs-post_info">
@@ -531,8 +530,10 @@
     <div class="cs-height_125 cs-height_lg_70"></div>
   </section> -->
   <!-- End Blog Section -->
-  <!-- End Moving Text -->
-   <div class="cs-height_50 cs-height_lg_70"></div>
+
+  <div class="cs-height_50 cs-height_lg_70"></div>
+  
+  <!-- Moving Text -->
   <div class="cs-moving_text_wrap cs-bold cs-primary_font">
     <div class="cs-moving_text_in">
       <div class="cs-moving_text">Our reputed world wide partners</div>
@@ -566,5 +567,4 @@
   <!-- Reviews -->
   <?php include 'includes/home/client-reviews.php'; ?>
 
-  
   <?php include 'includes/footer.php'; ?>

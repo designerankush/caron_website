@@ -1,6 +1,6 @@
 <?php
-$loadTurnstile = true;
-include 'includes/header.php';
+  $loadTurnstile = true;
+  include 'includes/header.php';
 ?>
 <link rel="stylesheet" href="/assets/css/service-detail.css">
 
@@ -15,7 +15,10 @@ include 'includes/header.php';
           <p class="ci-detail__lead">We create performant websites, commerce experiences and custom web applications that make it easier for visitors to act and for your team to manage and grow online.</p>
           <div class="ci-detail__actions"><a class="ci-detail__cta" href="/start-a-project">Start your project <span aria-hidden="true">↗</span></a><a class="ci-detail__link" href="#ci-web-development-capabilities">Explore capabilities <span aria-hidden="true">↓</span></a></div>
         </div>
-        <figure class="ci-detail__visual"><img src="/assets/img/service-detail/web.webp" alt="" fetchpriority="high" decoding="async"><figcaption>Designed for the people who use it and the teams who run it.</figcaption></figure>
+        <figure class="ci-detail__visual">
+          <img src="/assets/img/service-detail/web.webp" alt="Web application and eCommerce development" fetchpriority="high" decoding="async">
+          <figcaption>Designed for the people who use it and the teams who run it.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -87,10 +90,26 @@ include 'includes/header.php';
 
   <section class="ci-detail__section ci-detail__related" aria-labelledby="ci-web-development-related-title">
     <div class="container">
-      <div class="ci-detail__section-head"><div><p class="ci-detail__eyebrow">Explore more</p><h2 id="ci-web-development-related-title">Related services.</h2></div><a class="ci-detail__link" href="/service">View all services <span aria-hidden="true">↗</span></a></div>
-      <div class="ci-detail__related-grid"><a class="ci-detail__related-card" href="/ui-ux-design"><img src="/assets/img/service-detail/ux.webp" alt="" loading="lazy" decoding="async"><h3>UI / UX Design <span aria-hidden="true">↗</span></h3></a>
-      <a class="ci-detail__related-card" href="/saas-development"><img src="/assets/img/service-detail/saas.webp" alt="" loading="lazy" decoding="async"><h3>SaaS Development <span aria-hidden="true">↗</span></h3></a>
-      <a class="ci-detail__related-card" href="/digital-marketing"><img src="/assets/img/service-detail/marketing.webp" alt="" loading="lazy" decoding="async"><h3>Digital Marketing <span aria-hidden="true">↗</span></h3></a>
+      <div class="ci-detail__section-head">
+        <div>
+          <p class="ci-detail__eyebrow">Explore more</p>
+          <h2 id="ci-web-development-related-title">Related services.</h2>
+        </div>
+        <a class="ci-detail__link" href="/service">View all services <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="ci-detail__related-grid">
+        <a class="ci-detail__related-card" href="/ui-ux-design">
+          <img src="/assets/img/service-detail/ux.webp" alt="" loading="lazy" decoding="async">
+          <h3>UI / UX Design <span aria-hidden="true">↗</span></h3>
+        </a>
+        <a class="ci-detail__related-card" href="/saas-development">
+          <img src="/assets/img/service-detail/saas.webp" alt="" loading="lazy" decoding="async">
+          <h3>SaaS Development <span aria-hidden="true">↗</span></h3>
+        </a>
+        <a class="ci-detail__related-card" href="/digital-marketing">
+          <img src="/assets/img/service-detail/marketing.webp" alt="" loading="lazy" decoding="async">
+          <h3>Digital Marketing <span aria-hidden="true">↗</span></h3>
+        </a>
       </div>
     </div>
   </section>
