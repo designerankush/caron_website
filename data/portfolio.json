@@ -474,15 +474,12 @@
     "link": ""
   },
   {
-    "slug": "e-commerce-email-template",
-    "title": "E-commerce Email Template",
-    "description": "Responsive promotional email for campaigns and transactional flows.",
-    "categories": [
-      "ecommerce",
-      "design"
-    ],
-    "image": "assets/img/portfolios/caron-email-template.png",
-    "thumb": "assets/img/portfolio-v2/e-commerce-email-template.webp",
-    "link": ""
+    "slug": "novusyes",
+    "title": "Novusyes",
+    "description": "Shopify e-commerce storefront for smart pet technology, grooming accessories and everyday pet essentials.",
+    "categories": ["shopify", "ecommerce", "web", "design"],
+    "image": "assets/img/portfolios/novusyes-thumbnail.webp",
+    "thumb": "assets/img/portfolios/novusyes-thumbnail.webp",
+    "link": "https://novusyes.shop/"
   }
 ]

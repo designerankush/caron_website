@@ -3,9 +3,7 @@
     "headline": "Everyday essentials, easier to discover.",
     "overview": "A Shopify storefront for home essentials and improvement products, bringing tools and practical household items into one shopping experience.",
     "industry": "Home improvement & retail",
-    "technologies": [
-      "Shopify"
-    ],
+    "technologies": ["Shopify"],
     "platform": "Web",
     "features": [
       {
@@ -22,9 +20,7 @@
     "headline": "Fitness gear for every goal.",
     "overview": "A Shopify fitness gear store designed around desktop and mobile shopping experiences.",
     "industry": "Fitness retail",
-    "technologies": [
-      "Shopify"
-    ],
+    "technologies": ["Shopify"],
     "platform": "Web",
     "features": [
       {
@@ -77,9 +73,7 @@
     "headline": "A storefront built around sneaker drops.",
     "overview": "Sneaker e-commerce featuring product drops and stock alerts for shoppers.",
     "industry": "Footwear retail",
-    "technologies": [
-      "Shopify"
-    ],
+    "technologies": ["Shopify"],
     "platform": "Web",
     "features": [
       {
@@ -211,9 +205,7 @@
     "headline": "A lightweight Shopify shopping experience.",
     "overview": "A Shopify theme focused on responsive product detail pages and checkout.",
     "industry": "E-commerce",
-    "technologies": [
-      "Shopify"
-    ],
+    "technologies": ["Shopify"],
     "platform": "Web",
     "features": [
       {
@@ -230,9 +222,7 @@
     "headline": "Sneaker discovery and stock visibility.",
     "overview": "An alternate sneaker storefront showcasing drops, product sizing and stock alerts.",
     "industry": "Footwear retail",
-    "technologies": [
-      "Shopify"
-    ],
+    "technologies": ["Shopify"],
     "platform": "Web",
     "features": [
       {
@@ -383,11 +373,7 @@
     ],
     "platform": "Desktop & mobile web",
     "industry": "Beauty & wellness",
-    "technologies": [
-      "React",
-      "Node.js",
-      "UI/UX Design"
-    ],
+    "technologies": ["React", "Node.js", "UI/UX Design"],
     "duration": "2 months",
     "gallery": [
       {
@@ -528,18 +514,53 @@
     "industry": "Education & entertainment",
     "platform": "Mobile"
   },
-  "e-commerce-email-template": {
-    "headline": "Promotional emails designed for commerce.",
-    "overview": "A responsive promotional email template for campaigns and transactional flows.",
-    "industry": "E-commerce marketing",
+  "novusyes": {
+    "headline": "A smarter shopping experience for modern pet owners.",
+    "overview": "Novusyes is a Shopify-powered e-commerce platform offering smart pet technology, automatic feeders, water fountains, interactive toys, grooming accessories and everyday essentials for cats and dogs.",
+    "objective": "Deliver an intuitive online shopping experience that simplifies product discovery and purchasing.",
     "features": [
       {
-        "title": "Responsive email layout",
-        "description": ""
+        "title": "Shopify Storefront",
+        "description": "A branded e-commerce storefront with product-focused sections and interactive banners."
       },
       {
-        "title": "Campaign and transactional flows",
-        "description": ""
+        "title": "Product Collections",
+        "description": "Organized product categories for easy navigation and discovery."
+      },
+      {
+        "title": "Shopping Experience",
+        "description": "Product variants, quick add-to-cart functionality and integrated checkout."
+      },
+      {
+        "title": "Email Marketing",
+        "description": "Klaviyo integration for promotional campaigns and customer engagement."
+      },
+      {
+        "title": "Order Tracking",
+        "description": "Dedicated order tracking and customer support pages."
+      },
+      {
+        "title": "Content Management",
+        "description": "Integrated blog with pet care guides and product information."
+      }
+    ],
+    "platform": "Desktop & Mobile Web",
+    "industry": "Pet Care & E-commerce",
+    "technologies": [
+      "Shopify",
+      "Liquid",
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "JSON",
+      "Klaviyo",
+      "Shop Pay"
+    ],
+    "website_url": "https://novusyes.shop/",
+    "gallery": [
+      {
+        "image": "assets/img/portfolios/novusyes-thumbnail.webp",
+        "caption": "Shopify storefront homepage"
       }
     ]
   }
