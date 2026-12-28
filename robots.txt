@@ -1,4 +1,10 @@
 User-agent: *
-Disallow: 
+Allow: /
+
 Disallow: /cgi-bin/
+Disallow: /.git/
+Disallow: /includes/
+Disallow: /data/
+Disallow: /vendor/
+
 Sitemap: https://caroninfotech.com/sitemap.xml
