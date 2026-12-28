@@ -14,6 +14,20 @@
     "link": "https://vpxjy1-za.myshopify.com/"
   },
   {
+    "slug": "power-source-health",
+    "title": "Power Source Health",
+    "description": "A Shopify e-commerce storefront for wellness supplements, beauty products and everyday self-care essentials.",
+    "categories": [
+      "shopify",
+      "ecommerce",
+      "web",
+      "design"
+    ],
+    "image": "assets/img/portfolio-v2/power-source-health-01.webp",
+    "thumb": "assets/img/portfolio-v2/power-source-health-01.webp",
+    "link": "https://vpxjy1-za.myshopify.com/"
+  },
+  {
     "slug": "one-stop-shop",
     "title": "One Stop Shop",
     "description": "Shopify fitness gear storefront with desktop and mobile shopping experiences.",
