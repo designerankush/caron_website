@@ -1,16 +1,18 @@
 <?php
-require_once __DIR__ . '/includes/portfolio-data.php';
-$ciProjects=ci_pf_projects();
-$ciCategories=ci_pf_categories();
-$page_title='Selected Work & Portfolio | Caron Infotech';
-$meta_description='Explore our selected Shopify, web, mobile, SaaS, game, blockchain and UI/UX development projects.';
-include __DIR__ . '/includes/header.php';
+  require_once __DIR__ . '/includes/portfolio-data.php';
+  $ciProjects=ci_pf_projects();
+  $ciCategories=ci_pf_categories();
+  $page_title='Selected Work & Portfolio | Caron Infotech';
+  $meta_description='Explore our selected Shopify, web, mobile, SaaS, game, blockchain and UI/UX development projects.';
+  include __DIR__ . '/includes/header.php';
 ?>
+
 <link rel="stylesheet" href="/assets/css/portfolio-v2.css">
+
 <main class="ci-pf" data-pf-gallery>
   <section class="ci-pf-hero">
     <div class="container">
-      <nav class="ci-pf-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Portfolio</span></nav>
+      <nav class="bread-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Portfolio</span></nav>
       <div class="ci-pf-hero-grid">
         <div><span class="ci-pf-kicker">Selected work</span><h1>Good ideas.<br><em>Great digital work.</em></h1></div>
         <div class="ci-pf-hero-copy"><p>From immersive apps and scalable platforms to commerce experiences. Explore the digital products and interfaces we've helped bring to life.</p><a href="/start-a-project" class="ci-pf-text-link">Let's discuss your project <span aria-hidden="true">↗</span></a></div>
