@@ -10,7 +10,11 @@
     <div class="container">
       <div class="ci-detail__top-nav">
         <nav class="bread__crumb" aria-label="Breadcrumb">
-          <a href="/">Home</a><span aria-hidden="true">/</span><a href="/service">Services</a><span aria-hidden="true">/</span><span aria-current="page">3D Design &amp; Animation</span>
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/service">Services</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">3D Design &amp; Animation</span>
         </nav>
 
         <div class="ci-detail__switch">
