@@ -7,7 +7,7 @@
   include __DIR__ . '/includes/header.php';
 ?>
 
-<link rel="stylesheet" href="/assets/css/portfolio-v2.css">
+<link rel="stylesheet" href="/assets/css/portfolio.css">
 
 <main class="ci-pf" data-pf-gallery>
   <section class="ci-pf-hero">
