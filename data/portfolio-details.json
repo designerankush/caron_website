@@ -1,62 +1,78 @@
 {
-  "power-source-health": {
-    "headline": "A modern e-commerce experience for everyday wellness.",
-    "overview": "Power Source Health is an online wellness and personal care store that brings supplements, beauty products and self-care essentials into one Shopify shopping experience. Its storefront combines lifestyle imagery, goal-based product discovery and organized collections.",
-    "objective": "Create an approachable online shopping experience that makes wellness products easy to discover, compare and purchase across devices.",
+  "pretty-orange": {
+    "headline": "A fully customized Shopify experience for personalized stationery.",
+    "overview": "Pretty Orange is a Dutch personalized stationery and printing brand offering birth announcement cards, invitations and custom designs. The project brings together a bespoke Shopify theme, a responsive shopping experience and custom frontend and backend integrations supporting the journey from product discovery and personalization to ordering.",
+    "objective": "Create a flexible, brand-aligned Shopify storefront that makes personalized products easy to discover, configure and purchase while giving the business greater control over its content, product catalog and commerce workflows.",
     "features": [
       {
-        "title": "Dynamic homepage experience",
-        "description": "An interactive hero slider, promotional announcements and featured product sections showcase the brand and its collections."
+        "title": "Bespoke Shopify theme engineering",
+        "description": "Custom Liquid templates, modular sections, nested content blocks and configurable theme settings, enabling flexible brand-specific page layouts and reusable storefront components."
       },
       {
-        "title": "Goal-based product discovery",
-        "description": "Shopping sections organize products around strength and recovery, sleep and relaxation, beauty and self-care, and everyday wellness."
+        "title": "Custom storefront UI and UX",
+        "description": "Responsive homepage, category cards, custom navigation, collection sliders, product detail layouts and mobile-first shopping interactions."
       },
       {
-        "title": "Collection and catalog browsing",
-        "description": "Dedicated collection navigation and product cards provide clear images, prices, availability and quick-add options."
+        "title": "Advanced product discovery",
+        "description": "Custom collection listing, filter drawer, sorting, pagination and predictive search to help customers find relevant card designs across the catalog."
       },
       {
-        "title": "Product detail experience",
-        "description": "Product media galleries, quantity selection, product information and inventory indicators help shoppers explore individual items."
+        "title": "Personalized product experience",
+        "description": "Integration of the card-design journey with product pages, supporting personalized text, images, illustrations, colors and typography."
       },
       {
-        "title": "Shopify cart and checkout",
-        "description": "Integrated cart functionality, Shopify Checkout and Shop Pay support the purchase journey."
+        "title": "Dynamic product configuration",
+        "description": "Product configuration workflows for card formats, paper choices, foil finishes, quantity-based pricing and proof-print ordering."
       },
       {
-        "title": "Regional shopping experience",
-        "description": "Country and currency selection supports browsing in USD and CAD."
+        "title": "Customer account and My Collection",
+        "description": "Customer-facing account journeys for accessing saved designs and collections, including order history and address management."
       },
       {
-        "title": "Content and customer support",
-        "description": "Wellness articles, FAQs, contact information, order tracking and newsletter signup extend the shopping experience."
+        "title": "Multilingual product navigation",
+        "description": "Locale-aware product links and storefront navigation work supporting a consistent experience across regional and language-specific stores."
+      },
+      {
+        "title": "Custom backend and API integrations",
+        "description": "Shopify API and application integration work connecting storefront components, product data, personalization services and commerce workflows."
+      },
+      {
+        "title": "Cart and checkout customization",
+        "description": "Custom cart-to-checkout integration work, including headless checkout workflows, to support personalized product purchasing."
+      },
+      {
+        "title": "Maintainability and performance",
+        "description": "Reusable Liquid components, configurable section schemas, Shopify CLI theme development and migration, with attention to storefront performance and technical SEO."
       }
     ],
-    "platform": "Shopify, Desktop & Mobile Web",
-    "industry": "Health, Wellness & Personal Care",
+    "platform": "Shopify · Responsive web · Personalized commerce",
+    "industry": "Personalized stationery & printing",
     "technologies": [
       "Shopify",
-      "Liquid",
+      "Custom Shopify Theme",
+      "Shopify Liquid",
+      "Shopify JSON Templates",
       "HTML5",
       "CSS3",
       "JavaScript",
-      "Swiper.js",
-      "Shopify Checkout"
+      "Shopify APIs",
+      "Shopify Metafields",
+      "Shopify CLI",
+      "Git"
     ],
-    "website_url": "https://vpxjy1-za.myshopify.com/",
+    "website_url": "https://shop.prettyorange.nl/",
     "gallery": [
       {
-        "image": "assets/img/portfolio-v2/power-source-health-01.webp",
-        "caption": "Homepage and responsive storefront showcase"
+        "image": "assets/img/portfolio-v2/pretty-orange-01.webp",
+        "caption": "Bespoke Shopify storefront and responsive homepage"
       },
       {
-        "image": "assets/img/portfolio-v2/power-source-health-02.webp",
-        "caption": "Product catalog and collection browsing showcase"
+        "image": "assets/img/portfolio-v2/pretty-orange-02.webp",
+        "caption": "Custom collection grid and filtering experience"
       },
       {
-        "image": "assets/img/portfolio-v2/power-source-health-03.webp",
-        "caption": "Product detail and mobile shopping showcase"
+        "image": "assets/img/portfolio-v2/pretty-orange-03.webp",
+        "caption": "Personalized product detail and stationery showcase"
       }
     ]
   },
