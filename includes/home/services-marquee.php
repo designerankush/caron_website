@@ -26,7 +26,5 @@
             <li>3D Animation</li>
             <li>Digital Marketing</li>
         </ul>
-
     </div>
-
 </section>
