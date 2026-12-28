@@ -1,5 +1,5 @@
 (() => {
-  const PAGE_SIZE = 16;
+  const PAGE_SIZE = 15;
   function init() {
     const reduced = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
