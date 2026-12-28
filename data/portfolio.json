@@ -64,7 +64,7 @@
       "web",
       "design"
     ],
-    "image": "assets/img/portfolios/in-the-car.jpeg",
+    "image": "assets/img/portfolio-v2/in-the-car.webp",
     "thumb": "assets/img/portfolio-v2/in-the-car.webp",
     "link": ""
   },
@@ -116,7 +116,7 @@
       "web",
       "design"
     ],
-    "image": "assets/img/portfolios/4DFitness-thumbnail.jpg",
+    "image": "assets/img/portfolio-v2/4dfitness-alt.webp",
     "thumb": "assets/img/portfolio-v2/4dfitness.webp",
     "link": ""
   }, 
@@ -129,7 +129,7 @@
       "web",
       "design"
     ],
-    "image": "assets/img/portfolios/Filtary.com.jpg",
+    "image": "assets/img/portfolio-v2/filtary.webp",
     "thumb": "assets/img/portfolio-v2/filtary.webp",
     "link": ""
   },
@@ -262,7 +262,7 @@
     "categories": [
       "web"
     ],
-    "image": "assets/img/portfolios/forever/forever-files_thumb.jpg",
+    "image": "assets/img/portfolio-v2/the-forever-files.webp",
     "thumb": "assets/img/portfolio-v2/the-forever-files.webp",
     "link": ""
   },
@@ -342,7 +342,7 @@
     "categories": [
       "web"
     ],
-    "image": "assets/img/portfolios/HTC_thumb.jpg",
+    "image": "assets/img/portfolio-v2/hostetler-woodworks.webp",
     "thumb": "assets/img/portfolio-v2/hostetler-woodworks.webp",
     "link": ""
   },
