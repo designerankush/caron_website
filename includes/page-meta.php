@@ -3,9 +3,9 @@
 return [
   // Main pages
   'index.php' => [
-    'title' => 'Web, Mobile, AI & Software Development | Caron Infotech',
-    'desc'  => 'Innovative web, mobile, blockchain, IoT, and game development solutions to boost your digital presence and bring your ideas to life. Visit us.',
-    'focus' => 'Software Development Company In Mohali',
+    'title' => 'Software Development & IT Solutions | Caron Infotech',
+    'desc'  => 'Caron Infotech delivers innovative web, mobile, AI, SaaS, eCommerce and enterprise software solutions for startups and businesses worldwide.',
+    'focus' => 'Software Development & IT Solutions',
   ],
   'about.php' => [
     'title' => 'Your Trusted Partner for Digital Innovation | About Caron Infotech',
@@ -40,9 +40,9 @@ return [
     'focus' => 'SaaS Development Company in Mohali',
   ],
   'web-development.php' => [
-    'title' => 'Best Web Development Companies in Mohali | Caron Infotech',
-    'desc'  => 'Caron Infotech is among the best web development companies in Mohali, offering secure, fast, and SEO-friendly websites with modern design and support.',
-    'focus' => 'Web Development Company in Mohali',
+    'title' => 'Web & eCommerce Development | Caron Infotech',
+    'desc'  => 'Build fast, scalable websites and eCommerce platforms with Caron Infotech. Expert Shopify, WordPress, React, Next.js and web application development.',
+    'focus' => 'Web and eCommerce Development Services',
   ],
   'mobile-development.php' => [
     'title' => 'Top Mobile App Development Companies in Mohali | Caron Infotech',
