@@ -4,8 +4,6 @@
 .ci-project h1,.ci-project h2,.ci-project h3,.ci-project h4{color:var(--project-text);letter-spacing:-.035em}.ci-project h1 span,.ci-project h2 span{color:var(--primary-color)}
 .ci-project p{color:var(--project-muted);line-height:1.7}
 .ci-project-hero{padding:35px 0 0;background:radial-gradient(ellipse at 86% 0%,#13353b 0,transparent 50%),#090b0c}
-.ci-project-crumb{display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-size:13px;color:var(--project-muted);padding:0 0 25px;margin-bottom:38px;border-bottom:1px solid var(--project-line)}
-.ci-project-crumb a:hover,.ci-project-back:hover{color:var(--primary-color)}
 .ci-project-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:30px;padding-bottom:38px}
 .ci-project-category{font-size:13px!important;font-weight:600;text-transform:uppercase;letter-spacing:.13em;color:var(--primary-color)!important;margin-bottom:14px!important}
 .ci-project h1{font-size:clamp(48px,5vw,70px);line-height:1.02;text-wrap:balance}
@@ -63,7 +61,6 @@
     .ci-project-related-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:575px){
-    .ci-project-crumb{margin-bottom:25px;padding-bottom:16px}
     .ci-project-intro{padding-bottom:25px;gap:22px}
     .ci-project-intro-side{flex-wrap:wrap}
     .ci-project-showcase{border-radius:13px}

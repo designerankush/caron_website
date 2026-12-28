@@ -55,10 +55,18 @@
 
 <link rel="stylesheet" href="/assets/css/portfolio.css">
 <link rel="stylesheet" href="/assets/css/portfolio-detail.css">
+
 <main class="ci-pf ci-pf-detail ci-project">
   <section class="ci-project-hero">
     <div class="container">
-      <nav class="ci-project-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/portfolio">Portfolio</a><span>/</span><span><?= $e($title) ?></span></nav>
+
+      <nav class="bread__crumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span>/</span>
+        <a href="/portfolio">Portfolio</a><span>/</span>
+        <span aria-current="page"><?= $e($title) ?></span>
+      </nav>
+
       <div class="ci-project-intro">
         <div><p class="ci-project-category"><?= $e(implode(' / ',$disciplines)) ?></p><h1><?= $e($title) ?><span>.</span></h1><?php if($headline): ?><p class="ci-project-lead"><?= $e($headline) ?></p><?php endif; ?></div>
         <div class="ci-project-intro-side">
@@ -77,6 +85,7 @@
       </figure>
     </div>
   </section>
+
   <section class="ci-project-story container">
     <div class="ci-project-story-main">
       <h2>About the project<span>.</span></h2>
@@ -101,10 +110,29 @@
       <a class="ci-project-text-link" href="/start-a-project">Discuss a similar project <span>↗</span></a>
     </aside>
   </section>
-  <?php if($gallery): ?><section class="ci-project-gallery container"><div class="ci-project-section-heading"><h2>A closer look<span>.</span></h2><p>Explore the project screens in detail.</p></div><div class="ci-project-gallery-grid"><?php foreach($gallery as $item): ?><figure><button type="button" class="ci-pf-detail-image ci-project-gallery-image" data-pf-preview="<?= $e($item['image']) ?>" data-pf-title="<?= $e($title.' — '.($item['caption']??'Project screen')) ?>"><img src="<?= $e($item['image']) ?>" loading="lazy" decoding="async" alt="<?= $e($item['caption']??$title) ?>"><span>⤢</span></button><figcaption><?= $e($item['caption']??'Project screen') ?></figcaption></figure><?php endforeach; ?></div></section><?php endif; ?>
-  <?php if($related): ?><section class="ci-project-related container"><div class="ci-project-section-heading"><h2>Related work<span>.</span></h2><a class="ci-project-text-link" href="/portfolio">All projects ↗</a></div><div class="ci-project-related-grid"><?php foreach($related as $p): ?><article><a href="<?= $e(ci_pf_detail($p)) ?>"><div class="ci-project-related-art"><img src="<?= $e($p['thumb']) ?>" alt="<?= $e($p['title']) ?>" loading="lazy"><span>↗</span></div><div class="ci-project-related-info"><span><?= $e($labels[$p['categories'][0]]??'Project') ?></span><h3><?= $e($p['title']) ?></h3></div></a></article><?php endforeach; ?></div></section><?php endif; ?>
-  <?php if(count($projects)>1): ?><section class="ci-project-nav container" aria-label="Project navigation"><a href="<?= $e(ci_pf_detail($previous)) ?>"><span aria-hidden="true" class="ci-project-nav-arrow">←</span><div><small>Previous project</small><strong><?= $e($previous['title']) ?></strong></div></a><a href="<?= $e(ci_pf_detail($next)) ?>"><div><small>Next project</small><strong><?= $e($next['title']) ?></strong></div><span aria-hidden="true" class="ci-project-nav-arrow">→</span></a></section><?php endif; ?>
+
+  <?php if($gallery): ?>
+    <section class="ci-project-gallery container">
+      <div class="ci-project-section-heading">
+        <h2>A closer look<span>.</span></h2><p>Explore the project screens in detail.</p>
+      </div>
+      <div class="ci-project-gallery-grid">
+        <?php foreach($gallery as $item): ?>
+          <figure><button type="button" class="ci-pf-detail-image ci-project-gallery-image" data-pf-preview="<?= $e($item['image']) ?>" data-pf-title="<?= $e($title.' — '.($item['caption']??'Project screen')) ?>"><img src="<?= $e($item['image']) ?>" loading="lazy" decoding="async" alt="<?= $e($item['caption']??$title) ?>"><span>⤢</span></button><figcaption><?= $e($item['caption']??'Project screen') ?></figcaption></figure><?php endforeach; ?>
+      </div>
+    </section>
+
+  <?php endif; ?>
+  <?php if($related): ?>
+    <section class="ci-project-related container"><div class="ci-project-section-heading"><h2>Related work<span>.</span></h2><a class="ci-project-text-link" href="/portfolio">All projects ↗</a></div><div class="ci-project-related-grid"><?php foreach($related as $p): ?><article><a href="<?= $e(ci_pf_detail($p)) ?>"><div class="ci-project-related-art"><img src="<?= $e($p['thumb']) ?>" alt="<?= $e($p['title']) ?>" loading="lazy"><span>↗</span></div><div class="ci-project-related-info"><span><?= $e($labels[$p['categories'][0]]??'Project') ?></span><h3><?= $e($p['title']) ?></h3></div></a></article><?php endforeach; ?></div>
+    </section>
+  <?php endif; ?>
+  <?php if(count($projects)>1): ?>
+    <section class="ci-project-nav container" aria-label="Project navigation">
+      <a href="<?= $e(ci_pf_detail($previous)) ?>"><span aria-hidden="true" class="ci-project-nav-arrow">←</span><div><small>Previous project</small><strong><?= $e($previous['title']) ?></strong></div></a><a href="<?= $e(ci_pf_detail($next)) ?>"><div><small>Next project</small><strong><?= $e($next['title']) ?></strong></div><span aria-hidden="true" class="ci-project-nav-arrow">→</span></a>
+    </section>
+  <?php endif; ?>
 </main>
 
-<script src="/assets/js/portfolio-v2.js" defer></script>
+<script src="/assets/js/portfolio.js" defer></script>
 <?php include __DIR__.'/includes/footer.php'; ?>
