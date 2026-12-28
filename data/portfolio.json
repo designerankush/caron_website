@@ -176,13 +176,13 @@
   {
     "slug": "tsck",
     "title": "TSCK",
-    "description": "Modern storefront with collection highlights.",
+    "description": "A world where curiosity, innovation and science drive progress, creating a better future for all.",
     "categories": [
       "ecommerce",
-      "web",
+      "web development",
       "design"
     ],
-    "image": "assets/img/portfolios/TSCK-Thumbnail.jpg",
+    "image": "assets/img/portfolio-v2/tsck-black.webp",
     "thumb": "assets/img/portfolio-v2/tsck.webp",
     "link": ""
   },

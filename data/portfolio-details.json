@@ -73,6 +73,10 @@
       {
         "image": "assets/img/portfolio-v2/pretty-orange-03.webp",
         "caption": "Personalized product detail and stationery showcase"
+      },
+      {
+        "image": "assets/img/portfolio-v2/pretty-orange-04.webp",
+        "caption": "Personalized product detail and stationery showcase"
       }
     ]
   },
@@ -329,13 +333,24 @@
   },
   "tsck": {
     "headline": "An organized storefront with collection highlights.",
-    "overview": "A modern storefront showcasing product collections through a structured layout.",
-    "industry": "E-commerce",
+    "overview": "A world where curiosity, innovation and science drive progress, creating a better future for all.",
+    "industry": "Event Management",
     "platform": "Web",
     "features": [
       {
-        "title": "Collection highlights",
-        "description": ""
+        "title": "IMAX Theater",
+        "description": "Experience breathtaking educational films on science, nature, and exploration, presented on the largest IMAX screen in Kuwait."
+      },
+      {
+        "title": "World of Science",
+        "description": "Explore the wonders of science through engaging exhibits that cover physics, engineering, chemistry, and biology. Designed for curious minds of all ages, this exhibit offers hands-on experiences that encourage experimentation and discovery. "
+      }
+    ],
+    "website_url": "https://tsck.org.kw/",
+    "gallery": [
+      {
+        "image": "assets/img/portfolio-v2/tsck-black.webp",
+        "caption": "Wordpress storefront homepage"
       }
     ]
   },
