@@ -1,18 +1,62 @@
 {
-  "common-sense-essentials": {
-    "headline": "Everyday essentials, easier to discover.",
-    "overview": "A Shopify storefront for home essentials and improvement products, bringing tools and practical household items into one shopping experience.",
-    "industry": "Home improvement & retail",
-    "technologies": ["Shopify"],
-    "platform": "Web",
+  "power-source-health": {
+    "headline": "A modern e-commerce experience for everyday wellness.",
+    "overview": "Power Source Health is an online wellness and personal care store that brings supplements, beauty products and self-care essentials into one Shopify shopping experience. Its storefront combines lifestyle imagery, goal-based product discovery and organized collections.",
+    "objective": "Create an approachable online shopping experience that makes wellness products easy to discover, compare and purchase across devices.",
     "features": [
       {
-        "title": "Home essentials",
-        "description": ""
+        "title": "Dynamic homepage experience",
+        "description": "An interactive hero slider, promotional announcements and featured product sections showcase the brand and its collections."
       },
       {
-        "title": "Tools and improvement products",
-        "description": ""
+        "title": "Goal-based product discovery",
+        "description": "Shopping sections organize products around strength and recovery, sleep and relaxation, beauty and self-care, and everyday wellness."
+      },
+      {
+        "title": "Collection and catalog browsing",
+        "description": "Dedicated collection navigation and product cards provide clear images, prices, availability and quick-add options."
+      },
+      {
+        "title": "Product detail experience",
+        "description": "Product media galleries, quantity selection, product information and inventory indicators help shoppers explore individual items."
+      },
+      {
+        "title": "Shopify cart and checkout",
+        "description": "Integrated cart functionality, Shopify Checkout and Shop Pay support the purchase journey."
+      },
+      {
+        "title": "Regional shopping experience",
+        "description": "Country and currency selection supports browsing in USD and CAD."
+      },
+      {
+        "title": "Content and customer support",
+        "description": "Wellness articles, FAQs, contact information, order tracking and newsletter signup extend the shopping experience."
+      }
+    ],
+    "platform": "Shopify, Desktop & Mobile Web",
+    "industry": "Health, Wellness & Personal Care",
+    "technologies": [
+      "Shopify",
+      "Liquid",
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Swiper.js",
+      "Shopify Checkout"
+    ],
+    "website_url": "https://vpxjy1-za.myshopify.com/",
+    "gallery": [
+      {
+        "image": "assets/img/portfolio-v2/power-source-health-01.webp",
+        "caption": "Homepage and responsive storefront showcase"
+      },
+      {
+        "image": "assets/img/portfolio-v2/power-source-health-02.webp",
+        "caption": "Product catalog and collection browsing showcase"
+      },
+      {
+        "image": "assets/img/portfolio-v2/power-source-health-03.webp",
+        "caption": "Product detail and mobile shopping showcase"
       }
     ]
   },
@@ -188,7 +232,7 @@
         "description": ""
       }
     ]
-  }, 
+  },
   "snewbeginning-shopify": {
     "headline": "A lightweight Shopify shopping experience.",
     "overview": "A Shopify theme focused on responsive product detail pages and checkout.",
@@ -205,7 +249,7 @@
         "description": ""
       }
     ]
-  },  
+  },
   "tsck": {
     "headline": "An organized storefront with collection highlights.",
     "overview": "A modern storefront showcasing product collections through a structured layout.",
