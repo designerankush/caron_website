@@ -69,7 +69,7 @@ if ('serviceWorker' in navigator) {
   <script src="assets/js/plugins/lightgallery.min.js"></script>
   <script src="assets/js/plugins/wow.min.js"></script>
   <script src="assets/js/plugins/gsap.min.js"></script>
-  <script src="assets/js/main.js"></script>
+  <!-- <script src="assets/js/main.js"></script> -->
   <!-- <script src="assets/js/contact.js?v=2.0"></script> -->
   <!-- <script src="assets/js/quote-popup.js"></script> -->
 
