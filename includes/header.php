@@ -79,9 +79,8 @@ $og_image = $og_image ?? 'https://www.caroninfotech.com/assets/img/about/social-
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicons/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicons/favicon-16x16.png">
   <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicons/favicon.ico">
-  <!-- <link rel="manifest" href="assets/img/favicons/manifest.json"> -->
+ 
   <meta name="msapplication-TileImage" content="assets/img/favicons/mstile-150x150.png">
-  <meta name="theme-color" content="#1a2333">
   <meta name="msapplication-TileColor" content="#0A1018">
 
   <link rel="stylesheet" href="assets/css/plugins/bootstrap.min.css">
@@ -90,10 +89,8 @@ $og_image = $og_image ?? 'https://www.caroninfotech.com/assets/img/about/social-
   <link rel="stylesheet" href="assets/css/plugins/lightgallery.min.css">
   <link rel="stylesheet" href="assets/css/plugins/animate.css">
 
-  <!-- PWD -->
   <link rel="manifest" href="/manifest.json">
   <meta name="theme-color" content="#080808"> 
-  <link rel="apple-touch-icon" href="assets/img/favicons/android-chrome-192x192.png">
   
   <!-- header css -->
   <link rel="stylesheet" href="assets/css/style.css">
