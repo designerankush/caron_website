@@ -1,488 +1,546 @@
-[
-  {
-    "slug": "common-sense-essentials",
-    "title": "Common Sense Essentials",
-    "description": "Shopify storefront for home essentials, tools and improvement products.",
-    "categories": [
-      "shopify",
-      "ecommerce",
-      "web",
-      "design"
+{
+  "common-sense-essentials": {
+    "headline": "Everyday essentials, easier to discover.",
+    "overview": "A Shopify storefront for home essentials and improvement products, bringing tools and practical household items into one shopping experience.",
+    "industry": "Home improvement & retail",
+    "technologies": [
+      "Shopify"
     ],
-    "image": "assets/img/portfolios/Common-Sense-Thumbnail.jpg",
-    "thumb": "assets/img/portfolio-v2/common-sense-essentials.webp",
-    "link": ""
+    "platform": "Web",
+    "features": [
+      {
+        "title": "Home essentials",
+        "description": ""
+      },
+      {
+        "title": "Tools and improvement products",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "one-stop-shop",
-    "title": "One Stop Shop",
-    "description": "Shopify fitness gear storefront with desktop and mobile shopping experiences.",
-    "categories": [
-      "shopify",
-      "ecommerce",
-      "web",
-      "design"
+  "one-stop-shop": {
+    "headline": "Fitness gear for every goal.",
+    "overview": "A Shopify fitness gear store designed around desktop and mobile shopping experiences.",
+    "industry": "Fitness retail",
+    "technologies": [
+      "Shopify"
     ],
-    "image": "assets/img/portfolio-v2/one-stop-shop.webp",
-    "thumb": "assets/img/portfolio-v2/one-stop-shop.webp",
-    "link": ""
+    "platform": "Web",
+    "features": [
+      {
+        "title": "Fitness product storefront",
+        "description": ""
+      },
+      {
+        "title": "Desktop and mobile shopping",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "flashmail",
-    "title": "Flashmail",
-    "description": "E-commerce email delivery and automation platform.",
-    "categories": [
-      "saas",
-      "ecommerce",
-      "web",
-      "design"
-    ],
-    "image": "assets/img/portfolios/flashmail.jpeg",
-    "thumb": "assets/img/portfolio-v2/flashmail.webp",
-    "link": ""
+  "flashmail": {
+    "headline": "Email delivery and automation for commerce.",
+    "overview": "An e-commerce email delivery platform focused on bringing email operations and automation together.",
+    "industry": "E-commerce & email automation",
+    "platform": "Web",
+    "features": [
+      {
+        "title": "Email delivery",
+        "description": ""
+      },
+      {
+        "title": "Workflow automation",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "in-the-car",
-    "title": "In The Car",
-    "description": "Mobility & travel app offering on-demand car services, ride tracking, and a seamless booking experience.",
-    "categories": [
-      "mobile",
-      "web",
-      "design"
-    ],
-    "image": "assets/img/portfolios/in-the-car.jpeg",
-    "thumb": "assets/img/portfolio-v2/in-the-car.webp",
-    "link": ""
+  "in-the-car": {
+    "headline": "On-demand mobility at your fingertips.",
+    "overview": "A mobility and travel app offering car services, ride tracking and a booking experience.",
+    "industry": "Mobility & travel",
+    "platform": "Web & mobile",
+    "features": [
+      {
+        "title": "On-demand car services",
+        "description": ""
+      },
+      {
+        "title": "Ride tracking",
+        "description": ""
+      },
+      {
+        "title": "Booking experience",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "stack-kicks",
-    "title": "Stack Kicks",
-    "description": "Sneaker e-commerce with stock drops and alerts.",
-    "categories": [
-      "shopify",
-      "ecommerce",
-      "web",
-      "design"
+  "stack-kicks": {
+    "headline": "A storefront built around sneaker drops.",
+    "overview": "Sneaker e-commerce featuring product drops and stock alerts for shoppers.",
+    "industry": "Footwear retail",
+    "technologies": [
+      "Shopify"
     ],
-    "image": "assets/img/portfolios/stack-kicks.jpeg",
-    "thumb": "assets/img/portfolio-v2/stack-kicks.webp",
-    "link": ""
+    "platform": "Web",
+    "features": [
+      {
+        "title": "Sneaker drops",
+        "description": ""
+      },
+      {
+        "title": "Stock alerts",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "tequila-pos",
-    "title": "Tequila POS",
-    "description": "Point-of-sale system with multi-restaurant e-commerce integration.",
-    "categories": [
-      "ecommerce",
-      "web",
-      "design"
-    ],
-    "image": "assets/img/portfolios/tequila-pos.jpeg",
-    "thumb": "assets/img/portfolio-v2/tequila-pos.webp",
-    "link": ""
+  "tequila-pos": {
+    "headline": "Connecting multi-restaurant point-of-sale operations.",
+    "overview": "A point-of-sale system for multiple restaurants with e-commerce integration.",
+    "industry": "Food service & hospitality",
+    "platform": "Web",
+    "features": [
+      {
+        "title": "Point of sale",
+        "description": ""
+      },
+      {
+        "title": "Multi-restaurant support",
+        "description": ""
+      },
+      {
+        "title": "E-commerce integration",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "war-game-simulator",
-    "title": "War Game Simulator",
-    "description": "Strategy simulation game with realistic scenarios and multiplayer mode.",
-    "categories": [
-      "game",
-      "design"
-    ],
-    "image": "assets/img/portfolios/war-game-simulator.jpeg",
-    "thumb": "assets/img/portfolio-v2/war-game-simulator.webp",
-    "link": ""
+  "war-game-simulator": {
+    "headline": "Strategic simulation with multiplayer gameplay.",
+    "overview": "A strategy simulation game combining realistic scenarios and multiplayer mode.",
+    "industry": "Gaming",
+    "features": [
+      {
+        "title": "Strategy simulation",
+        "description": ""
+      },
+      {
+        "title": "Multiplayer mode",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "4dfitness",
-    "title": "4DFitness",
-    "description": "Fitness products storefront with promos and bundled offers.",
-    "categories": [
-      "ecommerce",
-      "web",
-      "design"
-    ],
-    "image": "assets/img/portfolios/4DFitness-thumbnail.jpg",
-    "thumb": "assets/img/portfolio-v2/4dfitness.webp",
-    "link": ""
+  "4dfitness": {
+    "headline": "Fitness products and bundled offers.",
+    "overview": "An online fitness product storefront showcasing promotions and bundled offers.",
+    "industry": "Fitness retail",
+    "platform": "Web",
+    "features": [
+      {
+        "title": "Product promotions",
+        "description": ""
+      },
+      {
+        "title": "Bundled offers",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "4dfitness-alt",
-    "title": "4DFitness (Alt)",
-    "description": "Alternate layout highlighting product discovery.",
-    "categories": [
-      "ecommerce",
-      "web",
-      "design"
-    ],
-    "image": "assets/img/portfolios/4DFitness-thumbnail2.jpg",
-    "thumb": "assets/img/portfolio-v2/4dfitness-alt.webp",
-    "link": ""
+  "4dfitness-alt": {
+    "headline": "A different approach to product discovery.",
+    "overview": "An alternate 4DFitness layout centered on the presentation and discovery of products.",
+    "industry": "Fitness retail",
+    "platform": "Web",
+    "features": [
+      {
+        "title": "Product discovery",
+        "description": ""
+      },
+      {
+        "title": "Alternate storefront layout",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "filtary",
-    "title": "Filtary",
-    "description": "Clean product grid with filters and quick cart.",
-    "categories": [
-      "ecommerce",
-      "web",
-      "design"
-    ],
-    "image": "assets/img/portfolios/Filtary.com.jpg",
-    "thumb": "assets/img/portfolio-v2/filtary.webp",
-    "link": ""
+  "filtary": {
+    "headline": "A streamlined product browsing experience.",
+    "overview": "A storefront with a clean product grid, filtering and quick-cart functionality.",
+    "industry": "E-commerce",
+    "platform": "Web",
+    "features": [
+      {
+        "title": "Product filters",
+        "description": ""
+      },
+      {
+        "title": "Quick cart",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "mijnboxspring",
-    "title": "Mijnboxspring",
-    "description": "Configurable products with variant previews.",
-    "categories": [
-      "ecommerce",
-      "web",
-      "design"
-    ],
-    "image": "assets/img/portfolios/mijnboxspring.nl.jpg",
-    "thumb": "assets/img/portfolio-v2/mijnboxspring.webp",
-    "link": ""
+  "mijnboxspring": {
+    "headline": "Product choices made easier to explore.",
+    "overview": "A configurable-product experience with variant previews to help customers explore their options.",
+    "industry": "E-commerce",
+    "platform": "Web",
+    "features": [
+      {
+        "title": "Configurable products",
+        "description": ""
+      },
+      {
+        "title": "Variant previews",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "petlovelle",
-    "title": "Petlovelle",
-    "description": "Pet supplies shop with curated collections.",
-    "categories": [
-      "ecommerce",
-      "web",
-      "design"
-    ],
-    "image": "assets/img/portfolios/petlovelle.com.jpg",
-    "thumb": "assets/img/portfolio-v2/petlovelle.webp",
-    "link": ""
+  "petlovelle": {
+    "headline": "Curated shopping for pet essentials.",
+    "overview": "A pet supplies storefront presenting products through curated collections.",
+    "industry": "Pet supplies",
+    "platform": "Web",
+    "features": [
+      {
+        "title": "Curated collections",
+        "description": ""
+      },
+      {
+        "title": "Pet product storefront",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "snewbeginning-shopify",
-    "title": "SNewBeginning (Shopify)",
-    "description": "Lightweight theme with fast PDP and checkout.",
-    "categories": [
-      "shopify",
-      "ecommerce",
-      "web",
-      "design"
+  "snewbeginning-shopify": {
+    "headline": "A lightweight Shopify shopping experience.",
+    "overview": "A Shopify theme focused on responsive product detail pages and checkout.",
+    "industry": "E-commerce",
+    "technologies": [
+      "Shopify"
     ],
-    "image": "assets/img/portfolios/snewbeginnings.myshopify.com.jpg",
-    "thumb": "assets/img/portfolio-v2/snewbeginning-shopify.webp",
-    "link": ""
+    "platform": "Web",
+    "features": [
+      {
+        "title": "Product detail pages",
+        "description": ""
+      },
+      {
+        "title": "Checkout experience",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "stackkicks-alt",
-    "title": "StackKicks",
-    "description": "Sneaker store with drops, sizes, and stock alerts.",
-    "categories": [
-      "shopify",
-      "ecommerce",
-      "web",
-      "design"
+  "stackkicks-alt": {
+    "headline": "Sneaker discovery and stock visibility.",
+    "overview": "An alternate sneaker storefront showcasing drops, product sizing and stock alerts.",
+    "industry": "Footwear retail",
+    "technologies": [
+      "Shopify"
     ],
-    "image": "assets/img/portfolios/stackkicks_thumb.jpg",
-    "thumb": "assets/img/portfolio-v2/stackkicks-alt.webp",
-    "link": ""
+    "platform": "Web",
+    "features": [
+      {
+        "title": "Size selection",
+        "description": ""
+      },
+      {
+        "title": "Stock alerts",
+        "description": ""
+      },
+      {
+        "title": "Sneaker drops",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "tsck-black",
-    "title": "TSCK (Black)",
-    "description": "Bold black theme, conversion-focused layout.",
-    "categories": [
-      "ecommerce",
-      "web",
-      "design"
-    ],
-    "image": "assets/img/portfolios/tsck-thumbnail-black.jpg",
-    "thumb": "assets/img/portfolio-v2/tsck-black.webp",
-    "link": ""
+  "tsck-black": {
+    "headline": "A bold, dark storefront design.",
+    "overview": "A black-themed storefront concept with a conversion-focused layout.",
+    "industry": "E-commerce",
+    "platform": "Web"
   },
-  {
-    "slug": "tsck",
-    "title": "TSCK",
-    "description": "Modern storefront with collection highlights.",
-    "categories": [
-      "ecommerce",
-      "web",
-      "design"
-    ],
-    "image": "assets/img/portfolios/TSCK-Thumbnail.jpg",
-    "thumb": "assets/img/portfolio-v2/tsck.webp",
-    "link": ""
+  "tsck": {
+    "headline": "An organized storefront with collection highlights.",
+    "overview": "A modern storefront showcasing product collections through a structured layout.",
+    "industry": "E-commerce",
+    "platform": "Web",
+    "features": [
+      {
+        "title": "Collection highlights",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "cribbage",
-    "title": "Cribbage",
-    "description": "Cribbage Pegboard app helps track scores digitally while playing the traditional card game Cribbage.",
-    "categories": [
-      "design",
-      "game"
-    ],
-    "image": "assets/img/portfolios/cribbage/Cribbage-thumbnail.jpg",
-    "thumb": "assets/img/portfolio-v2/cribbage.webp",
-    "link": ""
+  "cribbage": {
+    "headline": "Digital scoring for a classic card game.",
+    "overview": "Cribbage Pegboard helps players track scores digitally while playing the traditional card game.",
+    "industry": "Gaming",
+    "features": [
+      {
+        "title": "Digital score tracking",
+        "description": ""
+      },
+      {
+        "title": "Cribbage gameplay companion",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "brian-beers",
-    "title": "Brian Beers",
-    "description": "Brian Beers is a franchise expert managing 40+ franchises and offering coaching to help others grow successful businesses.",
-    "categories": [
-      "design"
-    ],
-    "image": "assets/img/portfolios/brian-beers/BrianBeers-thumbnail-web.jpg",
-    "thumb": "assets/img/portfolio-v2/brian-beers.webp",
-    "link": "https://brianbeers.com/"
+  "brian-beers": {
+    "headline": "A digital presence for franchise expertise.",
+    "overview": "A showcase for Brian Beers’ franchise experience and coaching, helping audiences discover his business guidance.",
+    "industry": "Business coaching"
   },
-  {
-    "slug": "next-gen",
-    "title": "Next Gen",
-    "description": "NXTGEN Football connects Australian football players, coaches, and service providers for development and networking.",
-    "categories": [
-      "design",
-      "mobile"
-    ],
-    "image": "assets/img/portfolios/nextGen/nextGen_thumb.jpg",
-    "thumb": "assets/img/portfolio-v2/next-gen.webp",
-    "link": "https://nxtgenfootball.com.au/"
+  "next-gen": {
+    "headline": "Connecting the Australian football community.",
+    "overview": "NXTGEN Football brings players, coaches and service providers together for football development and networking.",
+    "industry": "Sports",
+    "platform": "Mobile",
+    "features": [
+      {
+        "title": "Football networking",
+        "description": ""
+      },
+      {
+        "title": "Player and coach connections",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "inside-injury",
-    "title": "Inside Injury",
-    "description": "Project interface design and web development showcase.",
-    "categories": [
-      "web"
-    ],
-    "image": "assets/img/portfolios/inside-injury/Inside_Injury_thumb.jpg",
-    "thumb": "assets/img/portfolio-v2/inside-injury.webp",
-    "link": ""
+  "inside-injury": {
+    "headline": "A project interface and web development showcase.",
+    "overview": "A digital interface design and web development project.",
+    "platform": "Web"
   },
-  {
-    "slug": "plumeo",
-    "title": "Plumeo",
-    "description": "It helps children improve writing skills through engaging, expert-designed educational tools and activities.",
-    "categories": [
-      "design",
-      "web"
-    ],
-    "image": "assets/img/portfolios/plumeo/plumeo_thumb.jpg",
-    "thumb": "assets/img/portfolio-v2/plumeo.webp",
-    "link": "https://plumeo.co/"
+  "plumeo": {
+    "headline": "Helping children build writing skills.",
+    "overview": "Plumeo provides engaging educational tools and activities to support children learning to write.",
+    "industry": "Education",
+    "platform": "Web",
+    "features": [
+      {
+        "title": "Writing skill development",
+        "description": ""
+      },
+      {
+        "title": "Educational activities",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "royal-canin-spin-win",
-    "title": "Royal Canin (Spin & Win)",
-    "description": "Royal Canin provides tailored nutrition for dogs and cats, promoting their health and well-being.",
-    "categories": [
-      "web"
-    ],
-    "image": "assets/img/portfolios/royal-canin.jpg",
-    "thumb": "assets/img/portfolio-v2/royal-canin-spin-win.webp",
-    "link": "https://www.royalcanin.com/in"
+  "royal-canin-spin-win": {
+    "headline": "An interactive brand promotion showcase.",
+    "overview": "A spin-and-win project associated with Royal Canin, a brand focused on tailored pet nutrition.",
+    "industry": "Pet nutrition",
+    "platform": "Web"
   },
-  {
-    "slug": "the-forever-files",
-    "title": "The Forever Files",
-    "description": "Organize and store children's keepsakes, memories, and milestones in personalized, long-lasting boxes.",
-    "categories": [
-      "web"
-    ],
-    "image": "assets/img/portfolios/forever/forever-files_thumb.jpg",
-    "thumb": "assets/img/portfolio-v2/the-forever-files.webp",
-    "link": ""
+  "the-forever-files": {
+    "headline": "A thoughtful way to preserve childhood memories.",
+    "overview": "The Forever Files presents personalized boxes designed for organizing keepsakes, memories and milestones.",
+    "industry": "Retail & keepsakes",
+    "platform": "Web"
   },
-  {
-    "slug": "maxpho",
-    "title": "Maxpho",
-    "description": "Maxpho offers eCommerce management solutions for optimizing online sales across various platforms.",
-    "categories": [
-      "web"
-    ],
-    "image": "assets/img/portfolios/Maxpho/Maxpho_thumbnail.jpg",
-    "thumb": "assets/img/portfolio-v2/maxpho.webp",
-    "link": "https://www.maxpho.com/ecommerce/"
+  "maxpho": {
+    "headline": "Managing e-commerce across multiple platforms.",
+    "overview": "Maxpho offers e-commerce management solutions focused on optimizing online sales across different platforms.",
+    "industry": "E-commerce management",
+    "platform": "Web"
   },
-  {
-    "slug": "round-app",
-    "title": "Round App",
-    "description": "RoundApp rewards users for watching targeted ads from their favorite brands, providing extra monthly income.",
-    "categories": [
-      "web"
-    ],
-    "image": "assets/img/portfolios/roundapp/RoundApp_thumbnail.jpg",
-    "thumb": "assets/img/portfolio-v2/round-app.webp",
-    "link": "https://roundapp.it/"
+  "round-app": {
+    "headline": "An ad-engagement experience for users.",
+    "overview": "RoundApp rewards users for watching targeted advertisements from their favorite brands.",
+    "industry": "Advertising & rewards",
+    "platform": "Web"
   },
-  {
-    "slug": "jobs-and-vacancies-app",
-    "title": "Jobs and Vacancies App",
-    "description": "Job discovery and vacancies application.",
-    "categories": [
-      "design"
-    ],
-    "image": "assets/img/portfolios/Job-App.jpg",
-    "thumb": "assets/img/portfolio-v2/jobs-and-vacancies-app.webp",
-    "link": ""
+  "jobs-and-vacancies-app": {
+    "headline": "A dedicated experience for job discovery.",
+    "overview": "A mobile application focused on job discovery and vacancies.",
+    "industry": "Recruitment",
+    "features": [
+      {
+        "title": "Job discovery",
+        "description": ""
+      },
+      {
+        "title": "Vacancy browsing",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "blushbar",
-    "title": "Blushbar",
-    "description": "Hair salon and spa web application.",
-    "categories": [
-      "web",
-      "design"
+  "blushbar": {
+    "headline": "An elegant digital experience for beauty and wellness.",
+    "overview": "BlushBar showcases luxury beauty services in an approachable digital experience, helping clients discover treatments and book appointments on desktop or mobile.",
+    "objective": "Present the salon's service range with a clean, sophisticated visual identity and accessible navigation across devices.",
+    "features": [
+      {
+        "title": "Service exploration",
+        "description": "Thoughtfully organized treatment offerings with clear imagery and typography."
+      },
+      {
+        "title": "Responsive experience",
+        "description": "A compact mobile layout with simplified navigation and larger controls."
+      },
+      {
+        "title": "Appointment access",
+        "description": "An experience designed around browsing services and booking appointments."
+      }
     ],
-    "image": "assets/img/portfolios/blushbar_thumb.jpg",
-    "thumb": "assets/img/portfolio-v2/blushbar.webp",
-    "link": "blushbar-case-study.php"
+    "platform": "Desktop & mobile web",
+    "industry": "Beauty & wellness",
+    "technologies": [
+      "React",
+      "Node.js",
+      "UI/UX Design"
+    ],
+    "duration": "2 months",
+    "gallery": [
+      {
+        "image": "assets/img/portfolios/blushbar/blushbar1.jpg",
+        "caption": "Project artwork"
+      },
+      {
+        "image": "assets/img/portfolios/blushbar/blushbar2.jpg",
+        "caption": "Project artwork"
+      },
+      {
+        "image": "assets/img/portfolios/blushbar/blushbar3.jpg",
+        "caption": "Interface showcase"
+      },
+      {
+        "image": "assets/img/portfolios/blushbar/blushbar6.jpg",
+        "caption": "Interface showcase"
+      }
+    ]
   },
-  {
-    "slug": "level-up",
-    "title": "Level Up",
-    "description": "Web application and interface design.",
-    "categories": [
-      "web",
-      "design"
+  "level-up": {
+    "headline": "Connecting customers with skilled service providers.",
+    "overview": "LevelUP brings home maintenance and improvement services into a single digital platform, connecting customers with professionals in plumbing, carpentry, electrical work, cleaning, painting and beauty services.",
+    "objective": "Simplify the process of finding and booking service providers, making a wide range of home services accessible from desktop and mobile.",
+    "features": [
+      {
+        "title": "Service discovery",
+        "description": "Organized service categories with interactive menus and clear service information."
+      },
+      {
+        "title": "Booking experience",
+        "description": "A user-friendly interface designed to help customers locate and book professionals."
+      },
+      {
+        "title": "Cross-platform access",
+        "description": "A web experience and mobile apps for iOS and Android."
+      }
     ],
-    "image": "assets/img/portfolios/levelUp-admin.jpg",
-    "thumb": "assets/img/portfolio-v2/level-up.webp",
-    "link": "level-up-case-study.php"
+    "platform": "Web, iOS & Android",
+    "industry": "Home services",
+    "technologies": [
+      "React",
+      "Next.js",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "AWS"
+    ],
+    "gallery": [
+      {
+        "image": "assets/img/portfolios/levelup/Levelup-1.jpg",
+        "caption": "Web interface"
+      },
+      {
+        "image": "assets/img/portfolios/levelup/Levelup-2.jpg",
+        "caption": "Web experience"
+      },
+      {
+        "image": "assets/img/portfolios/levelup/LevelupMobile.jpg",
+        "caption": "Mobile application"
+      },
+      {
+        "image": "assets/img/portfolios/levelup/LevelUpMobile-2.jpg",
+        "caption": "Mobile screens"
+      }
+    ]
   },
-  {
-    "slug": "hi-me-dating-app",
-    "title": "Hi Me Dating App",
-    "description": "Mobile dating app interface.",
-    "categories": [
-      "mobile",
-      "design"
-    ],
-    "image": "assets/img/portfolios/Hi-ME-Dating-App.jpg",
-    "thumb": "assets/img/portfolio-v2/hi-me-dating-app.webp",
-    "link": ""
+  "hi-me-dating-app": {
+    "headline": "A mobile-first dating interface.",
+    "overview": "A mobile dating application interface design showcase.",
+    "industry": "Dating & social",
+    "platform": "Mobile"
   },
-  {
-    "slug": "hostetler-woodworks",
-    "title": "Hostetler Woodworks",
-    "description": "HTC offers outdoor furniture, specializing in durable, handcrafted pieces like gliders, chairs, and tables",
-    "categories": [
-      "web"
-    ],
-    "image": "assets/img/portfolios/HTC_thumb.jpg",
-    "thumb": "assets/img/portfolio-v2/hostetler-woodworks.webp",
-    "link": ""
+  "hostetler-woodworks": {
+    "headline": "Showcasing handcrafted outdoor furniture.",
+    "overview": "A project showcase for outdoor furniture including handcrafted gliders, chairs and tables.",
+    "industry": "Furniture retail",
+    "platform": "Web"
   },
-  {
-    "slug": "botico-organics",
-    "title": "Botico Organics",
-    "description": "Botico Organics offers natural, vegan, and cruelty-free skincare and grooming products tailored for men.",
-    "categories": [
-      "web",
-      "design"
-    ],
-    "image": "assets/img/portfolios/BoticoOrganic.jpg",
-    "thumb": "assets/img/portfolio-v2/botico-organics.webp",
-    "link": "https://www.boticoorganics.com/"
+  "botico-organics": {
+    "headline": "A digital storefront for natural grooming.",
+    "overview": "Botico Organics showcases natural, vegan and cruelty-free skincare and grooming products for men.",
+    "industry": "Beauty & grooming",
+    "platform": "Web"
   },
-  {
-    "slug": "funding-donation-platform-for-kids",
-    "title": "Funding Donation platform for kids",
-    "description": "Project showcase.",
-    "categories": [
-      "web"
-    ],
-    "image": "assets/img/portfolios/mini-heart_thumb.jpg",
-    "thumb": "assets/img/portfolio-v2/funding-donation-platform-for-kids.webp",
-    "link": "https://minihearts.org/"
+  "funding-donation-platform-for-kids": {
+    "headline": "A digital showcase for a children’s donation platform.",
+    "overview": "A fundraising and donation platform project focused on children.",
+    "industry": "Nonprofit & fundraising",
+    "platform": "Web"
   },
-  {
-    "slug": "big-billion-exchange",
-    "title": "Big Billion Exchange",
-    "description": "Blockchain exchange interface.",
-    "categories": [
-      "blockchain"
-    ],
-    "image": "assets/img/portfolios/blockchain-development.jpg",
-    "thumb": "assets/img/portfolio-v2/big-billion-exchange.webp",
-    "link": ""
+  "big-billion-exchange": {
+    "headline": "An interface for a blockchain exchange.",
+    "overview": "A blockchain exchange interface design showcase.",
+    "industry": "Blockchain"
   },
-  {
-    "slug": "mazakins-kids-learning-app",
-    "title": "Mazakins Kids Learning App",
-    "description": "Educational mobile app for children.",
-    "categories": [
-      "mobile"
-    ],
-    "image": "assets/img/portfolios/Mazakins-kids.jpg",
-    "thumb": "assets/img/portfolio-v2/mazakins-kids-learning-app.webp",
-    "link": ""
+  "mazakins-kids-learning-app": {
+    "headline": "Mobile learning for young audiences.",
+    "overview": "An educational mobile app designed for children.",
+    "industry": "Education",
+    "platform": "Mobile"
   },
-  {
-    "slug": "live-streaming-app",
-    "title": "Live Streaming App",
-    "description": "Streaming application interface.",
-    "categories": [
-      "design"
-    ],
-    "image": "assets/img/portfolios/Live-streaming-music-app.jpg",
-    "thumb": "assets/img/portfolio-v2/live-streaming-app.webp",
-    "link": ""
+  "live-streaming-app": {
+    "headline": "A mobile interface for live streaming.",
+    "overview": "A streaming application interface design showcase.",
+    "industry": "Streaming media"
   },
-  {
-    "slug": "litcustom-tshirt-design-app",
-    "title": "LitCustom Tshirt Design app",
-    "description": "Custom T-shirt design mobile app.",
-    "categories": [
-      "mobile"
-    ],
-    "image": "assets/img/portfolios/Liston-App.jpg",
-    "thumb": "assets/img/portfolio-v2/litcustom-tshirt-design-app.webp",
-    "link": ""
+  "litcustom-tshirt-design-app": {
+    "headline": "Custom T-shirt design on mobile.",
+    "overview": "A mobile application focused on designing custom T-shirts.",
+    "industry": "Custom apparel",
+    "platform": "Mobile"
   },
-  {
-    "slug": "payroll-and-hr-operations-management-saas-product",
-    "title": "PayRoll and HR Operations Management SaaS Product",
-    "description": "Payroll and HR operations management application.",
-    "categories": [
-      "saas",
-      "mobile"
-    ],
-    "image": "assets/img/portfolios/Payroll.jpg",
-    "thumb": "assets/img/portfolio-v2/payroll-and-hr-operations-management-saas-product.webp",
-    "link": ""
+  "payroll-and-hr-operations-management-saas-product": {
+    "headline": "Payroll and HR operations in a SaaS experience.",
+    "overview": "A SaaS application for payroll and human resources operations management.",
+    "industry": "HR technology",
+    "platform": "Mobile",
+    "features": [
+      {
+        "title": "Payroll management",
+        "description": ""
+      },
+      {
+        "title": "HR operations",
+        "description": ""
+      }
+    ]
   },
-  {
-    "slug": "level-up-mobile-app",
-    "title": "Level Up Mobile App",
-    "description": "Mobile application showcase.",
-    "categories": [
-      "mobile"
-    ],
-    "image": "assets/img/portfolios/Level-Up-Mobile.jpg",
-    "thumb": "assets/img/portfolio-v2/level-up-mobile-app.webp",
-    "link": ""
+  "level-up-mobile-app": {
+    "headline": "The Level Up mobile experience.",
+    "overview": "A mobile application showcase from the Level Up project.",
+    "platform": "Mobile"
   },
-  {
-    "slug": "quiz-app",
-    "title": "Quiz App",
-    "description": "Quiz mobile application.",
-    "categories": [
-      "mobile"
-    ],
-    "image": "assets/img/portfolios/app_thumb.jpg",
-    "thumb": "assets/img/portfolio-v2/quiz-app.webp",
-    "link": ""
+  "quiz-app": {
+    "headline": "A mobile quiz experience.",
+    "overview": "A mobile application focused on quizzes.",
+    "industry": "Education & entertainment",
+    "platform": "Mobile"
   },
-  {
-    "slug": "e-commerce-email-template",
-    "title": "E-commerce Email Template",
-    "description": "Responsive promotional email for campaigns and transactional flows.",
-    "categories": [
-      "ecommerce",
-      "design"
-    ],
-    "image": "assets/img/portfolios/caron-email-template.png",
-    "thumb": "assets/img/portfolio-v2/e-commerce-email-template.webp",
-    "link": ""
+  "e-commerce-email-template": {
+    "headline": "Promotional emails designed for commerce.",
+    "overview": "A responsive promotional email template for campaigns and transactional flows.",
+    "industry": "E-commerce marketing",
+    "features": [
+      {
+        "title": "Responsive email layout",
+        "description": ""
+      },
+      {
+        "title": "Campaign and transactional flows",
+        "description": ""
+      }
+    ]
   }
-]
+}

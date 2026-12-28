@@ -15,10 +15,6 @@ $ciCat = ci_pf_escape($ciLabels[$p['categories'][0] ?? ''] ?? 'Digital project')
     <span class="ci-pf-category"><?= $ciCat ?></span>
     <h3><?= $ciTitle ?></h3>
     <p><?= ci_pf_escape($p['description'] ?? '') ?></p>
-    <?php if ($ciLink): ?>
-      <a class="ci-pf-card-link" href="<?= ci_pf_escape(ci_pf_detail($p)) ?>">View project <span aria-hidden="true">↗</span></a>
-    <?php else: ?>
-      <button class="ci-pf-card-link" type="button" data-pf-preview="<?= $ciImage ?>" data-pf-title="<?= $ciTitle ?>">View artwork <span aria-hidden="true">⤢</span></button>
-    <?php endif; ?>
+    <a class="ci-pf-card-link" href="<?= ci_pf_escape(ci_pf_detail($p)) ?>">View project <span aria-hidden="true">↗</span></a>
   </div>
 </article>
