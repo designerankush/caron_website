@@ -70,9 +70,9 @@
     ]
   },
   "stack-kicks": {
-    "headline": "A storefront built around sneaker drops.",
+    "headline": "Premium sporty design featuring navy and yellow branding, sneaker display boxes, and desktop and mobile Shopify mockups.",
     "overview": "Premium sporty design featuring navy and yellow branding, sneaker display boxes, and desktop and mobile Shopify mockups.",
-    "industry": "Footwear retail",
+    "industry": "Sneaker retail",
     "technologies": [
       "Shopify",
       "Liquid",
@@ -97,8 +97,8 @@
     "website_url": "https://stackkicks.nl/",
     "gallery": [
       {
-        "image": "assets/img/portfolio-v2/stackkicks-thumbnail.webp",
-        "caption": "PetLovelle storefront showcase"
+        "image": "assets/img/portfolio-v2/stack-kicks.webp",
+        "caption": "Stack Kick storefront showcase"
       },
       {
         "image": "assets/img/portfolio-v2/stackkicks-thumb.webp",
