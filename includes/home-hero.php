@@ -19,9 +19,8 @@
                 </h1>
 
                 <p class="ci-hero__description">
-                    We design and develop <strong>high-performance digital products.</strong>
-                    From SaaS &amp; AI to mobile, blockchain &amp; games.
-                    <strong>120+ products shipped.</strong> Built to scale with your business.
+                    Your global partner for <strong>software development and IT solutions.</strong>
+                    We engineer scalable web, mobile, SaaS, eCommerce and AI-powered digital products built to accelerate business growth.
                 </p>
 
                 <div class="ci-hero__actions">
