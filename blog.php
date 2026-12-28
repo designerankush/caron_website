@@ -1,30 +1,48 @@
 <?php
-require_once __DIR__.'/includes/blog-data.php';
-$posts = ci_blog_all();
-$q = ci_blog_param('q'); $category = ci_blog_param('category');
-$categories = [];
-foreach($posts as $p) $categories[$p['category']] = ($categories[$p['category']] ?? 0)+1;
-ksort($categories);
-if (!isset($categories[$category])) $category = '';
-$filtered = array_values(array_filter($posts,function($p) use($q,$category) {
-    if ($category !== '' && $p['category'] !== $category) return false;
-    return $q === '' || stripos($p['title'].' '.$p['excerpt'].' '.$p['category'].' '.implode(' ',$p['tags']), $q) !== false;
-}));
-$featured=null;
-if ($q==='' && $category==='' && $posts) {
-    foreach($posts as $p) if($p['featured']) { $featured=$p; break; }
-    if (!$featured) $featured=$posts[0];
-    if (count($posts)>1) $filtered=array_values(array_filter($filtered,function($p)use($featured){return $p['slug']!==$featured['slug'];}));
-}
-$perPage=6; $total=count($filtered); $pages=max(1,(int)ceil($total/$perPage));
-$page=max(1,min($pages,(int)ci_blog_param('page')));
-if ($page!==1) $featured=null;
-$paged=array_slice($filtered,($page-1)*$perPage,$perPage);
-$page_title='Technology Insights & Blog | Caron Infotech';
-$meta_description='Explore practical perspectives on software development, SaaS, design, AI, mobile apps and digital innovation from Caron Infotech.';
-include 'includes/header.php';
+    require_once __DIR__.'/includes/blog-data.php';
+    $posts = ci_blog_all();
+    $q = ci_blog_param('q'); $category = ci_blog_param('category');
+    $categories = [];
+    foreach($posts as $p) $categories[$p['category']] = ($categories[$p['category']] ?? 0)+1;
+    ksort($categories);
+    if (!isset($categories[$category])) $category = '';
+    $filtered = array_values(array_filter($posts,function($p) use($q,$category) {
+        if ($category !== '' && $p['category'] !== $category) return false;
+        return $q === '' || stripos($p['title'].' '.$p['excerpt'].' '.$p['category'].' '.implode(' ',$p['tags']), $q) !== false;
+    }));
+    $featured=null;
+    if ($q==='' && $category==='' && $posts) {
+        foreach($posts as $p) if($p['featured']) { $featured=$p; break; }
+        if (!$featured) $featured=$posts[0];
+        if (count($posts)>1) $filtered=array_values(array_filter($filtered,function($p)use($featured){return $p['slug']!==$featured['slug'];}));
+    }
+    $perPage=6; $total=count($filtered); $pages=max(1,(int)ceil($total/$perPage));
+    $page=max(1,min($pages,(int)ci_blog_param('page')));
+    if ($page!==1) $featured=null;
+    $paged=array_slice($filtered,($page-1)*$perPage,$perPage);
+
+    $page_title = 'Technology Insights & Blog | Caron Infotech';
+    $meta_description = 'Explore practical perspectives on software development, SaaS, design, AI, mobile apps and digital innovation from Caron Infotech.';
+
+    // Dynamic canonical URL
+    $canonical = 'https://caroninfotech.com'
+        . ci_blog_list_url($q, $category, $page);
+
+    // Unique pagination title
+    if ($page > 1) {
+        $page_title = 'Technology Insights - Page '
+            . $page . ' | Caron Infotech';
+    }
+
+    // Prevent indexing of internal search and filtered listings
+    if ($q !== '' || $category !== '') {
+        $meta_robots = 'noindex, follow';
+    }
+
+    include 'includes/header.php';
 ?>
-<link rel="stylesheet" href="/assets/css/blog-v2.css?v=1">
+
+<link rel="stylesheet" href="/assets/css/blog-v2.css">
 <main class="ci-blog">
     <section class="ci-blog-hero">
         <div class="container">

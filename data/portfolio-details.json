@@ -1,5 +1,7 @@
 {
   "pretty-orange": {
+    "meta_title": "Pretty Orange Shopify Development | Caron Infotech",
+    "meta_description": "Explore Caron Infotech's Shopify development work for Pretty Orange, featuring custom collection filters, multilingual functionality and enhanced shopping experiences.",
     "headline": "A fully customized Shopify experience for personalized stationery.",
     "overview": "Pretty Orange is a Dutch personalized stationery and printing brand offering birth announcement cards, invitations and custom designs. The project brings together a bespoke Shopify theme, a responsive shopping experience and custom frontend and backend integrations supporting the journey from product discovery and personalization to ordering.",
     "objective": "Create a flexible, brand-aligned Shopify storefront that makes personalized products easy to discover, configure and purchase while giving the business greater control over its content, product catalog and commerce workflows.",
@@ -81,6 +83,8 @@
     ]
   },
   "power-source-health": {
+    "meta_title": "A modern e-commerce experience for everyday wellness.",
+    "meta_description": "Power Source Health is an online wellness and personal care store that brings supplements, beauty products and self-care essentials into one Shopify shopping experience. Its storefront combines lifestyle imagery, goal-based product discovery and organized collections.",
     "headline": "A modern e-commerce experience for everyday wellness.",
     "overview": "Power Source Health is an online wellness and personal care store that brings supplements, beauty products and self-care essentials into one Shopify shopping experience. Its storefront combines lifestyle imagery, goal-based product discovery and organized collections.",
     "objective": "Create an approachable online shopping experience that makes wellness products easy to discover, compare and purchase across devices.",
@@ -142,6 +146,8 @@
     ]
   },
   "one-stop-shop": {
+    "meta_title": "Fitness gear for every goal.",
+    "meta_description": "A Shopify fitness gear store designed around desktop and mobile shopping experiences.",
     "headline": "Fitness gear for every goal.",
     "overview": "A Shopify fitness gear store designed around desktop and mobile shopping experiences.",
     "industry": "Fitness retail",
@@ -159,6 +165,8 @@
     ]
   },
   "flashmail": {
+    "meta_title": "Email delivery and automation for commerce.",
+    "meta_description": "An e-commerce email delivery platform focused on bringing email operations and automation together.",
     "headline": "Email delivery and automation for commerce.",
     "overview": "An e-commerce email delivery platform focused on bringing email operations and automation together.",
     "industry": "E-commerce & email automation",
@@ -175,6 +183,8 @@
     ]
   },
   "in-the-car": {
+    "meta_title": "On-demand mobility at your fingertips.",
+    "meta_description": "A mobility and travel app offering car services, ride tracking and a booking experience.",
     "headline": "On-demand mobility at your fingertips.",
     "overview": "A mobility and travel app offering car services, ride tracking and a booking experience.",
     "industry": "Mobility & travel",
@@ -195,6 +205,8 @@
     ]
   },
   "stack-kicks": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "Premium sporty design featuring navy and yellow branding, sneaker display boxes, and desktop and mobile Shopify mockups.",
     "overview": "Premium sporty design featuring navy and yellow branding, sneaker display boxes, and desktop and mobile Shopify mockups.",
     "industry": "Sneaker retail",
@@ -232,6 +244,8 @@
     ]
   },
   "tequila-pos": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "Connecting multi-restaurant point-of-sale operations.",
     "overview": "A point-of-sale system for multiple restaurants with e-commerce integration.",
     "industry": "Food service & hospitality",
@@ -252,6 +266,8 @@
     ]
   },
   "war-game-simulator": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "Strategic simulation with multiplayer gameplay.",
     "overview": "A strategy simulation game combining realistic scenarios and multiplayer mode.",
     "industry": "Gaming",
@@ -267,6 +283,8 @@
     ]
   },
   "4dfitness": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "Fitness products and bundled offers.",
     "overview": "An online fitness product storefront showcasing promotions and bundled offers.",
     "industry": "Fitness retail",
@@ -283,6 +301,8 @@
     ]
   },
   "filtary": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "A streamlined product browsing experience.",
     "overview": "A storefront with a clean product grid, filtering and quick-cart functionality.",
     "industry": "E-commerce",
@@ -299,6 +319,8 @@
     ]
   },
   "mijnboxspring": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "Product choices made easier to explore.",
     "overview": "A configurable-product experience with variant previews to help customers explore their options.",
     "industry": "E-commerce",
@@ -315,6 +337,8 @@
     ]
   },
   "snewbeginning-shopify": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "A lightweight Shopify shopping experience.",
     "overview": "A Shopify theme focused on responsive product detail pages and checkout.",
     "industry": "E-commerce",
@@ -332,6 +356,8 @@
     ]
   },
   "tsck": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "An organized storefront with collection highlights.",
     "overview": "A world where curiosity, innovation and science drive progress, creating a better future for all.",
     "industry": "Event Management",
@@ -355,6 +381,8 @@
     ]
   },
   "cribbage": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "Digital scoring for a classic card game.",
     "overview": "Cribbage Pegboard helps players track scores digitally while playing the traditional card game.",
     "industry": "Gaming",
@@ -370,11 +398,15 @@
     ]
   },
   "brian-beers": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "A digital presence for franchise expertise.",
     "overview": "A showcase for Brian Beers’ franchise experience and coaching, helping audiences discover his business guidance.",
     "industry": "Business coaching"
   },
   "next-gen": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "Connecting the Australian football community.",
     "overview": "NXTGEN Football brings players, coaches and service providers together for football development and networking.",
     "industry": "Sports",
@@ -391,11 +423,15 @@
     ]
   },
   "inside-injury": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "A project interface and web development showcase.",
     "overview": "A digital interface design and web development project.",
     "platform": "Web"
   },
   "plumeo": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "Helping children build writing skills.",
     "overview": "Plumeo provides engaging educational tools and activities to support children learning to write.",
     "industry": "Education",
@@ -412,30 +448,40 @@
     ]
   },
   "royal-canin-spin-win": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "An interactive brand promotion showcase.",
     "overview": "A spin-and-win project associated with Royal Canin, a brand focused on tailored pet nutrition.",
     "industry": "Pet nutrition",
     "platform": "Web"
   },
   "the-forever-files": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "A thoughtful way to preserve childhood memories.",
     "overview": "The Forever Files presents personalized boxes designed for organizing keepsakes, memories and milestones.",
     "industry": "Retail & keepsakes",
     "platform": "Web"
   },
   "maxpho": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "Managing e-commerce across multiple platforms.",
     "overview": "Maxpho offers e-commerce management solutions focused on optimizing online sales across different platforms.",
     "industry": "E-commerce management",
     "platform": "Web"
   },
   "round-app": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "An ad-engagement experience for users.",
     "overview": "RoundApp rewards users for watching targeted advertisements from their favorite brands.",
     "industry": "Advertising & rewards",
     "platform": "Web"
   },
   "jobs-and-vacancies-app": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "A dedicated experience for job discovery.",
     "overview": "A mobile application focused on job discovery and vacancies.",
     "industry": "Recruitment",
@@ -451,6 +497,8 @@
     ]
   },
   "blushbar": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "An elegant digital experience for beauty and wellness.",
     "overview": "BlushBar showcases luxury beauty services in an approachable digital experience, helping clients discover treatments and book appointments on desktop or mobile.",
     "objective": "Present the salon's service range with a clean, sophisticated visual identity and accessible navigation across devices.",
@@ -492,6 +540,8 @@
     ]
   },
   "level-up": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "Connecting customers with skilled service providers.",
     "overview": "LevelUP brings home maintenance and improvement services into a single digital platform, connecting customers with professionals in plumbing, carpentry, electrical work, cleaning, painting and beauty services.",
     "objective": "Simplify the process of finding and booking service providers, making a wide range of home services accessible from desktop and mobile.",
@@ -539,52 +589,70 @@
     ]
   },
   "hi-me-dating-app": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "A mobile-first dating interface.",
     "overview": "A mobile dating application interface design showcase.",
     "industry": "Dating & social",
     "platform": "Mobile"
   },
   "hostetler-woodworks": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "Showcasing handcrafted outdoor furniture.",
     "overview": "A project showcase for outdoor furniture including handcrafted gliders, chairs and tables.",
     "industry": "Furniture retail",
     "platform": "Web"
   },
   "botico-organics": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "A digital storefront for natural grooming.",
     "overview": "Botico Organics showcases natural, vegan and cruelty-free skincare and grooming products for men.",
     "industry": "Beauty & grooming",
     "platform": "Web"
   },
   "funding-donation-platform-for-kids": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "A digital showcase for a children’s donation platform.",
     "overview": "A fundraising and donation platform project focused on children.",
     "industry": "Nonprofit & fundraising",
     "platform": "Web"
   },
   "big-billion-exchange": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "An interface for a blockchain exchange.",
     "overview": "A blockchain exchange interface design showcase.",
     "industry": "Blockchain"
   },
   "mazakins-kids-learning-app": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "Mobile learning for young audiences.",
     "overview": "An educational mobile app designed for children.",
     "industry": "Education",
     "platform": "Mobile"
   },
   "live-streaming-app": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "A mobile interface for live streaming.",
     "overview": "A streaming application interface design showcase.",
     "industry": "Streaming media"
   },
   "litcustom-tshirt-design-app": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "Custom T-shirt design on mobile.",
     "overview": "A mobile application focused on designing custom T-shirts.",
     "industry": "Custom apparel",
     "platform": "Mobile"
   },
   "payroll-and-hr-operations-management-saas-product": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "Payroll and HR operations in a SaaS experience.",
     "overview": "A SaaS application for payroll and human resources operations management.",
     "industry": "HR technology",
@@ -601,17 +669,23 @@
     ]
   },
   "level-up-mobile-app": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "The Level Up mobile experience.",
     "overview": "A mobile application showcase from the Level Up project.",
     "platform": "Mobile"
   },
   "quiz-app": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "A mobile quiz experience.",
     "overview": "A mobile application focused on quizzes.",
     "industry": "Education & entertainment",
     "platform": "Mobile"
   },
   "novusyes": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "A smarter shopping experience for modern pet owners.",
     "overview": "Novusyes is a Shopify-powered e-commerce platform offering smart pet technology, automatic feeders, water fountains, interactive toys, grooming accessories and everyday essentials for cats and dogs.",
     "objective": "Deliver an intuitive online shopping experience that simplifies product discovery and purchasing.",
@@ -662,6 +736,8 @@
     ]
   },
   "petlovelle": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "A better shopping experience for pet lovers.",
     "overview": "PetLovelle is a Shopify-powered e-commerce platform offering pet care essentials, grooming products, toys, comfortable bedding, strollers, carriers and lifestyle accessories for cats and dogs.",
     "objective": "Create an engaging online shopping experience that simplifies product discovery, improves navigation and provides a convenient purchasing journey across desktop and mobile devices.",
@@ -714,6 +790,8 @@
     ]
   },
   "fragrance-fables": {
+    "meta_title": "",
+    "meta_description": "",
     "headline": "A luxury digital shopping experience inspired by the art of fragrance.",
     "overview": "Fragrance Fables is a Canadian online perfume store featuring curated Middle Eastern fragrances. Its Shopify storefront combines immersive product photography, elegant visual storytelling and intuitive navigation to create an engaging shopping experience.",
     "objective": "Create a premium digital shopping experience that reflects the brand's identity, simplifies fragrance discovery and provides a seamless path from product exploration to checkout.",

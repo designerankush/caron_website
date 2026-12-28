@@ -47,8 +47,20 @@
   $related=array_filter($projects,static fn($p)=>$p['slug']!==$slug);
   usort($related,static fn($a,$b)=>count(array_intersect($b['categories'],$project['categories']))<=>count(array_intersect($a['categories'],$project['categories'])));
   $related=array_slice($related,0,3);
-  $page_title=$title.' | Caron Infotech Portfolio';
-  $meta_description=$project['description']??$headline;
+  
+  // Dynamic portfolio SEO
+  $page_title = !empty($detail['meta_title'])
+  ? $detail['meta_title']
+  : $title . ' | Caron Infotech Portfolio';
+
+  $meta_description = !empty($detail['meta_description'])
+  ? $detail['meta_description']
+  : ($project['description'] ?? $headline);
+
+  // Project-specific canonical URL
+  $canonical = 'https://caroninfotech.com'
+  . ci_pf_detail($project);
+
   $og_image='https://caroninfotech.com/'.ltrim($project['thumb'],'/');
   include __DIR__.'/includes/header.php';
 ?>
