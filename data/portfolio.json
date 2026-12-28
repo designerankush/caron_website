@@ -105,20 +105,7 @@
     "image": "assets/img/portfolios/4DFitness-thumbnail.jpg",
     "thumb": "assets/img/portfolio-v2/4dfitness.webp",
     "link": ""
-  },
-  {
-    "slug": "4dfitness-alt",
-    "title": "4DFitness (Alt)",
-    "description": "Alternate layout highlighting product discovery.",
-    "categories": [
-      "ecommerce",
-      "web",
-      "design"
-    ],
-    "image": "assets/img/portfolios/4DFitness-thumbnail2.jpg",
-    "thumb": "assets/img/portfolio-v2/4dfitness-alt.webp",
-    "link": ""
-  },
+  }, 
   {
     "slug": "filtary",
     "title": "Filtary",
@@ -171,20 +158,7 @@
     "image": "assets/img/portfolios/snewbeginnings.myshopify.com.jpg",
     "thumb": "assets/img/portfolio-v2/snewbeginning-shopify.webp",
     "link": ""
-  }, 
-  {
-    "slug": "tsck-black",
-    "title": "TSCK (Black)",
-    "description": "Bold black theme, conversion-focused layout.",
-    "categories": [
-      "ecommerce",
-      "web",
-      "design"
-    ],
-    "image": "assets/img/portfolios/tsck-thumbnail-black.jpg",
-    "thumb": "assets/img/portfolio-v2/tsck-black.webp",
-    "link": ""
-  },
+  },  
   {
     "slug": "tsck",
     "title": "TSCK",
