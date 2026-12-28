@@ -218,7 +218,7 @@
               <div class="cs-portfolio_hover"></div>
               <div class="cs-portfolio_bg" data-src=""></div>
               <div class="cs-portfolio_bg">
-                <img src="/assets/img/portfolios/Mazakins-kids.jpg" alt="Moodsters" loading="lazy" decoding="async">
+                <img src="/assets/img/portfolios/Mazakins-kids.jpg" width="1200" height="730" alt="Moodsters" loading="lazy" decoding="async">
               </div>
               <div class="cs-portfolio_info">
                 <div class="cs-portfolio_info_bg cs-accent_bg"></div>
@@ -232,7 +232,7 @@
             <a href="portfolio.php" class="cs-portfolio cs-style1 cs-bg">
               <div class="cs-portfolio_hover"></div>
               <div class="cs-portfolio_bg">
-                <img src="/assets/img/portfolios/plumeo/plumeo_thumb.jpg" alt="Plumeo" width="842" height="512" loading="lazy" decoding="async">
+                <img src="/assets/img/portfolios/plumeo/plumeo.webp" alt="Plumeo" width="1000" height="608" loading="lazy" decoding="async">
               </div>
               <div class="cs-portfolio_bg" data-src=""></div>
               <div class="cs-portfolio_info">
@@ -247,7 +247,7 @@
             <a href="level-up-case-study.php" class="cs-portfolio cs-style1 cs-bg">
               <div class="cs-portfolio_hover"></div>
               <div class="cs-portfolio_bg">
-                <img src="/assets/img/portfolios/Level-Up-Mobile.jpg" alt="Level Up" width="842" height="512" loading="lazy" decoding="async">
+                <img src="/assets/img/portfolios/Level-Up-Mobile.jpg" alt="Level Up" width="1200" height="730" loading="lazy" decoding="async">
               </div>
               <div class="cs-portfolio_bg" data-src=""></div>
               <div class="cs-portfolio_info">
@@ -322,7 +322,7 @@
           </div>
           <div class="col-md-7 col-xl-8 case_study_thumb">
             <figure class="mb-0 w-100">
-              <img src="/assets/img/portfolios/mini-heart_thumb.jpg" alt="Mini Heart" width="400" height="400"
+              <img src="/assets/img/portfolios/mini-heart_thumb.jpg" alt="Mini Heart" width="1098" height="668"
                 class="w-100" loading="lazy" decoding="async">
             </figure>
           </div>
@@ -360,8 +360,8 @@
           </div>
           <div class="col-lg-7 col-xl-8 case_study_thumb order-lg-1">
             <figure class="mb-0 w-100">
-              <img src="/assets/img/portfolios/blockchain-development.jpg" alt="Blockchain Development" width="400"
-                height="400" class="w-100" loading="lazy" decoding="async">
+              <img src="/assets/img/portfolios/blockchain-development.jpg" alt="Blockchain Development" width="1200"
+                height="730" class="w-100" loading="lazy" decoding="async">
             </figure>
           </div>
         </div>
@@ -393,7 +393,7 @@
           </div>
           <div class="col-lg-7 col-xl-8 case_study_thumb order-lg-1">
             <figure class="mb-0 w-100">
-              <img src="/assets/img/portfolios/app_thumb.jpg" alt="Development" width="400" height="400" class="w-100" loading="lazy" decoding="async">
+              <img src="/assets/img/portfolios/app_thumb.jpg" alt="Development" width="1098" height="655" class="w-100" loading="lazy" decoding="async">
             </figure>
           </div>
         </div>
@@ -416,19 +416,19 @@
   <!-- <div class="container">
     <div class="cs-partner_logo_wrap">
       <div class="cs-partner_logo">
-        <img src="assets/img/partner_1.svg" alt="Partner">
+        <img src="assets/img/partner_1.svg" alt="Partner" width="125" height="95">
       </div>
       <div class="cs-partner_logo">
-        <img src="assets/img/partner_2.svg" alt="Partner">
+        <img src="assets/img/partner_2.svg" alt="Partner" width="125" height="95">
       </div>
       <div class="cs-partner_logo">
-        <img src="assets/img/partner_3.svg" alt="Partner">
+        <img src="assets/img/partner_3.svg" alt="Partner" width="125" height="95">
       </div>
       <div class="cs-partner_logo">
-        <img src="assets/img/partner_4.svg" alt="Partner">
+        <img src="assets/img/partner_4.svg" alt="Partner" width="125" height="95">
       </div>
       <div class="cs-partner_logo">
-        <img src="assets/img/partner_5.svg" alt="Partner">
+        <img src="assets/img/partner_5.svg" alt="Partner" width="125" height="95">
       </div>
     </div>
   </div> -->
