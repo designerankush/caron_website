@@ -178,6 +178,7 @@ $og_image = $og_image ?? $__baseUrl . '/assets/img/about/social-card.jpg';
     <link rel="stylesheet" href="/assets/css/contact-us.css">
   <?php endif; ?>
 
+  <?php require __DIR__ . '/seo-schema.php'; ?>
 </head>
 
 <body>
