@@ -157,17 +157,10 @@ $og_image = $og_image ?? $__baseUrl . '/assets/img/about/social-card.jpg';
   <meta name="theme-color" content="#080808"> 
   
   <!-- CSS Files -->
-  <link rel="stylesheet" href="assets/css/plugins/bootstrap.min.css">
-  <link rel="stylesheet" href="assets/css/plugins/fontawesome.min.css">
-  <link rel="stylesheet" href="assets/css/plugins/slick.css">
+  <link rel="stylesheet" href="assets/css/plugins/bootstrap.min.css"> 
+  <!-- <link rel="stylesheet" href="assets/css/plugins/slick.css"> -->
   <link rel="stylesheet" href="assets/css/plugins/lightgallery.min.css">
-  <link rel="stylesheet" href="assets/css/plugins/animate.css">
-
-  <!-- header css -->
-  <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/header.css">
-  <link rel="stylesheet" href="assets/css/footer.css">
-  <link rel="stylesheet" href="assets/css/request-quote.css">
+  <link rel="stylesheet" href="assets/css/style.css"> 
 
   <?php if (!empty($isHomePage)): ?>
     <link rel="stylesheet" href="assets/css/home.css">
@@ -192,4 +185,3 @@ $og_image = $og_image ?? $__baseUrl . '/assets/img/about/social-card.jpg';
   </div>
 
   <?php include 'includes/nav.php'; ?>
-  <!-- End Header Section -->
