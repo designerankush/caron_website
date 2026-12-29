@@ -62,23 +62,18 @@
 <script src="/assets/js/plugins/jquery-3.6.0.min.js"></script>
 <script src="/assets/js/plugins/isotope.pkg.min.js"></script>
 <!-- Bootstrap JS + Popper -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script> -->
 <script src="/assets/js/plugins/jquery.slick.min.js"></script>
 <!-- <script src="assets/js/plugins/jquery.counter.min.js"></script> -->
 <script src="/assets/js/plugins/lightgallery.min.js"></script>
 <!-- <script src="/assets/js/plugins/wow.min.js"></script> -->
 <!-- <script src="/assets/js/plugins/gsap.min.js"></script> -->
 <script src="/assets/js/main.js"></script>
-
-<!-- Header Script -->
-<script src="/assets/js/header.js" defer></script>
-<script src="/assets/js/client-reviews.js" defer></script>
-<script src="/assets/js/mobile-bottom-nav.js" defer></script>
+  
 
 <!-- Cloudflare Turnstile -->
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
-<script src="/assets/js/request-quote.js"></script>
 
 <?php
   $currentPage = trim(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH), '/');
