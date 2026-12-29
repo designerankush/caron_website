@@ -1,5 +1,5 @@
 /* Homepage only. Load after existing home.css, preferably in <head>. */
-.cs-preloader { display: none !important; }
+/* .cs-preloader { display: none !important; } */
 .ci-hero__intro,.ci-hero__cards { animation: none !important; opacity: 1 !important; transform: none !important; }
 .ci-hero__accent::after,.ci-hero__bar span { animation: none !important; transform: none !important; }
 .ci-hx{--hx-bg:#080b0c;--hx-line:#28353a;--hx-muted:#aab6ba;background:var(--hx-bg);color:#f4f7f7;overflow:clip}
@@ -63,7 +63,6 @@
 @media(max-width:575px){.ci-hx-section{padding:58px 0}.ci-hx-services{gap:9px}.ci-hx-service{min-height:175px}.ci-hx-service-copy{padding:45px 12px 15px}.ci-hx-service .ci-hx-arrow{top:10px;right:12px;width:25px;height:25px;font-size:13px}.ci-hx-service--feature,.ci-hx-service--feature:nth-child(2){grid-column:span 2;min-height:195px}.ci-hx-service--feature .ci-hx-service-copy{padding:20px 49px 20px 16px}.ci-hx-service--feature .ci-hx-arrow{top:auto;bottom:20px;width:32px;height:32px}.ci-hx-projects,.ci-hx-cases{grid-template-columns:1fr;gap:14px}.ci-hx-case:first-child{grid-column:auto}.ci-hx-case:first-child a{display:flex}.ci-hx-case:not(:first-child) a{display:flex}.ci-hx-case:not(:first-child) .ci-hx-case-photo{aspect-ratio:1000/608}.ci-hx-case:first-child .ci-hx-case-copy{padding:22px}}
 @media(prefers-reduced-motion:reduce){.ci-hx *{transition:none!important;animation:none!important}}
 
-/* V2 — capability directory and editorial project stories. */
 /* Only these two sections are changed; recent projects keep their prior rules. */
 .ci-hx-expertise-v2{background:radial-gradient(ellipse at 12% 0%,#0c2228 0%,transparent 44%),#080b0c}
 .ci-hx-cap-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
@@ -124,10 +123,10 @@
 @media(max-width:359px){.ci-hx-offer-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.ci-hx-offer,.ci-hx-offer-media img,.ci-hx-offer-action>span{transition:none}}
 
-/* V4: animated service glyphs, no service photographs or external icon fonts. */
+/* animated service glyphs, no service photographs or external icon fonts. */
 .ci-hx-expertise-v4{background:radial-gradient(ellipse at 16% 0%,#10282c,transparent 48%),#080b0c}
 .ci-hx-icon-grid{gap:12px}
-.ci-hx-icon-grid .ci-hx-offer{padding:22px;min-height:250px;background:radial-gradient(ellipse at 0 0,#1a3539,transparent 58%),linear-gradient(150deg,#101b1e,#0f1516);border-radius:15px}
+.ci-hx-icon-grid .ci-hx-offer{padding:22px;min-height:250px;border-radius:15px}
 .ci-hx-icon-grid .ci-hx-offer:hover{background:radial-gradient(ellipse at 0 0,#20494e,transparent 65%),#121c1e}
 .ci-hx-icon-box{width:68px;height:68px;display:grid;place-items:center;border:1px solid #345d63;border-radius:15px;background:linear-gradient(145deg,#173b40,#132426);color:#4ccedb;margin-bottom:20px;flex:none}
 .ci-hx-icon{display:block;width:44px;height:44px;overflow:visible}
