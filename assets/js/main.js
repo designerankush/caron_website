@@ -7,14 +7,12 @@
   | Author: Ankush
   | Version: 3.0.0
   |--------------------------------------------------------------------------
-  |--------------------------------------------------------------------------
   | TABLE OF CONTENTS:
   |--------------------------------------------------------------------------
   | 1. Preloader
   | 2. Sticky Header
   | 3. Scroll Up
   | 4. Cursor Animation
-
   */
 
   /*--------------------------------------------------------------
@@ -27,8 +25,7 @@
   $(window).on('load', function () {
     $(window).trigger('scroll');
     $(window).trigger('resize');
-    preloader();
-    isotopInit();
+    preloader(); 
   });
 
   $(function () {
@@ -44,9 +41,24 @@
   /*--------------------------------------------------------------
     1. Preloader
   --------------------------------------------------------------*/
+  $('body').addClass('is-loading');
+
   function preloader() {
-    $('.cs-preloader_in').fadeOut();
-    $('.cs-preloader').delay(160).fadeOut('slow');
+      $('.cs-preloader_in').fadeOut(150);
+      $('.cs-preloader').delay(160).fadeOut(300, function () {
+        $(this).addClass('is-hidden');
+
+        $('body')
+            .removeClass('is-loading')
+            .addClass('is-loaded');
+      });
+  
+      // Handle pages without a preloader
+      if (!$('.cs-preloader').length) {
+          $('body')
+              .removeClass('is-loading')
+              .addClass('is-loaded');
+      }
   }
 
   /*--------------------------------------------------------------
