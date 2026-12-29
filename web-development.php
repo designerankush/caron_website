@@ -23,14 +23,23 @@
     </div>
   </section>
   
-  <div class="ci-detail__focus"><div class="container"><strong>Focus areas</strong><p>Custom web apps · eCommerce · CMS websites</p></div></div>
+  <div class="ci-detail__focus">
+    <div class="container"><strong>Focus areas</strong><p>Custom web apps · eCommerce · CMS websites</p></div>
+  </div>
 
   <section class="ci-detail__section" id="ci-web-development-capabilities" aria-labelledby="ci-web-development-cap-title">
     <div class="container">
       <div class="ci-detail__section-head"><div><p class="ci-detail__eyebrow">What we deliver</p><h2 id="ci-web-development-cap-title">Web solutions built around real business needs.</h2></div><p>Choose the capabilities your project needs. We shape the deliverables around your requirements, users and systems.</p></div>
       <div class="ci-detail__cap-grid"><article class="ci-detail__cap"><h3>Frontend development</h3><p>Responsive interfaces, accessible components and interactive experiences built to fit your brand.</p></article>
       <article class="ci-detail__cap"><h3>Backend &amp; APIs</h3><p>Secure application logic, authentication, integrations, data models and admin functionality.</p></article>
-      <article class="ci-detail__cap"><h3>Shopify &amp; eCommerce</h3><p>Custom themes, app integrations, storefronts, checkout flows and product management.</p></article>
+      <article class="ci-detail__cap">
+          <h3>Shopify &amp; eCommerce</h3>
+          <p>
+              Our <a href="/shopify-development">Shopify development services</a>
+              include custom themes, app integrations, storefronts,
+              checkout flows and product management.
+          </p>
+      </article>
       <article class="ci-detail__cap"><h3>CMS development</h3><p>Maintainable WordPress, Webflow, Framer, Wix and other platform-based websites.</p></article>
       <article class="ci-detail__cap"><h3>Performance &amp; accessibility</h3><p>Improve rendering, responsive behavior, asset delivery and accessibility throughout development.</p></article>
       <article class="ci-detail__cap"><h3>SEO-ready architecture</h3><p>Semantic markup, crawlable pages, metadata, redirects and structured implementation for discoverability.</p></article>
