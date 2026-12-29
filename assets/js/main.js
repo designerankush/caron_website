@@ -13,7 +13,7 @@
   | 1. Preloader
   | 2. Mobile Menu
   | 3. Sticky Header
-  | 4. Dynamic Background
+
   | 5. Slick Slider
   | 6. Isotop Initialize
   | 7. Review
@@ -52,20 +52,13 @@
   $(function () {
     $(window).trigger('resize');
     mainNav();
-    stickyHeader();
-    dynamicBackground();
+    stickyHeader(); 
     slickInit();
     isotopInit();
     review();
     modalVideo();
-    tabs();
-    accordian();
-    counterInit();
-    rippleInit();
-    parallaxEffect();
-    hobbleEffect();
-    hoverTab();
-    lightGalleryInit();
+    tabs();   
+
     scrollUp();
     portfolioSection();
     parallaxSwiperSlider();
@@ -148,18 +141,7 @@
     });
   }
 
-  /*--------------------------------------------------------------
-    4. Dynamic Background
-  --------------------------------------------------------------*/
-  function dynamicBackground() {
-    $('[data-src]').each(function () {
-      var src = $(this).attr('data-src');
-      $(this).css({
-        'background-image': 'url(' + src + ')',
-      });
-    });
-  }
-
+  
   /*--------------------------------------------------------------
     5. Slick Slider
   --------------------------------------------------------------*/
@@ -354,196 +336,7 @@
     });
   }
 
-  /*--------------------------------------------------------------
-    10. Accordian
-  --------------------------------------------------------------*/
-  function accordian() {
-    $('.cs-accordian').children('.cs-accordian_body').hide();
-    $('.cs-accordian.active').children('.cs-accordian_body').show();
-    $('.cs-accordian_head').on('click', function () {
-      $(this)
-        .parent('.cs-accordian')
-        .siblings()
-        .children('.cs-accordian_body')
-        .slideUp(250);
-      $(this).siblings().slideDown(250);
-      $(this)
-        .parent()
-        .parent()
-        .siblings()
-        .find('.cs-accordian_body')
-        .slideUp(250);
-      /* Accordian Active Class */
-      $(this).parents('.cs-accordian').addClass('active');
-      $(this).parent('.cs-accordian').siblings().removeClass('active');
-    });
-  }
-
-  /*--------------------------------------------------------------
-    11. Counter Animation
-  --------------------------------------------------------------*/
-  function counterInit() {
-    if ($.exists('.odometer')) {
-      $(window).on('scroll', function () {
-        function winScrollPosition() {
-          var scrollPos = $(window).scrollTop(),
-            winHeight = $(window).height();
-          var scrollPosition = Math.round(scrollPos + winHeight / 1.2);
-          return scrollPosition;
-        }
-
-        $('.odometer').each(function () {
-          var elemOffset = $(this).offset().top;
-          if (elemOffset < winScrollPosition()) {
-            $(this).html($(this).data('count-to'));
-          }
-        });
-      });
-    }
-  }
-
-  /*--------------------------------------------------------------
-    12. Ripple
-  --------------------------------------------------------------*/
-  function rippleInit() {
-    if ($.exists('.cs-ripple_version')) {
-      $('.cs-ripple_version').each(function () {
-        $('.cs-ripple_version').ripples({
-          resolution: 512,
-          dropRadius: 20,
-          perturbance: 0.04,
-        });
-      });
-    }
-  }
-
-  /*--------------------------------------------------------------
-    13. Parallax
-  --------------------------------------------------------------*/
-  function parallaxEffect() {
-    $('.cs-parallax_bg, .cs-parallax').each(function () {
-      var windowScroll = $(document).scrollTop(),
-        windowHeight = $(window).height(),
-        barOffset = $(this).offset().top,
-        barHeight = $(this).height(),
-        barScrollAtZero = windowScroll - barOffset + windowHeight,
-        barHeightWindowHeight = windowScroll + windowHeight,
-        barScrollUp = barOffset <= windowScroll + windowHeight,
-        barSctollDown = barOffset + barHeight >= windowScroll;
-
-      if (barSctollDown && barScrollUp) {
-        var calculadedHeight = barHeightWindowHeight - barOffset;
-        var largeEffectPixel = calculadedHeight / 5 - 150;
-        var mediumEffectPixel = calculadedHeight / 20;
-        var miniEffectPixel = calculadedHeight / 10;
-
-        $(this)
-          .find('.cs-to_left')
-          .css('transform', `translateX(-${miniEffectPixel}px)`);
-        $(this)
-          .find('.cs-to_right')
-          .css('transform', `translateX(${miniEffectPixel}px)`);
-        $(this)
-          .find('.cs-to_up')
-          .css('transform', `translateY(-${miniEffectPixel}px)`);
-        $(this)
-          .find('.cs-to_down')
-          .css('transform', `translateY(${miniEffectPixel}px)`);
-        $(this)
-          .find('.cs-to_rotate')
-          .css('transform', `rotate(${miniEffectPixel}deg)`);
-        $(this).css('background-position', `center -${largeEffectPixel}px`);
-      }
-    });
-  }
-
-  /*--------------------------------------------------------------
-    14. Hobble Effect
-  --------------------------------------------------------------*/
-  function hobbleEffect() {
-    $(document)
-      .on('mousemove', '.cs-hobble', function (event) {
-        var halfW = this.clientWidth / 2;
-        var halfH = this.clientHeight / 2;
-        var coorX = halfW - (event.pageX - $(this).offset().left);
-        var coorY = halfH - (event.pageY - $(this).offset().top);
-        var degX1 = (coorY / halfH) * 8 + 'deg';
-        var degY1 = (coorX / halfW) * -8 + 'deg';
-        var degX2 = (coorY / halfH) * -50 + 'px';
-        var degY2 = (coorX / halfW) * 70 + 'px';
-        var degX3 = (coorY / halfH) * -10 + 'px';
-        var degY3 = (coorX / halfW) * 10 + 'px';
-        var degX4 = (coorY / halfH) * 15 + 'deg';
-        var degY4 = (coorX / halfW) * -15 + 'deg';
-        var degX5 = (coorY / halfH) * -30 + 'px';
-        var degY5 = (coorX / halfW) * 60 + 'px';
-
-        $(this)
-          .find('.cs-hover_layer1')
-          .css('transform', function () {
-            return (
-              'perspective( 800px ) translate3d( 0, 0, 0 ) rotateX(' +
-              degX1 +
-              ') rotateY(' +
-              degY1 +
-              ')'
-            );
-          });
-        $(this)
-          .find('.cs-hover_layer2')
-          .css('transform', function () {
-            return (
-              'perspective( 800px ) translateY(' +
-              degX2 +
-              ') translateX(' +
-              degY2 +
-              ')'
-            );
-          });
-        $(this)
-          .find('.cs-hover_layer3')
-          .css('transform', function () {
-            return (
-              'perspective( 800px ) translateX(' +
-              degX3 +
-              ') translateY(' +
-              degY3 +
-              ') scale(1.02)'
-            );
-          });
-      })
-      .on('mouseout', '.cs-hobble', function () {
-        $(this).find('.cs-hover_layer1').removeAttr('style');
-        $(this).find('.cs-hover_layer2').removeAttr('style');
-        $(this).find('.cs-hover_layer3').removeAttr('style');
-      });
-  }
-  /*--------------------------------------------------------------
-    15. Social Button Hover
-  --------------------------------------------------------------*/
-  function hoverTab() {
-    $('.cs-hover_tab a').hover(function () {
-      $(this)
-        .parents('.cs-hover_tab')
-        .addClass('active')
-        .siblings()
-        .removeClass('active');
-    });
-  }
-  /*--------------------------------------------------------------
-    16. Light Gallery
-  --------------------------------------------------------------*/
-  function lightGalleryInit() {
-    $('.cs-lightgallery').each(function () {
-      $(this).lightGallery({
-        selector: '.cs-lightbox_item',
-        subHtmlSelectorRelative: false,
-        thumbnail: false,
-        mousewheel: true,
-      });
-    });
-  }
-
+    
   /*--------------------------------------------------------------
     17. Scroll Up
   --------------------------------------------------------------*/
