@@ -10,6 +10,7 @@
 
 .container {
   padding-inline: 15px;
+  margin: 0 auto;
 }
 
 @media (min-width: 768px) {
