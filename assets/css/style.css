@@ -223,7 +223,7 @@ textarea {
   justify-content: center;
 }
 .cs-preloader.is-loaded {
-  display: flex;
+  display: flex!important;
 }
 .cs-preloader_bg {
   text-align: center;
