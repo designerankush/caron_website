@@ -112,8 +112,7 @@ $og_image = $og_image ?? $__baseUrl . '/assets/img/about/social-card.jpg';
         'thank-you.php',
         'mysql-admin.php',
         'mail_go.php',
-        'careers_apply.php',
-        'blog-details-old.php',
+        'careers_apply.php', 
         'offline.html',
         '404.html'
     ];

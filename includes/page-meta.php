@@ -100,4 +100,9 @@ return [
     'desc'  => "Caron Infotech provides SEO, PPC, social media marketing, analytics, and content marketing services to help businesses grow traffic, leads, and revenue.",
     'focus' => "Digital Marketing Company in Mohali"
   ],
+  'shopify-development.php' => [
+    'title' => 'Shopify Development Services | Caron Infotech',
+    'desc' => 'Build and grow your Shopify store with Caron Infotech. Custom Liquid themes, Shopify Plus, apps, migrations, integrations and ongoing development.',
+    'focus' => 'Shopify Development Services, Hire Shopify Developers, Custom Shopify Theme Development',
+  ],
 ];

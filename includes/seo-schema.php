@@ -31,6 +31,7 @@
     $schemaServices = [
         'saas-development.php' => 'SaaS Development',
         'web-development.php' => 'Web Development',
+        'shopify-development.php' => 'Shopify Development',
         'mobile-development.php' => 'Mobile App Development',
         'ui-ux-design.php' => 'UI/UX Design',
         'game-development.php' => 'Game Development',

@@ -67,6 +67,9 @@
                     <li class="<?= $currentPage === 'web-development.php' ? 'active' : '' ?>">
                         <a href="/web-development">Web Development</a>
                     </li>
+                    <li class="<?= $currentPage === 'web-development.php' ? 'active' : '' ?>">
+                        <a href="/shopify-development">Shopify Development</a>
+                    </li>
                     <li class="<?= $currentPage === 'mobile-development.php' ? 'active' : '' ?>">
                         <a href="/mobile-development">Mobile App Development</a>
                     </li> 
