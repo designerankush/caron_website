@@ -220,10 +220,11 @@ textarea {
   height: 100vh;
   background-color: #181818;
   align-items: center;
+  display: flex!important;
   justify-content: center;
 }
-.cs-preloader.is-loaded {
-  display: flex!important;
+.cs-preloader.is-hidden {
+  display: none!important;
 }
 .cs-preloader_bg {
   text-align: center;
