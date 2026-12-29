@@ -1,5 +1,5 @@
 /* Breadcrumb */
-.bread__crumb{display:flex;gap:12px;color:var(--sv-muted);align-items:center;font-size:13px;margin-bottom:28px}
+.bread__crumb{display:flex;gap:12px;color:#a9b5b8;align-items:center;font-size:13px;margin-bottom:28px}
 .bread__crumb a:hover{color:var(--primary-color)}
 .bread__crumb [aria-current="page"] {color: var(--white-color);}
 
