@@ -1,10 +1,12 @@
 <?php
-$loadTurnstile = true;
-include 'includes/header.php';
+  $loadTurnstile = true;
+  include 'includes/header.php';
 ?>
 
 <link rel="stylesheet" href="/assets/css/shopify-development.css">
+
 <main class="ci-shop">
+
   <section class="ci-shop-hero">
     <div class="container ci-shop-hero-grid">
       <div>
@@ -36,6 +38,7 @@ include 'includes/header.php';
       </div>
     </div>
   </section>
+
   <div class="ci-shop-strip">
     <div class="container ci-shop-strip-grid">
       <div><b>Launch</b><span>New brands &amp; storefronts</span></div>
@@ -69,6 +72,7 @@ include 'includes/header.php';
       </div>
     </div>
   </section>
+
   <section class="ci-shop-section ci-shop-engineering">
     <div class="container ci-shop-engineering-grid">
       <div class="ci-shop-engineering-visual">
@@ -88,6 +92,7 @@ include 'includes/header.php';
       </div>
     </div>
   </section>
+
   <section class="ci-shop-section" id="shopify-work">
     <div class="container">
       <div class="ci-shop-heading"><div><p class="ci-shop-kicker">Selected Shopify projects</p><h2>Different brands.<br><span>Different challenges.</span></h2></div><div><p>Explore storefront experiences across personalized products, fashion, fragrances and wellness.</p><a href="/portfolio" class="ci-shop-text-link">View full portfolio <span aria-hidden="true">↗</span></a></div></div>
@@ -99,6 +104,7 @@ include 'includes/header.php';
       </div>
     </div>
   </section>
+
   <section class="ci-shop-section ci-shop-tech-section">
     <div class="container">
       <div class="ci-shop-heading"><div><p class="ci-shop-kicker">Shopify technology stack</p><h2>Built with the<br><span>right tools.</span></h2></div><p>We select technologies around the needs of your storefront, feature set and operational workflows — not complexity for its own sake.</p></div>
@@ -108,6 +114,7 @@ include 'includes/header.php';
       </div>
     </div>
   </section>
+
   <section class="ci-shop-section ci-shop-process-section">
     <div class="container">
       <div class="ci-shop-heading"><div><p class="ci-shop-kicker">How we work</p><h2>From business goals<br><span>to a better store.</span></h2></div><p>A transparent development process that keeps you involved from discovery to launch and beyond.</p></div>
@@ -175,5 +182,6 @@ include 'includes/header.php';
     </div>
   </section>
 </main>
-<script src="/assets/js/shopify-development.js?v=1" defer></script>
+
+<script src="/assets/js/shopify-development.js" defer></script>
 <?php include 'includes/footer.php'; ?>
