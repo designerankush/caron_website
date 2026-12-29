@@ -1,30 +1,30 @@
 /* Shopify page only. Shared .container and site font remain unchanged. */
-.ci-shop{--shop-accent:#16b5ca;--shop-muted:#a9b9bd;--shop-line:#294044;--shop-panel:#111b1d;background:#090d0e;color:#f4f7f7;overflow:clip}
+.ci-shop{--shop-muted:#a9b9bd;--shop-line:#294044;--shop-panel:#111b1d;background:#090d0e;color:#f4f7f7;overflow:clip}
 .ci-shop :is(h1,h2,h3,p,ul,figure){margin:0}
 .ci-shop :is(h1,h2,h3){color:inherit;letter-spacing:-.045em;line-height:1.12;font-weight:650}
-.ci-shop h1{font-size:clamp(42px,4.6vw,76px)}
-.ci-shop h2{font-size:clamp(34px,3.7vw,58px)}
-.ci-shop h3{font-size:clamp(20px,1.8vw,27px)}
-.ci-shop :is(h1,h2)>span{color:var(--shop-accent)}
+.ci-shop h1{font-size:clamp(42px,4.6vw,70px)}
+.ci-shop h2{font-size:clamp(34px,3.7vw,56px)}
+.ci-shop h3{font-size:clamp(20px,1.8vw,30px)}
+.ci-shop :is(h1,h2)>span{color:var(--primary-color)}
 .ci-shop p{color:var(--shop-muted);line-height:1.75}
 .ci-shop a{color:inherit;text-decoration:none}
 .ci-shop button{font:inherit;cursor:pointer}
 .ci-shop img{display:block;width:100%;height:auto}
 .ci-shop [hidden]{display:none!important}
-.ci-shop :is(a,button,summary):focus-visible{outline:2px solid var(--shop-accent);outline-offset:4px}
+.ci-shop :is(a,button,summary):focus-visible{outline:2px solid var(--primary-color);outline-offset:4px}
 .ci-shop section[id]{scroll-margin-top:110px}
-.ci-shop-hero{padding:145px 0 85px;background:radial-gradient(ellipse at 82% 36%,#20494b 0%,#102325 38%,transparent 70%)}
+.ci-shop-hero{padding:35px 0 45px;background:radial-gradient(ellipse at 82% 36%,#20494b 0%,#102325 38%,transparent 70%)}
 .ci-shop-hero-grid{display:grid;grid-template-columns:1fr 1.02fr;align-items:center;gap:clamp(28px,5vw,82px)}
 .ci-shop-crumb{display:flex;flex-wrap:wrap;gap:9px;align-items:center;font-size:13px;color:var(--shop-muted);margin-bottom:31px}
-.ci-shop-crumb a:hover,.ci-shop-text-link:hover{color:var(--shop-accent)}
-.ci-shop-kicker{display:flex;align-items:center;gap:9px;color:var(--shop-accent)!important;text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:700;margin-bottom:18px!important}
+.ci-shop-crumb a:hover,.ci-shop-text-link:hover{color:var(--primary-color)}
+.ci-shop-kicker{display:flex;align-items:center;gap:9px;color:var(--primary-color)!important;text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:700;margin-bottom:18px!important}
 .ci-shop-kicker::before{content:"";width:7px;height:7px;flex:none;border-radius:50%;background:currentColor}
 .ci-shop-lead{margin-top:24px!important;font-size:17px;max-width:660px}
 .ci-shop-actions{display:flex;align-items:center;gap:23px;flex-wrap:wrap;margin-top:30px}
-.ci-shop-btn{display:inline-flex;align-items:center;justify-content:center;gap:15px;padding:15px 21px;background:var(--shop-accent);color:#061416!important;border-radius:7px;font-weight:700;font-size:14px;transition:background .2s,transform .2s}
+.ci-shop-btn{display:inline-flex;align-items:center;justify-content:center;gap:15px;padding:15px 21px;background:var(--primary-color);color:#061416!important;border-radius:7px;font-weight:700;font-size:14px;transition:background .2s,transform .2s}
 .ci-shop-btn:hover{background:#6ae2ed;transform:translateY(-2px)}
 .ci-shop-text-link{display:inline-flex;align-items:center;gap:12px;font-weight:650;font-size:15px;border-bottom:1px solid #486064;padding:8px 0;transition:color .2s}
-.ci-shop-text-link span{color:var(--shop-accent)}
+.ci-shop-text-link span{color:var(--primary-color)}
 .ci-shop-hero-tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:30px}
 .ci-shop-hero-tags span{border:1px solid var(--shop-line);border-radius:30px;padding:7px 11px;font-size:12px;color:#c3d2d3}
 .ci-shop-showcase{position:relative;padding:15px 15px 86px 0;isolation:isolate}
@@ -35,7 +35,7 @@
 .ci-shop-window-small{width:56%;position:absolute;bottom:18px;right:0;border:5px solid #1c3033;transform:rotate(-3deg);transition:transform .4s}
 .ci-shop-window-small:hover{transform:rotate(0deg) translateY(-5px)}
 .ci-shop-showcase-caption{position:absolute;left:0;bottom:23px;font-size:12px;color:var(--shop-muted);display:flex;align-items:center;gap:8px}
-.ci-shop-live-dot{width:7px;height:7px;background:var(--shop-accent);border-radius:50%}
+.ci-shop-live-dot{width:7px;height:7px;background:var(--primary-color);border-radius:50%}
 .ci-shop-strip{border-block:1px solid var(--shop-line);background:#0e1719}
 .ci-shop-strip-grid{display:grid;grid-template-columns:repeat(4,1fr)}
 .ci-shop-strip-grid>div{padding:25px 20px;border-right:1px solid var(--shop-line)}
@@ -48,13 +48,13 @@
 .ci-shop-heading .ci-shop-text-link{margin-top:12px}
 .ci-shop-services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
 .ci-shop-service-card{position:relative;padding:24px 21px 25px;background:linear-gradient(155deg,#152529,#101718 70%);border:1px solid var(--shop-line);border-radius:13px;transition:border-color .2s,transform .2s}
-.ci-shop-service-card:hover{border-color:var(--shop-accent);transform:translateY(-4px)}
-.ci-shop-service-card::before{content:"";display:block;width:32px;height:3px;background:var(--shop-accent);margin-bottom:24px;border-radius:3px}
+.ci-shop-service-card:hover{border-color:var(--primary-color);transform:translateY(-4px)}
+.ci-shop-service-card::before{content:"";display:block;width:32px;height:3px;background:var(--primary-color);margin-bottom:24px;border-radius:3px}
 .ci-shop-service-card h3{margin-bottom:12px}
 .ci-shop-service-card p{font-size:14px;line-height:1.6;min-height:68px}
 .ci-shop :is(.ci-shop-service-card,.ci-shop-hire-grid article,.ci-shop-phase) ul{list-style:none;padding:17px 0 0;margin:16px 0 0;border-top:1px solid var(--shop-line);display:grid;gap:9px}
 .ci-shop :is(.ci-shop-service-card,.ci-shop-hire-grid article,.ci-shop-phase) li{position:relative;padding-left:15px;color:#c5d3d4;font-size:13px;line-height:1.55}
-.ci-shop :is(.ci-shop-service-card,.ci-shop-hire-grid article,.ci-shop-phase) li::before{content:"";width:5px;height:5px;background:var(--shop-accent);border-radius:50%;position:absolute;left:0;top:.62em}
+.ci-shop :is(.ci-shop-service-card,.ci-shop-hire-grid article,.ci-shop-phase) li::before{content:"";width:5px;height:5px;background:var(--primary-color);border-radius:50%;position:absolute;left:0;top:.62em}
 .ci-shop-engineering{background:radial-gradient(ellipse at 12% 35%,#18373b,transparent 65%),#10191a;border-block:1px solid var(--shop-line)}
 .ci-shop-engineering-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(30px,6vw,90px)}
 .ci-shop-engineering-visual{border:1px solid #416267;border-radius:16px;overflow:hidden;box-shadow:0 20px 65px #0006}
@@ -62,7 +62,7 @@
 .ci-shop-engineering-visual small{font-size:12px;color:var(--shop-muted);font-weight:400}
 .ci-shop-feature-list{margin:25px 0 18px}
 .ci-shop-feature-list article{display:flex;gap:15px;padding:19px 0;border-top:1px solid var(--shop-line)}
-.ci-shop-feature-list article>span{color:var(--shop-accent);font-size:13px;font-weight:700;padding-top:4px}
+.ci-shop-feature-list article>span{color:var(--primary-color);font-size:13px;font-weight:700;padding-top:4px}
 .ci-shop-feature-list h3{font-size:20px;margin-bottom:6px}.ci-shop-feature-list p{font-size:14px}
 .ci-shop-work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
 .ci-shop-work-card{border:1px solid var(--shop-line);overflow:hidden;border-radius:14px;background:#101819}
@@ -70,9 +70,9 @@
 .ci-shop-work-card img{aspect-ratio:8/5;object-fit:cover;transition:scale .5s}
 .ci-shop-work-card:hover img{scale:1.035}
 .ci-shop-work-card a>div{padding:22px;position:relative;background:#101819}
-.ci-shop-work-card small{color:var(--shop-accent);font-size:12px}
+.ci-shop-work-card small{color:var(--primary-color);font-size:12px}
 .ci-shop-work-card h3{margin:9px 0;display:flex;justify-content:space-between;gap:12px}
-.ci-shop-work-card h3 span{color:var(--shop-accent);font-weight:400}
+.ci-shop-work-card h3 span{color:var(--primary-color);font-weight:400}
 .ci-shop-work-card p{font-size:14px}
 .ci-shop-tech-section{background:#0e1719;border-block:1px solid var(--shop-line)}
 .ci-shop-tech-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -80,15 +80,15 @@
 .ci-shop-tech-grid p{margin-top:10px;font-size:14px}
 .ci-shop-tech-grid article>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:22px}
 .ci-shop-tech-grid article span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:9px 6px;border:1px solid #34484b;border-radius:6px;font-size:13px;color:#d7e4e5;background:#0e1719;transition:border-color .2s}
-.ci-shop-tech-grid article span:hover{border-color:var(--shop-accent)}
+.ci-shop-tech-grid article span:hover{border-color:var(--primary-color)}
 .ci-shop-process-section{background:radial-gradient(ellipse at 85% 20%,#17383d,transparent 70%)}
 .ci-shop-process{display:grid;grid-template-columns:minmax(215px,29%) 1fr;border:1px solid #34555a;border-radius:17px;overflow:hidden;background:linear-gradient(125deg,#102022,#12282c)}
 .ci-shop-process-tabs{padding:20px;border-right:1px solid #34555a;display:flex;flex-direction:column;gap:7px}
 .ci-shop-process-tabs button{position:relative;display:flex;align-items:center;gap:13px;text-align:left;min-height:65px;padding:10px;border:1px solid transparent;border-radius:9px;background:transparent;color:var(--shop-muted);overflow:hidden}
 .ci-shop-process-tabs button.is-active{color:#f8ffff;background:#1c373b;border-color:#426a6f}
 .ci-shop-step-no{width:37px;height:37px;flex:none;border:1px solid #4c6b6e;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}
-.ci-shop-process-tabs button.is-active .ci-shop-step-no{color:#052023;background:var(--shop-accent);border-color:var(--shop-accent)}
-.ci-shop-process-tabs i{position:absolute;left:0;bottom:0;height:3px;width:100%;transform:scaleX(0);transform-origin:left;background:var(--shop-accent)}
+.ci-shop-process-tabs button.is-active .ci-shop-step-no{color:#052023;background:var(--primary-color);border-color:var(--primary-color)}
+.ci-shop-process-tabs i{position:absolute;left:0;bottom:0;height:3px;width:100%;transform:scaleX(0);transform-origin:left;background:var(--primary-color)}
 .ci-shop-process-tabs button.is-active i{transform:scaleX(var(--shop-progress,0))}
 .ci-shop-process-content{min-width:0;display:flex;flex-direction:column}
 .ci-shop-phase{padding:34px;flex:1}
@@ -102,7 +102,7 @@
 .ci-shop-milestone b{font-size:21px;line-height:1.3}
 .ci-shop-process-controls{border-top:1px solid #34555a;padding:15px 24px;display:flex;justify-content:space-between;gap:8px;margin-top:auto}
 .ci-shop-process-controls button{padding:9px 13px;font-size:13px;border:1px solid #426267;border-radius:6px;background:#15282b;color:#e9f4f6}
-.ci-shop-process-controls button:hover{border-color:var(--shop-accent)}
+.ci-shop-process-controls button:hover{border-color:var(--primary-color)}
 .ci-shop-process.is-enhanced .ci-shop-phase:not([hidden]){animation:ci-shop-phase-in .35s ease both}
 @keyframes ci-shop-phase-in{from{opacity:.3;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
 .ci-shop-hire-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
@@ -118,13 +118,33 @@
 .ci-shop-faq:first-child{border-top:1px solid var(--shop-line)}
 .ci-shop-faq summary{display:flex;justify-content:space-between;align-items:center;gap:18px;cursor:pointer;padding:21px 0;list-style:none;line-height:1.5;font-size:17px;font-weight:600}
 .ci-shop-faq summary::-webkit-details-marker{display:none}
-.ci-shop-faq summary span{width:27px;height:27px;border:1px solid var(--shop-line);border-radius:50%;flex:none;display:grid;place-items:center;color:var(--shop-accent)}
+.ci-shop-faq summary span{width:27px;height:27px;border:1px solid var(--shop-line);border-radius:50%;flex:none;display:grid;place-items:center;color:var(--primary-color)}
 .ci-shop-faq summary span::before{content:"+"}.ci-shop-faq[open] summary span::before{content:"−"}
 .ci-shop-faq p{font-size:15px;padding:0 35px 20px 0}
-@media(max-width:1199px){.ci-shop-services-grid{grid-template-columns:repeat(2,1fr)}.ci-shop-service-card p{min-height:0}.ci-shop-phase{padding:28px}}
-@media(max-width:991px){.ci-shop-hero{padding:115px 0 55px}.ci-shop-hero-grid,.ci-shop-engineering-grid{grid-template-columns:1fr}.ci-shop-showcase{max-width:660px;width:100%;margin:auto}.ci-shop-heading{grid-template-columns:1fr;gap:15px}.ci-shop-hire-grid{grid-template-columns:1fr}.ci-shop-faq-grid{gap:30px}.ci-shop-phase-grid{grid-template-columns:1fr}.ci-shop-process{grid-template-columns:220px 1fr}}
-@media(max-width:767px){.ci-shop-hero{padding:100px 0 40px}.ci-shop-hero-tags{margin-top:20px}.ci-shop-showcase{padding-bottom:55px}.ci-shop-window-small{bottom:4px}.ci-shop-showcase-caption{position:static;margin-top:10px;max-width:42%}.ci-shop-strip-grid{grid-template-columns:1fr 1fr}.ci-shop-strip-grid>div{padding:17px 10px;border-bottom:1px solid var(--shop-line)}.ci-shop-strip-grid>div:nth-child(2){border-right:0}.ci-shop-strip-grid>div:nth-child(3){padding-left:0;border-bottom:0}.ci-shop-work-grid,.ci-shop-tech-grid,.ci-shop-faq-grid,.ci-shop-process{grid-template-columns:1fr}.ci-shop-process-tabs{border-right:0;border-bottom:1px solid #34555a;display:grid;grid-template-columns:1fr 1fr;padding:10px;gap:5px}.ci-shop-process-tabs button{font-size:12px;min-height:53px;gap:8px;padding:7px}.ci-shop-step-no{width:30px;height:30px}.ci-shop-phase{padding:23px 18px}.ci-shop-faq-intro{position:static}.ci-shop-hire-cta{align-items:flex-start;flex-direction:column}.ci-shop-tech-grid article{padding:20px}.ci-shop-heading{margin-bottom:27px}}
-@media(max-width:480px){.ci-shop-services-grid{grid-template-columns:1fr}.ci-shop-service-card{padding:22px}.ci-shop-tech-grid article>div{grid-template-columns:repeat(2,minmax(0,1fr))}.ci-shop-process-controls{padding:12px}.ci-shop-process-controls button{padding:8px 9px}.ci-shop-engineering-visual>div{align-items:flex-start;flex-direction:column}.ci-shop-hero-tags span{font-size:11px}}
-@media(prefers-reduced-motion:reduce){.ci-shop *,.ci-shop *::before,.ci-shop *::after{animation:none!important;transition:none!important}}
+
+@media(max-width:1199px){
+    .ci-shop-services-grid{grid-template-columns:repeat(2,1fr)}
+    .ci-shop-service-card p{min-height:0}
+    .ci-shop-phase{padding:28px}
+}
+@media(max-width:991px){
+    .ci-shop-hero{padding:25px 0 35px}
+    .ci-shop h1 { font-size: 35px;}
+    .ci-shop-hero-grid,.ci-shop-engineering-grid{grid-template-columns:1fr}
+    .ci-shop-showcase{max-width:660px;width:100%;margin:auto}
+    .ci-shop-heading{grid-template-columns:1fr;gap:15px}.ci-shop-hire-grid{grid-template-columns:1fr}.ci-shop-faq-grid{gap:30px}.ci-shop-phase-grid{grid-template-columns:1fr}.ci-shop-process{grid-template-columns:220px 1fr}
+}
+@media(max-width:767px){
+    .ci-shop-hero{padding-bottom: 30px}.ci-shop-hero-tags{margin-top:20px}.ci-shop-showcase{padding-bottom:55px}.ci-shop-window-small{bottom:4px}.ci-shop-showcase-caption{position:static;margin-top:10px;max-width:42%}.ci-shop-strip-grid{grid-template-columns:1fr 1fr}.ci-shop-strip-grid>div{padding:17px 10px;border-bottom:1px solid var(--shop-line)}.ci-shop-strip-grid>div:nth-child(2){border-right:0}.ci-shop-strip-grid>div:nth-child(3){padding-left:0;border-bottom:0}.ci-shop-work-grid,.ci-shop-tech-grid,.ci-shop-faq-grid,.ci-shop-process{grid-template-columns:1fr}.ci-shop-process-tabs{border-right:0;border-bottom:1px solid #34555a;display:grid;grid-template-columns:1fr 1fr;padding:10px;gap:5px}.ci-shop-process-tabs button{font-size:12px;min-height:53px;gap:8px;padding:7px}.ci-shop-step-no{width:30px;height:30px}.ci-shop-phase{padding:23px 18px}.ci-shop-faq-intro{position:static}.ci-shop-hire-cta{align-items:flex-start;flex-direction:column}.ci-shop-tech-grid article{padding:20px}.ci-shop-heading{margin-bottom:27px}
+}
+@media(max-width:480px){
+    .ci-shop-services-grid{grid-template-columns:1fr}
+    .ci-shop-service-card{padding:22px}
+    .ci-shop-tech-grid article>div{grid-template-columns:repeat(2,minmax(0,1fr))}.ci-shop-process-controls{padding:12px}.ci-shop-process-controls button{padding:8px 9px}.ci-shop-engineering-visual>div{align-items:flex-start;flex-direction:column}
+    .ci-shop-hero-tags span{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){
+    .ci-shop *,.ci-shop *::before,.ci-shop *::after{animation:none!important;transition:none!important}
+}
 
 .ci-shop-process:not(.is-enhanced){grid-template-columns:1fr}.ci-shop-process:not(.is-enhanced) .ci-shop-process-tabs{display:none}.ci-shop-process:not(.is-enhanced) .ci-shop-phase+.ci-shop-phase{border-top:1px solid var(--shop-line)}
