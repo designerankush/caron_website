@@ -44,13 +44,13 @@
   $('body').addClass('is-loading');
 
   function preloader() {
-      $('.cs-preloader_in').fadeOut(150);
+      $('.cs-preloader_in').fadeOut();
       $('.cs-preloader').delay(160).fadeOut(300, function () {
         $(this).addClass('is-hidden');
 
         $('body')
-            .removeClass('is-loading')
-            .addClass('is-loaded');
+          .removeClass('is-loading')
+          .addClass('is-loaded');
       });
   
       // Handle pages without a preloader
