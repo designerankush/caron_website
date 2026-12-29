@@ -102,7 +102,7 @@ return [
   ],
   'shopify-development.php' => [
     'title' => 'Shopify Development Services | Caron Infotech',
-    'desc' => 'Build and grow your Shopify store with Caron Infotech. Custom Liquid themes, Shopify Plus, apps, migrations, integrations and ongoing development.',
-    'focus' => 'Shopify Development Services, Hire Shopify Developers, Custom Shopify Theme Development',
+    'desc' => 'Build, customise and scale your Shopify store with Caron Infotech. Expert Shopify theme development, store migration, integrations and eCommerce solutions.',
+    'focus' => 'Shopify development services',
   ],
 ];
