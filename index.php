@@ -366,15 +366,7 @@ include 'includes/header.php';
       </div>
     </div>
   </section>
-</div>
-
-<!-- Moving Text -->
-<div class="cs-moving_text_wrap cs-bold cs-primary_font">
-  <div class="cs-moving_text_in">
-    <div class="cs-moving_text">Our reputed world wide partners</div>
-    <div class="cs-moving_text">Our reputed world wide partners</div>
-  </div>
-</div>
+</div> 
 
 <!-- Start Partner Logo -->
 <!-- <div class="container">
