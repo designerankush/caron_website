@@ -13,15 +13,15 @@
                 <div class="ci-footer__socials">
                     <!-- LinkedIn -->
                     <a href="https://www.linkedin.com/company/caroninfotech" target="_blank" rel="noopener noreferrer"
-                        aria-label="LinkedIn">
+                    aria-label="Caron Infotech on LinkedIn">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path
                                 d="M6.5 8.5H3V21h3.5V8.5zM4.75 3A2 2 0 1 0 4.75 7a2 2 0 0 0 0-4zM21 13.3c0-3.5-1.9-5.1-4.4-5.1-2 0-2.9 1.1-3.4 1.9V8.5H9.7V21h3.5v-7c0-1.8.3-3.1 2.4-3.1s2 1.9 2 3.2V21H21z" />
                         </svg>
                     </a>
 
-                    <a href="https://www.facebook.com/people/Caron-Infotech/61558457265535/" target="_blank"
-                        class="cs-center">
+                    <a href="https://www.facebook.com/people/Caron-Infotech/61558457265535/" target="_blank" rel="noopener noreferrer"
+                        class="cs-center" aria-label="Caron Infotech on Facebook">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path d="M14 21v-8h3l.5-3H14V8
                                 c0-1 .3-2 2-2h1.5V3.3
@@ -30,7 +30,7 @@
                         </svg>
                     </a>
 
-                    <a href="https://www.instagram.com/caron_infotech/" target="_blank" class="cs-center">
+                    <a href="https://www.instagram.com/caron_infotech/" target="_blank" rel="noopener noreferrer" class="cs-center" aria-label="Caron Infotech on Instagram">
                         <svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7"
                             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <rect x="3" y="3" width="18" height="18" rx="5" />
@@ -39,7 +39,7 @@
                         </svg>
                     </a>
 
-                    <a href="https://www.youtube.com/@CaronInfotech" target="_blank" class="cs-center">
+                    <a href="https://www.youtube.com/@CaronInfotech" target="_blank" rel="noopener noreferrer" class="cs-center" aria-label="Caron Infotech on YouTube">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <rect x="2" y="5" width="20" height="14" rx="4" />
