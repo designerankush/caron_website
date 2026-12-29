@@ -11,28 +11,10 @@
   | TABLE OF CONTENTS:
   |--------------------------------------------------------------------------
   | 1. Preloader
-  | 2. Mobile Menu
-  | 3. Sticky Header
+  | 2. Sticky Header
+  | 3. Scroll Up
+  | 4. Cursor Animation
 
-  | 5. Slick Slider
-  | 6. Isotop Initialize
-  | 7. Review
-  | 8. Modal Video
-  | 9. Tabs
-  | 10. Accordian
-  | 11. Counter Animation
-  | 12. Ripple
-  | 13. Parallax
-  | 14. Hobble Effect
-  | 15. Social Button Hover
-  | 16. Light Gallery
-  | 17. Scroll Up
-  | 18. Portfolio Section
-  | 19. Ripple
-  | 20. Parallax Swiper Slider
-  | 21. Dynamic contact form
-  | 22. Cursor Animation
-  |
   */
 
   /*--------------------------------------------------------------
@@ -51,27 +33,11 @@
 
   $(function () {
     $(window).trigger('resize');
-    mainNav();
     stickyHeader(); 
-    slickInit();
-    isotopInit();
-    review();
-    modalVideo();
-    tabs();   
-
     scrollUp();
-    portfolioSection();
-    parallaxSwiperSlider();
-    fullScreenSwiperSlider();
-    ecommerce();
-    if ($.exists('.wow')) {
-      new WOW().init();
-    }
   });
 
   $(window).on('scroll', function () {
-    counterInit();
-    parallaxEffect();
     showScrollUp();
   });
 
@@ -84,34 +50,7 @@
   }
 
   /*--------------------------------------------------------------
-    2. Mobile Menu
-  --------------------------------------------------------------*/
-  function mainNav() {
-    $('.cs-nav').append('<span class="cs-munu_toggle"><span></span></span>');
-    $('.menu-item-has-children').append(
-      '<span class="cs-munu_dropdown_toggle"></span>',
-    );
-    $('.cs-munu_toggle').on('click', function () {
-      $(this)
-        .toggleClass('cs-toggle_active')
-        .siblings('.cs-nav_list')
-        .slideToggle();
-    });
-    $('.cs-munu_dropdown_toggle').on('click', function () {
-      $(this).toggleClass('active').siblings('ul').slideToggle();
-      $(this).parent().toggleClass('active');
-    });
-    // Mega Menu
-    // $('.cs-mega_wrapper>li>a').removeAttr('href');
-    // Modal Btn
-    $('.cs-mode_btn').on('click', function () {
-      $(this).toggleClass('active');
-      $('body').toggleClass('cs-dark');
-    });    
-  }
-
-  /*--------------------------------------------------------------
-    3. Sticky Header
+    2. Sticky Header
   --------------------------------------------------------------*/
   function stickyHeader() {
     var $window = $(window);
@@ -140,205 +79,9 @@
       lastScrollTop = windowTop;
     });
   }
-
-  
-  /*--------------------------------------------------------------
-    5. Slick Slider
-  --------------------------------------------------------------*/
-  function slickInit() {
-    if ($.exists('.cs-slider')) {
-      $('.cs-slider').each(function () {
-        // Slick Variable
-        var $ts = $(this).find('.cs-slider_container');
-        var $slickActive = $(this).find('.cs-slider_wrapper');
-
-        // Auto Play
-        var autoPlayVar = parseInt($ts.attr('data-autoplay'), 10);
-        // Auto Play Time Out
-        var autoplaySpdVar = 3000;
-        if (autoPlayVar > 1) {
-          autoplaySpdVar = autoPlayVar;
-          autoPlayVar = 1;
-        }
-        // Slide Change Speed
-        var speedVar = parseInt($ts.attr('data-speed'), 10);
-        // Slider Loop
-        var loopVar = Boolean(parseInt($ts.attr('data-loop'), 10));
-        // Slider Center
-        var centerVar = Boolean(parseInt($ts.attr('data-center'), 10));
-        // Variable Width
-        var variableWidthVar = Boolean(
-          parseInt($ts.attr('data-variable-width'), 10),
-        );
-        // Pagination
-        var paginaiton = $(this)
-          .find('.cs-pagination')
-          .hasClass('cs-pagination');
-        // Slide Per View
-        var slidesPerView = $ts.attr('data-slides-per-view');
-        if (slidesPerView == 1) {
-          slidesPerView = 1;
-        }
-        if (slidesPerView == 'responsive') {
-          var slidesPerView = parseInt($ts.attr('data-add-slides'), 10);
-          var lgPoint = parseInt($ts.attr('data-lg-slides'), 10);
-          var mdPoint = parseInt($ts.attr('data-md-slides'), 10);
-          var smPoint = parseInt($ts.attr('data-sm-slides'), 10);
-          var xsPoing = parseInt($ts.attr('data-xs-slides'), 10);
-        }
-        // Fade Slider
-        var fadeVar = parseInt($($ts).attr('data-fade-slide'));
-        fadeVar === 1 ? (fadeVar = true) : (fadeVar = false);
-
-        // Slick Active Code
-        $slickActive.slick({ 
-          autoplay: autoPlayVar,
-          dots: paginaiton,
-          centerPadding: '28%',
-          speed: speedVar,
-          infinite: loopVar,
-          autoplaySpeed: autoplaySpdVar,
-          centerMode: centerVar,
-          fade: fadeVar, 
-          arrows: true,
-          prevArrow: $(this).find('.cs-left_arrow'),
-          nextArrow: $(this).find('.cs-right_arrow'),
-          appendDots: $(this).find('.cs-pagination'),
-          slidesToShow: slidesPerView,
-          variableWidth: variableWidthVar,
-          // slidesToScroll: slidesPerView,
-          responsive: [
-            {
-              breakpoint: 1600,
-              settings: {
-                slidesToShow: lgPoint,
-                // slidesToScroll: lgPoint,
-              },
-            },
-            {
-              breakpoint: 1200,
-              settings: {
-                slidesToShow: mdPoint,
-                // slidesToScroll: mdPoint,
-              },
-            },
-            {
-              breakpoint: 992,
-              settings: {
-                slidesToShow: smPoint,
-                // slidesToScroll: smPoint,
-              },
-            },
-            {
-              breakpoint: 768,
-              settings: {
-                slidesToShow: xsPoing,
-                slidesToScroll: xsPoing,
-              },
-            },
-          ],
-        });
-      });
-    }
-    // Testimonial Slider
-    $('.slider-for').slick({
-      slidesToShow: 1,
-      slidesToScroll: 1,
-      arrows: true,
-      // asNavFor: '.slider-nav',
-    });
-
-    // $('.slider-nav').slick({
-    //   slidesToShow: 2,
-    //   slidesToScroll: 1,
-    //   asNavFor: '.slider-for',
-    //   dots: true,
-    //   centerMode: true,
-    //   focusOnSelect: true,
-    //   variableWidth: true,
-    // });
-  }
-
-  /*--------------------------------------------------------------
-    6. Isotop Initialize
-  --------------------------------------------------------------*/
-  function isotopInit() {
-    if ($.exists('.cs-isotop')) {
-      $('.cs-isotop').isotope({
-        itemSelector: '.cs-isotop_item',
-        transitionDuration: '0.60s',
-        percentPosition: true,
-        masonry: {
-          columnWidth: '.cs-grid_sizer',
-        },
-      });
-      /* Active Class of Portfolio*/
-      $('.cs-isotop_filter ul li').on('click', function (event) {
-        $(this).siblings('.active').removeClass('active');
-        $(this).addClass('active');
-        event.preventDefault();
-      });
-      /*=== Portfolio filtering ===*/
-      $('.cs-isotop_filter ul').on('click', 'a', function () {
-        var filterElement = $(this).attr('data-filter');
-        $('.cs-isotop').isotope({
-          filter: filterElement,
-        });
-      });
-    }
-  }
-
-  /*--------------------------------------------------------------
-    7. Review
-  --------------------------------------------------------------*/
-  function review() {
-    $('.cs-rating').each(function () {
-      var review = $(this).data('rating');
-      var reviewVal = review * 20 + '%';
-      $(this).find('.cs-rating_percentage').css('width', reviewVal);
-    });
-  }
-
-  /*--------------------------------------------------------------
-    8. Modal Video
-  --------------------------------------------------------------*/
-  function modalVideo() {
-    $(document).on('click', '.cs-video_open', function (e) {
-      e.preventDefault();
-      var video = $(this).attr('href');
-      video = video.split('?v=')[1].trim();
-      $('.cs-video_popup_container iframe').attr(
-        'src',
-        `https://www.youtube.com/embed/${video}`,
-      );
-      $('.cs-video_popup').addClass('active');
-    });
-    $('.cs-video_popup_close, .cs-video_popup_layer').on('click', function (e) {
-      $('.cs-video_popup').removeClass('active');
-      $('html').removeClass('overflow-hidden');
-      $('.cs-video_popup_container iframe').attr('src', 'about:blank');
-      e.preventDefault();
-    });
-  }
-
-  /*--------------------------------------------------------------
-    9. Tabs
-  --------------------------------------------------------------*/
-  function tabs() {
-    $('.cs-tabs .cs-tab_links a').on('click', function (e) {
-      var currentAttrValue = $(this).attr('href');
-      $('.cs-tabs ' + currentAttrValue)
-        .fadeIn(400)
-        .siblings()
-        .hide();
-      $(this).parents('li').addClass('active').siblings().removeClass('active');
-      e.preventDefault();
-    });
-  }
-
     
   /*--------------------------------------------------------------
-    17. Scroll Up
+    3. Scroll Up
   --------------------------------------------------------------*/
   function scrollUp() {
     $('.cs-scrollup').on('click', function (e) {
@@ -362,109 +105,7 @@
   }
 
   /*--------------------------------------------------------------
-    18. Portfolio Section
-  --------------------------------------------------------------*/
-  function portfolioSection() {
-    $('.cs-portfolio.cs-style2 .cs-text_btn').hover(
-      function () {
-        $(this)
-          .parents('.cs-portfolio')
-          .find('.cs-portfolio_img')
-          .addClass('active');
-      },
-      function () {
-        $(this)
-          .parents('.cs-portfolio')
-          .find('.cs-portfolio_img')
-          .removeClass('active');
-      },
-    );
-  }
-  /*--------------------------------------------------------------
-    20. Parallax Swiper Slider
-  --------------------------------------------------------------*/
-  function parallaxSwiperSlider() {
-    if ($.exists('.cs-parallax_slider')) {
-      // Params
-      let mainSliderSelector = '.cs-parallax_slider',
-        interleaveOffset = 0.5;
-      // Main Slider
-      let mainSliderOptions = {
-        loop: true,
-        speed: 1000,
-        autoplay: false,
-        loopAdditionalSlides: 10,
-        grabCursor: true,
-        watchSlidesProgress: true,
-        mousewheel: true,
-        navigation: {
-          nextEl: '.cs-swiper_button_next',
-          prevEl: '.cs-swiper_button_prev',
-        },
-        pagination: {
-          el: '.cs-swiper_pagination',
-          clickable: true,
-        },
-        on: {
-          init: function () {
-            this.autoplay.stop();
-          },
-          imagesReady: function () {
-            this.el.classList.remove('loading');
-            this.autoplay.start();
-          },
-          progress: function (swiper) {
-            for (let i = 0; i < swiper.slides.length; i++) {
-              let slideProgress = swiper.slides[i].progress,
-                innerOffset = swiper.width * interleaveOffset,
-                innerTranslate = slideProgress * innerOffset;
-
-              swiper.slides[i].querySelector(
-                '.cs-swiper_parallax_bg',
-              ).style.transform = 'translateX(' + innerTranslate + 'px)';
-            }
-          },
-          touchStart: function (swiper) {
-            for (let i = 0; i < swiper.slides.length; i++) {
-              swiper.slides[i].style.transition = '';
-            }
-          },
-          setTransition: function (swiper, transition) {
-            for (let i = 0; i < swiper.slides.length; i++) {
-              swiper.slides[i].style.transition = transition + 'ms';
-              swiper.slides[i].querySelector(
-                '.cs-swiper_parallax_bg',
-              ).style.transition = transition + 'ms';
-            }
-          },
-        },
-      };
-      let mainSlider = new Swiper(mainSliderSelector, mainSliderOptions);
-    }
-  }
-
-  /* Vertical Full Screen Swiper Slider Active */
-  function fullScreenSwiperSlider() {
-    if ($.exists('.cs-fullscreen_swiper_slider')) {
-      var swiper = new Swiper('.cs-fullscreen_swiper_slider', {
-        direction: 'vertical',
-        mousewheel: true,
-        loop: true,
-        speed: 1000,
-        pagination: {
-          el: '.cs-swiper_pagination',
-          clickable: true,
-        },
-        navigation: {
-          nextEl: '.cs-swiper_button_next',
-          prevEl: '.cs-swiper_button_prev',
-        },
-      });
-    }
-  }
-  
-  /*--------------------------------------------------------------
-    22. Cursor Animation
+    4. Cursor Animation
   --------------------------------------------------------------*/
   $(function () {
     $('body').append('<span class="cs-cursor_lg d"></span>');
