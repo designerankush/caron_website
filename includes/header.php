@@ -157,7 +157,7 @@ $og_image = $og_image ?? $__baseUrl . '/assets/img/about/social-card.jpg';
   <meta name="theme-color" content="#080808"> 
   
   <!-- CSS Files -->
-  <!-- <link rel="stylesheet" href="assets/css/plugins/bootstrap.min.css">  -->
+  <link rel="stylesheet" href="assets/css/plugins/bootstrap.min.css"> 
   <!-- <link rel="stylesheet" href="assets/css/plugins/slick.css"> -->
   <link rel="stylesheet" href="assets/css/plugins/lightgallery.min.css">
   <link rel="stylesheet" href="assets/css/style.css"> 
