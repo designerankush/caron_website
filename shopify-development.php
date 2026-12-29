@@ -20,8 +20,9 @@
         </nav>
 
         <p class="ci-shop-kicker">Shopify development services</p>
-        <h1>Better stores.<br>Smarter commerce.<br><span>Built on Shopify.</span></h1>
-        <p class="ci-shop-lead">We design and engineer Shopify storefronts that feel distinctly yours. From a custom Liquid theme to complex commerce integrations, we help brands launch, operate and grow with confidence.</p>
+        <h1>Shopify Development Services for Growing Brands</h1>
+        <p>Caron Infotech delivers Shopify development services for startups and growing eCommerce brands. From Shopify store development and theme customisation to platform
+    migration and third-party integrations, we build scalable, user-friendly shopping experiences designed to support business growth.</p>
         <div class="ci-shop-actions">
           <a class="ci-shop-btn" href="/start-a-project">Discuss your Shopify project <span aria-hidden="true">↗</span></a>
           <a class="ci-shop-text-link" href="#shopify-work">Explore our work <span aria-hidden="true">↓</span></a>
