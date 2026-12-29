@@ -42,23 +42,21 @@
     1. Preloader
   --------------------------------------------------------------*/
   $('body').addClass('is-loading');
-
   function preloader() {
-      $('.cs-preloader_in').fadeOut();
-      $('.cs-preloader').delay(160).fadeOut(300, function () {
-        $(this).addClass('is-hidden');
+    $('.cs-preloader_in').fadeOut();
+    $('.cs-preloader').delay(160).fadeOut(300, function () {
+      $(this).addClass('is-hidden');
+      $('body')
+        .removeClass('is-loading')
+        .addClass('is-loaded');
+    });
 
+    // Handle pages without a preloader
+    if (!$('.cs-preloader').length) {
         $('body')
-          .removeClass('is-loading')
-          .addClass('is-loaded');
-      });
-  
-      // Handle pages without a preloader
-      if (!$('.cs-preloader').length) {
-          $('body')
-              .removeClass('is-loading')
-              .addClass('is-loaded');
-      }
+            .removeClass('is-loading')
+            .addClass('is-loaded');
+    }
   }
 
   /*--------------------------------------------------------------
