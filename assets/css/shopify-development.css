@@ -15,8 +15,7 @@
 .ci-shop section[id]{scroll-margin-top:110px}
 .ci-shop-hero{padding:35px 0 45px;background:radial-gradient(ellipse at 82% 36%,#20494b 0%,#102325 38%,transparent 70%)}
 .ci-shop-hero-grid{display:grid;grid-template-columns:1fr 1.02fr;align-items:center;gap:clamp(28px,5vw,82px)}
-.ci-shop-crumb{display:flex;flex-wrap:wrap;gap:9px;align-items:center;font-size:13px;color:var(--shop-muted);margin-bottom:31px}
-.ci-shop-crumb a:hover,.ci-shop-text-link:hover{color:var(--primary-color)}
+
 .ci-shop-kicker{display:flex;align-items:center;gap:9px;color:var(--primary-color)!important;text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:700;margin-bottom:18px!important}
 .ci-shop-kicker::before{content:"";width:7px;height:7px;flex:none;border-radius:50%;background:currentColor}
 .ci-shop-lead{margin-top:24px!important;font-size:17px;max-width:660px}

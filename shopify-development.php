@@ -2,12 +2,21 @@
 $loadTurnstile = true;
 include 'includes/header.php';
 ?>
-<link rel="stylesheet" href="/assets/css/shopify-development.css?v=1">
+
+<link rel="stylesheet" href="/assets/css/shopify-development.css">
 <main class="ci-shop">
   <section class="ci-shop-hero">
     <div class="container ci-shop-hero-grid">
       <div>
-        <nav class="ci-shop-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/service">Services</a><span>/</span><span aria-current="page">Shopify Development</span></nav>
+
+        <nav class="bread__crumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span>/</span>
+          <a href="/service">Services</a>
+          <span>/</span>
+          <span aria-current="page">Shopify Development</span>
+        </nav>
+
         <p class="ci-shop-kicker">Shopify development services</p>
         <h1>Better stores.<br>Smarter commerce.<br><span>Built on Shopify.</span></h1>
         <p class="ci-shop-lead">We design and engineer Shopify storefronts that feel distinctly yours. From a custom Liquid theme to complex commerce integrations, we help brands launch, operate and grow with confidence.</p>

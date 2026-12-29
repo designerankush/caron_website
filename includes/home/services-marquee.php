@@ -3,6 +3,7 @@
         <ul class="ci-marquee-list">
             <li>SaaS Development</li>
             <li>Web Applications</li>
+            <li>Shopify Applications</li>
             <li>iOS &amp; Android Apps</li>
             <li>AI &amp; Machine Learning</li>
             <li>Blockchain &amp; Web3</li>
