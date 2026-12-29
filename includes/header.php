@@ -158,7 +158,7 @@ $og_image = $og_image ?? $__baseUrl . '/assets/img/about/social-card.jpg';
   
   <!-- CSS Files -->
   <link rel="stylesheet" href="assets/css/plugins/bootstrap.min.css"> 
-  <link rel="stylesheet" href="assets/css/plugins/slick.css">
+  <!-- <link rel="stylesheet" href="assets/css/plugins/slick.css"> -->
   <link rel="stylesheet" href="assets/css/plugins/lightgallery.min.css">
   <link rel="stylesheet" href="assets/css/style.css"> 
 

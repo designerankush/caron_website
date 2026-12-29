@@ -8,6 +8,10 @@
   --primary-color: #05abc3;
 }
 
+*, ::after, ::before {
+  box-sizing: border-box;
+}
+
 .container {
   padding-inline: 15px;
   margin: 0 auto;
