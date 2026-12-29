@@ -1,7 +1,7 @@
 /* Shopify page only. Shared .container and site font remain unchanged. */
 .ci-shop{--shop-muted:#a9b9bd;--shop-line:#294044;--shop-panel:#111b1d;background:#090d0e;color:#f4f7f7;overflow:clip}
 .ci-shop :is(h1,h2,h3,p,ul,figure){margin:0}
-.ci-shop :is(h1,h2,h3){color:inherit;letter-spacing:-.045em;line-height:1.12;font-weight:650}
+.ci-shop :is(h1,h2,h3){color:inherit;letter-spacing:-.045em;line-height:1.12;font-weight:600}
 .ci-shop h1{font-size:clamp(44px, 4vw, 70px)} 
 .ci-shop h2{font-size:clamp(34px,3.7vw,56px)}
 .ci-shop h3{font-size:clamp(20px,1.8vw,30px)}
@@ -22,7 +22,7 @@
 .ci-shop-actions{display:flex;align-items:center;gap:23px;flex-wrap:wrap;margin-top:30px}
 .ci-shop-btn{display:inline-flex;align-items:center;justify-content:center;gap:15px;padding:15px 21px;background:var(--primary-color);color:#061416!important;border-radius:7px;font-weight:700;font-size:14px;transition:background .2s,transform .2s}
 .ci-shop-btn:hover{background:#6ae2ed;transform:translateY(-2px)}
-.ci-shop-text-link{display:inline-flex;align-items:center;gap:12px;font-weight:650;font-size:15px;border-bottom:1px solid #486064;padding:8px 0;transition:color .2s}
+.ci-shop-text-link{display:inline-flex;align-items:center;gap:12px;font-weight:600;font-size:15px;border-bottom:1px solid #486064;padding:8px 0;transition:color .2s}
 .ci-shop-text-link span{color:var(--primary-color)}
 .ci-shop-hero-tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:30px}
 .ci-shop-hero-tags span{border:1px solid var(--shop-line);border-radius:30px;padding:7px 11px;font-size:12px;color:#c3d2d3}
@@ -50,14 +50,14 @@
 .ci-shop-service-card:hover{border-color:var(--primary-color);transform:translateY(-4px)}
 .ci-shop-service-card::before{content:"";display:block;width:32px;height:3px;background:var(--primary-color);margin-bottom:24px;border-radius:3px}
 .ci-shop-service-card h3{margin-bottom:12px}
-.ci-shop-service-card p{font-size:14px;line-height:1.6;
+.ci-shop-service-card p{font-size:14px;line-height:1.6;}
 .ci-shop :is(.ci-shop-service-card,.ci-shop-hire-grid article,.ci-shop-phase) ul{list-style:none;padding:17px 0 0;margin:16px 0 0;border-top:1px solid var(--shop-line);display:grid;gap:9px}
 .ci-shop :is(.ci-shop-service-card,.ci-shop-hire-grid article,.ci-shop-phase) li{position:relative;padding-left:15px;color:#c5d3d4;font-size:13px;line-height:1.55}
 .ci-shop :is(.ci-shop-service-card,.ci-shop-hire-grid article,.ci-shop-phase) li::before{content:"";width:5px;height:5px;background:var(--primary-color);border-radius:50%;position:absolute;left:0;top:.62em}
 .ci-shop-engineering{background:radial-gradient(ellipse at 12% 35%,#18373b,transparent 65%),#10191a;border-block:1px solid var(--shop-line)}
 .ci-shop-engineering-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(30px,6vw,90px)}
 .ci-shop-engineering-visual{border:1px solid #416267;border-radius:16px;overflow:hidden;box-shadow:0 20px 65px #0006}
-.ci-shop-engineering-visual>div{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:15px 19px;background:#142426;font-size:15px;font-weight:650}
+.ci-shop-engineering-visual>div{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:15px 19px;background:#142426;font-size:15px;font-weight:600}
 .ci-shop-engineering-visual small{font-size:12px;color:var(--shop-muted);font-weight:400}
 .ci-shop-feature-list{margin:25px 0 18px}
 .ci-shop-feature-list article{display:flex;gap:15px;padding:19px 0;border-top:1px solid var(--shop-line)}

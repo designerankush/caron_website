@@ -1,8 +1,12 @@
 <?php
-  $isHomePage = true;
-  $loadTurnstile = true;
-  include 'includes/header.php';
+$isHomePage = true;
+$ciHomeUpgrade = true;
+$loadTurnstile = true;
+include 'includes/header.php';
 ?>
+<?php if (empty($ciHomeUpgradeCssLoaded)): ?>
+  <link rel="stylesheet" href="/assets/css/home-upgrade.css">
+<?php endif; ?>
 
 <!-- Hero Section -->
 <?php include 'includes/home-hero.php'; ?>
@@ -10,410 +14,370 @@
 <!-- Marque -->
 <?php include 'includes/home/services-marquee.php'; ?>
 
-  <!-- Start Service Section -->
-  <section id="service">
-    <div class="cs-height_150 cs-height_lg_80"></div>
+<div class="ci-hx">
+  <section id="service" class="ci-hx-section ci-hx-expertise ci-hx-expertise-v4" aria-labelledby="ci-hx-services-title">
     <div class="container">
-      <div class="row">
-        <div class="col-xl-4">
-          <div class="cs-section_heading cs-style1">
-            <h3 class="cs-section_subtitle">Our Expertise</h3>
-            <h2 class="cs-section_title">Software Development &amp; Digital Technology Services</h2>  
-            <p>
-                From product strategy and UI/UX design to web, mobile, SaaS, AI and enterprise development, we deliver scalable technology
-                solutions tailored to your business goals.
-            </p>
-            <div class="cs-height_45 cs-height_lg_20"></div>
-            <a href="services.php" class="cs-text_btn wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay="0.2s">
-              <span>See All Services</span>
-              <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M25.5303 6.53033C25.8232 6.23744 25.8232 5.76256 25.5303 5.46967L20.7574 0.696699C20.4645 0.403806 19.9896 0.403806 19.6967 0.696699C19.4038 0.989593 19.4038 1.46447 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM0 6.75H25V5.25H0V6.75Z"
-                  fill="currentColor"></path>
-              </svg>
-            </a>
-          </div>
-          <div class="cs-height_90 cs-height_lg_45"></div>
+      <div class="ci-hx-heading">
+        <div>
+          <p class="ci-hx-kicker">Our Expertise</p>
+          <h2 id="ci-hx-services-title">From idea to<br><span>digital impact.</span></h2>
         </div>
-        <div class="col-xl-8">
-          <div class="row gx-2 gx-lg-4 services_list">
-            <div class="col-lg-3 col-sm-6 cs-hidden_mobile"></div>
-            <div class="col-lg-3 col-6">
-              <div class="cs-hobble">
-                <a href="saas-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="/assets/img/saas-development.jpg" alt="SaaS and cloud software development" width="196" height="196" loading="lazy" decoding="async">
-                  <div class="cs-card_overlay"></div>
-                  <div class="cs-card_info">
-                    <span class="cs-hover_layer3 cs-accent_bg"></span>
-                    <h2 class="cs-card_title">SaaS and Software Development</h2>
-                  </div>
-                </a>
-              </div>
-              <div class="cs-height_0 cs-height_lg_10"></div>
-            </div>
-            <div class="col-lg-3 col-sm-6 cs-hidden_mobile"></div>
-            <div class="col-lg-3 col-6">
-              <div class="cs-hobble">
-                <a href="web-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="/assets/img/service_4.jpeg" alt="Web and eCommerce development services" width="196" height="196" loading="lazy" decoding="async">
-                  <div class="cs-card_overlay"></div>
-                  <div class="cs-card_info">
-                    <span class="cs-hover_layer3 cs-accent_bg"></span>
-                    <h2 class="cs-card_title">Web Development</h2>
-                  </div>
-                </a>
-              </div>
-              <div class="cs-height_0 cs-height_lg_10"></div>
-            </div>
-            <div class="col-lg-3 col-6">
-              <div class="cs-hobble">
-                <a href="game-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="/assets/img/service_3.jpeg" alt="2D and 3D game development" width="196" height="196" loading="lazy" decoding="async">
-                  <div class="cs-card_overlay"></div>
-                  <div class="cs-card_info">
-                    <span class="cs-hover_layer3 cs-accent_bg"></span>
-                    <h2 class="cs-card_title">Game Development</h2>
-                  </div>
-                </a>
-              </div>
-              <div class="cs-height_0 cs-height_lg_10"></div>
-            </div>
-            <div class="col-lg-3 col-sm-6 cs-hidden_mobile"></div>
-            <div class="col-lg-3 col-6">
-              <div class="cs-hobble">
-                <a href="mobile-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="/assets/img/mobile-dev.jpg" alt="iOS and Android mobile app development" width="196" height="196" loading="lazy" decoding="async">
-                  <div class="cs-card_overlay"></div>
-                  <div class="cs-card_info">
-                    <span class="cs-hover_layer3 cs-accent_bg"></span>
-                    <h2 class="cs-card_title">Mobile Development</h2>
-                  </div>
-                </a>
-              </div>
-              <div class="cs-height_0 cs-height_lg_10"></div>
-            </div>
-            <div class="col-lg-3 col-sm-6 cs-hidden_mobile"></div>
-            <div class="col-lg-3 col-sm-6 cs-hidden_mobile"></div>
-            <div class="col-lg-3 col-6">
-              <div class="cs-hobble">
-                <a href="ar-vr-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="/assets/img/vr-dev.jpg" alt="Augmented and virtual reality development" width="196" height="196" loading="lazy" decoding="async">
-                  <div class="cs-card_overlay"></div>
-                  <div class="cs-card_info">
-                    <span class="cs-hover_layer3 cs-accent_bg"></span>
-                    <h2 class="cs-card_title">AR/VR Development</h2>
-                  </div>
-                </a>
-              </div>
-              <div class="cs-height_0 cs-height_lg_10"></div>
-            </div>
-            <div class="col-lg-3 col-sm-6 cs-hidden_mobile"></div>
-            <div class="col-lg-3 col-6">
-              <div class="cs-hobble">
-                <a href="ai-dapps-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="/assets/img/ai-dev.jpg" alt="Artificial intelligence application development" width="196" height="196" loading="lazy" decoding="async">
-                  <div class="cs-card_overlay"></div>
-                  <div class="cs-card_info">
-                    <span class="cs-hover_layer3 cs-accent_bg"></span>
-                    <h2 class="cs-card_title">AI, Dapps Development</h2>
-                  </div>
-                </a>
-              </div>
-              <div class="cs-height_0 cs-height_lg_10"></div>
-            </div>
-            <div class="col-lg-3 col-6">
-              <div class="cs-hobble">
-                <a href="blockchain-development.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="/assets/img/blockchain-dev.jpg" alt="Blockchain and Web3 development" width="196" height="196" loading="lazy" decoding="async">
-                  <div class="cs-card_overlay"></div>
-                  <div class="cs-card_info">
-                    <span class="cs-hover_layer3 cs-accent_bg"></span>
-                    <h2 class="cs-card_title">Blockchain Development</h2>
-                  </div>
-                </a>
-              </div>
-            </div>
-            <div class="col-lg-3 col-sm-6 cs-hidden_mobile"></div>
-            <div class="col-lg-3 col-6">
-              <div class="cs-hobble">
-                <a href="3d-design-animation.php" class="cs-card cs-style1 cs-hover_layer1">
-                  <img src="/assets/img/3d-design.jpg" alt="3D modeling and animation" loading="lazy" decoding="async">
-                  <div class="cs-card_overlay"></div>
-                  <div class="cs-card_info">
-                    <span class="cs-hover_layer3 cs-accent_bg"></span>
-                    <h2 class="cs-card_title">3D Design and Animation</h2>
-                  </div>
-                </a>
-              </div>
-            </div>
-
-          </div>
+        <div>
+          <p>Strategy, design, engineering and growth — explore our services for every stage of your digital journey.
+          </p><a class="ci-hx-link" href="/service">Explore all services <span aria-hidden="true">↗</span></a>
         </div>
       </div>
+      <div class="ci-hx-offer-grid ci-hx-icon-grid">
+        <a class="ci-hx-offer" href="/saas-development.php">
+          <div class="ci-hx-icon-box" aria-hidden="true"><svg class="ci-hx-icon" width="48" height="48"
+              viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+              stroke-linejoin="round" focusable="false">
+              <path d="M12 33h24a8 8 0 0 0 0-16h-1.5A11 11 0 0 0 13 18a7.5 7.5 0 0 0-1 15Z" />
+              <g class="ci-hx-icon-motion ci-hx-icon-lift">
+                <path d="M24 34V22m-5 5 5-5 5 5" />
+              </g>
+            </svg></div>
+          <div class="ci-hx-offer-body">
+            <h3>SaaS &amp; Software Development</h3>
+            <p>Scalable SaaS platforms, enterprise systems and cloud-native applications.</p>
+            <span class="ci-hx-offer-action">Explore service <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="ci-hx-offer" href="/web-development.php">
+          <div class="ci-hx-icon-box" aria-hidden="true"><svg class="ci-hx-icon" width="48" height="48"
+              viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+              stroke-linejoin="round" focusable="false">
+              <rect x="5" y="8" width="38" height="31" rx="5" />
+              <path d="M5 17h38m-32-4h1m4 0h1" />
+              <g class="ci-hx-icon-motion ci-hx-icon-breathe">
+                <path d="m18 23-5 5 5 5m12-10 5 5-5 5m-4-12-4 14" />
+              </g>
+            </svg></div>
+          <div class="ci-hx-offer-body">
+            <h3>Web &amp; eCommerce Development</h3>
+            <p>High-performance websites, web applications and commerce experiences.</p>
+            <span class="ci-hx-offer-action">Explore service <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="ci-hx-offer"
+          href="<?= is_file(__DIR__ . '/shopify-development.php') ? '/shopify-development' : '/web-development.php' ?>">
+          <div class="ci-hx-icon-box" aria-hidden="true"><svg class="ci-hx-icon" width="48" height="48"
+              viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+              stroke-linejoin="round" focusable="false">
+              <path d="M12 16h24l4 24H8l4-24Z" />
+              <path d="M18 16v-4a6 6 0 0 1 12 0v4" />
+              <g class="ci-hx-icon-motion ci-hx-icon-lift">
+                <path d="m19 28 4 4 8-9" />
+              </g>
+            </svg></div>
+          <div class="ci-hx-offer-body">
+            <h3>Shopify Development</h3>
+            <p>Custom storefronts, Liquid themes, apps and integrations.</p>
+            <span class="ci-hx-offer-action">Explore service <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="ci-hx-offer" href="/mobile-development.php">
+          <div class="ci-hx-icon-box" aria-hidden="true"><svg class="ci-hx-icon" width="48" height="48"
+              viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+              stroke-linejoin="round" focusable="false">
+              <rect x="13" y="5" width="22" height="38" rx="5" />
+              <path d="M21 9h6m-5 30h4" />
+              <g class="ci-hx-icon-motion ci-hx-icon-breathe">
+                <rect x="18" y="18" width="12" height="10" rx="2" />
+                <path d="m21 23 2 2 4-4" />
+              </g>
+            </svg></div>
+          <div class="ci-hx-offer-body">
+            <h3>Mobile App Development</h3>
+            <p>Native and cross-platform apps for iOS and Android.</p>
+            <span class="ci-hx-offer-action">Explore service <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="ci-hx-offer" href="/ui-ux-design.php">
+          <div class="ci-hx-icon-box" aria-hidden="true"><svg class="ci-hx-icon" width="48" height="48"
+              viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+              stroke-linejoin="round" focusable="false">
+              <rect x="5" y="7" width="38" height="34" rx="4" />
+              <path d="M5 15h38M11 21v13m5-13h12m-12 6h8m-8 7h8" />
+              <g class="ci-hx-icon-motion ci-hx-icon-cursor">
+                <path d="m29 24 10 7-5 1-2 5-3-13Z" />
+              </g>
+            </svg></div>
+          <div class="ci-hx-offer-body">
+            <h3>UI/UX Design</h3>
+            <p>Research, intuitive interfaces and design systems.</p>
+            <span class="ci-hx-offer-action">Explore service <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="ci-hx-offer" href="/ai-dapps-development.php">
+          <div class="ci-hx-icon-box" aria-hidden="true"><svg class="ci-hx-icon" width="48" height="48"
+              viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+              stroke-linejoin="round" focusable="false">
+              <rect x="10" y="10" width="28" height="28" rx="7" />
+              <path d="M17 5v5m7-5v5m7-5v5M17 38v5m7-5v5m7-5v5M5 17h5m-5 7h5m-5 7h5m28-14h5m-5 7h5m-5 7h5" />
+              <g class="ci-hx-icon-motion ci-hx-icon-breathe">
+                <circle cx="24" cy="24" r="6" />
+                <path d="M24 16v3m0 10v3m-8-8h3m10 0h3" />
+              </g>
+            </svg></div>
+          <div class="ci-hx-offer-body">
+            <h3>AI &amp; DApps Development</h3>
+            <p>Intelligent workflows, AI applications and decentralized products.</p>
+            <span class="ci-hx-offer-action">Explore service <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="ci-hx-offer" href="/automation-integrations.php">
+          <div class="ci-hx-icon-box" aria-hidden="true"><svg class="ci-hx-icon" width="48" height="48"
+              viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+              stroke-linejoin="round" focusable="false">
+              <rect x="5" y="6" width="13" height="12" rx="3" />
+              <rect x="30" y="30" width="13" height="12" rx="3" />
+              <path d="M11.5 18v12a6 6 0 0 0 6 6H30M18 12h12a6 6 0 0 1 6 6v6" />
+              <g class="ci-hx-icon-motion ci-hx-icon-cursor">
+                <path d="m32 20 4 4 4-4M26 32l4 4-4 4" />
+              </g>
+            </svg></div>
+          <div class="ci-hx-offer-body">
+            <h3>Automation &amp; Integrations</h3>
+            <p>Connect business tools and simplify repetitive operations.</p>
+            <span class="ci-hx-offer-action">Explore service <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="ci-hx-offer" href="/blockchain-development.php">
+          <div class="ci-hx-icon-box" aria-hidden="true"><svg class="ci-hx-icon" width="48" height="48"
+              viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+              stroke-linejoin="round" focusable="false">
+              <path d="m24 5 9 5v10l-9 5-9-5V10l9-5Zm-13 18 9 5v10l-9 5-9-5V28l9-5Zm26 0 9 5v10l-9 5-9-5V28l9-5Z" />
+              <g class="ci-hx-icon-motion ci-hx-icon-breathe">
+                <path d="M24 25v8m-4 0h8" />
+              </g>
+            </svg></div>
+          <div class="ci-hx-offer-body">
+            <h3>Blockchain Development</h3>
+            <p>Smart contracts, Web3 platforms and distributed systems.</p>
+            <span class="ci-hx-offer-action">Explore service <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="ci-hx-offer" href="/game-development.php">
+          <div class="ci-hx-icon-box" aria-hidden="true"><svg class="ci-hx-icon" width="48" height="48"
+              viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+              stroke-linejoin="round" focusable="false">
+              <path d="M15 14h18c4 0 6 3 7 7l4 13a5 5 0 0 1-9 4l-5-7H18l-5 7a5 5 0 0 1-9-4l4-13c1-4 3-7 7-7Z" />
+              <path d="M14 20v10m-5-5h10" />
+              <g class="ci-hx-icon-motion ci-hx-icon-breathe">
+                <circle cx="31" cy="23" r="1.6" />
+                <circle cx="36" cy="28" r="1.6" />
+              </g>
+            </svg></div>
+          <div class="ci-hx-offer-body">
+            <h3>Game Development</h3>
+            <p>Immersive 2D and 3D games across platforms.</p>
+            <span class="ci-hx-offer-action">Explore service <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="ci-hx-offer" href="/ar-vr-development.php">
+          <div class="ci-hx-icon-box" aria-hidden="true"><svg class="ci-hx-icon" width="48" height="48"
+              viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+              stroke-linejoin="round" focusable="false">
+              <path d="M9 14h30a5 5 0 0 1 5 5v11a5 5 0 0 1-5 5h-8l-7-6-7 6H9a5 5 0 0 1-5-5V19a5 5 0 0 1 5-5Z" />
+              <path d="M4 23H1m43 0h3" />
+              <g class="ci-hx-icon-motion ci-hx-icon-breathe">
+                <circle cx="15" cy="24" r="4" />
+                <circle cx="33" cy="24" r="4" />
+              </g>
+            </svg></div>
+          <div class="ci-hx-offer-body">
+            <h3>AR/VR Development</h3>
+            <p>Interactive augmented and virtual reality experiences.</p>
+            <span class="ci-hx-offer-action">Explore service <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="ci-hx-offer" href="/3d-design-animation.php">
+          <div class="ci-hx-icon-box" aria-hidden="true"><svg class="ci-hx-icon" width="48" height="48"
+              viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+              stroke-linejoin="round" focusable="false">
+              <path d="m24 5 16 9v20l-16 9-16-9V14L24 5Zm0 19 16-10M24 24 8 14m16 10v19" />
+              <g class="ci-hx-icon-motion ci-hx-icon-orbit">
+                <path d="m17 10 16 9v8" />
+              </g>
+            </svg></div>
+          <div class="ci-hx-offer-body">
+            <h3>3D Design &amp; Animation</h3>
+            <p>Product visualization, modeling and motion.</p>
+            <span class="ci-hx-offer-action">Explore service <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="ci-hx-offer" href="/digital-marketing.php">
+          <div class="ci-hx-icon-box" aria-hidden="true"><svg class="ci-hx-icon" width="48" height="48"
+              viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+              stroke-linejoin="round" focusable="false">
+              <path d="M7 7v34h35" />
+              <path d="M13 33v-5m9 5V23m9 10V17m9 16V11" />
+              <g class="ci-hx-icon-motion ci-hx-icon-cursor">
+                <path d="m12 22 10-6 9-5 9-5m-7 0h7v7" />
+              </g>
+            </svg></div>
+          <div class="ci-hx-offer-body">
+            <h3>Digital Marketing</h3>
+            <p>Search visibility, campaigns and digital growth.</p>
+            <span class="ci-hx-offer-action">Explore service <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+      </div>
     </div>
-    <div class="cs-height_80 cs-height_lg_50"></div>
   </section>
-  <!-- End Service Section -->
- 
-  <!-- Start Latest Project -->
-  <section>
+
+  <section class="ci-hx-section ci-hx-recent" id="recent-projects" aria-labelledby="ci-hx-recent-title">
     <div class="container">
-      <div class="cs-height_50 cs-height_lg_45"></div>
-      <div class="cs-section_heading cs-style1 text-center">
-        <h3 class="cs-section_subtitle">Innovative Solutions</h3>
-        <h2 class="cs-section_title wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">Recently Completed Projects</h2>
-      </div>
-    </div>
-    <div class="cs-height_50 cs-height_lg_45"></div>
-    <div class="cs-slider cs-style3 cs-gap-24">
-      <div class="cs-slider_container" data-autoplay="0" data-loop="1" data-speed="600" data-center="1"
-        data-slides-per-view="1">
-        <div class="cs-slider_wrapper">
-          <div class="cs-slide">
-            <a href="portfolio.php" class="cs-portfolio cs-style1 cs-bg">
-              <div class="cs-portfolio_hover"></div>
-              <div class="cs-portfolio_bg">
-                <img src="/assets/img/portfolios/nextGen/nextGen_thumb.jpg" alt="nextGen" width="842" height="505" loading="lazy" decoding="async">
-              </div>
-              <div class="cs-portfolio_info">
-                <div class="cs-portfolio_info_bg cs-accent_bg"></div>
-                <h2 class="cs-portfolio_title">Next Gen App</h2>
-                <div class="cs-portfolio_subtitle">NXTGEN Football connects players, coaches, and providers for football development. <span class="text-decoration-underline">See More</span></div>
-              </div>
-            </a>
-          </div>
-          <!-- .cs-slide 1--> 
-          <div class="cs-slide">
-            <a href="portfolio.php" class="cs-portfolio cs-style1 cs-bg">
-              <div class="cs-portfolio_hover"></div>
-              <div class="cs-portfolio_bg">
-                <img src="/assets/img/portfolios/cribbage/Cribbage-thumbnail.jpg" alt="Cribbage" width="842" height="512" loading="lazy" decoding="async"> 
-              </div>
-              <div class="cs-portfolio_info">
-                <div class="cs-portfolio_info_bg cs-accent_bg"></div>
-                <h2 class="cs-portfolio_title">Cribbage</h2>
-                <div class="cs-portfolio_subtitle">Cribbage Pegboard app helps track scores digitally while playing the traditional card game Cribbage. 
-                  <!-- <span class="text-decoration-underline">See Details</span> -->
-                </div>
-              </div>
-            </a>
-          </div>
-          <!-- .cs-slide 2--> 
-          <div class="cs-slide">
-            <a href="portfolio.php" class="cs-portfolio cs-style1 cs-bg">
-              <div class="cs-portfolio_hover"></div>
-              <div class="cs-portfolio_bg">
-                <img src="/assets/img/portfolios/inside-injury/Inside_Injury_thumb.jpg" alt="inside Injury" width="842" height="512" loading="lazy" decoding="async">
-              </div>
-              <div class="cs-portfolio_info">
-                <div class="cs-portfolio_info_bg cs-accent_bg"></div>
-                <h2 class="cs-portfolio_title">Inside Injury</h2>
-                <div class="cs-portfolio_subtitle">Inside Injuries provides injury analysis, recovery projections, and risk assessments for athletes using medical data. <span class="text-decoration-underline">See Details</span></div>
-              </div>
-            </a>
-          </div>
-          <!-- .cs-slide 3 -->
-          <div class="cs-slide">
-            <a href="portfolio.php" class="cs-portfolio cs-style1 cs-bg">
-              <div class="cs-portfolio_hover"></div>
-              <div class="cs-portfolio_bg" data-src=""></div>
-              <div class="cs-portfolio_bg">
-                <img src="/assets/img/portfolios/Mazakins-kids.jpg" width="1200" height="730" alt="Moodsters" loading="lazy" decoding="async">
-              </div>
-              <div class="cs-portfolio_info">
-                <div class="cs-portfolio_info_bg cs-accent_bg"></div>
-                <h2 class="cs-portfolio_title">Mazakins Kids Learning App</h2>
-                <!-- <div class="cs-portfolio_subtitle">See Details</div> -->
-              </div>
-            </a>
-          </div>
-          <!-- .cs-slide 4-->
-          <div class="cs-slide">
-            <a href="portfolio.php" class="cs-portfolio cs-style1 cs-bg">
-              <div class="cs-portfolio_hover"></div>
-              <div class="cs-portfolio_bg">
-                <img src="/assets/img/portfolios/plumeo/plumeo.webp" alt="Plumeo" width="1000" height="608" loading="lazy" decoding="async">
-              </div>
-              <div class="cs-portfolio_bg" data-src=""></div>
-              <div class="cs-portfolio_info">
-                <div class="cs-portfolio_info_bg cs-accent_bg"></div>
-                <h2 class="cs-portfolio_title">Plumeo</h2>
-                <div class="cs-portfolio_subtitle">Children’s writing improvement platform developed in Shopify <span class="text-decoration-underline">See More</span></div>
-              </div>
-            </a>
-          </div>
-          <!-- .cs-slide 5-->
-          <div class="cs-slide">
-            <a href="level-up-case-study.php" class="cs-portfolio cs-style1 cs-bg">
-              <div class="cs-portfolio_hover"></div>
-              <div class="cs-portfolio_bg">
-                <img src="/assets/img/portfolios/Level-Up-Mobile.jpg" alt="Level Up" width="1200" height="730" loading="lazy" decoding="async">
-              </div>
-              <div class="cs-portfolio_bg" data-src=""></div>
-              <div class="cs-portfolio_info">
-                <div class="cs-portfolio_info_bg cs-accent_bg"></div>
-                <h2 class="cs-portfolio_title">Level Up Mobile App</h2>
-                <div class="cs-portfolio_subtitle">See Details</div>
-              </div>
-            </a>
-          </div>
-          <!-- .cs-slide 6-->
+      <div class="ci-hx-heading">
+        <div>
+          <p class="ci-hx-kicker">Selected work</p>
+          <h2 id="ci-hx-recent-title">Recently completed<br><span>projects.</span></h2>
+        </div>
+        <div>
+          <p>Explore our work across commerce, health, sports and mobile technology.</p><a class="ci-hx-link"
+            href="/portfolio">View all projects <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <!-- .cs-slider_container -->
-      <div class="slick-arrow cs-left_arrow"><svg width="19" height="33" viewBox="0 0 19 33" fill="none">
-          <path fill-rule="evenodd" clip-rule="evenodd"
-            d="M4.82945 16.1432L17.5539 3.41874C18.3373 2.63532 18.3384 1.36786 17.5574 0.58681C16.7709 -0.199683 15.5084 -0.192672 14.7254 0.590308L0.590308 14.7254L0.58856 14.7272L0.586811 14.7289C0.194149 15.1216 -0.000726664 15.6329 2.03599e-06 16.1439C0.00188704 16.6562 0.196868 17.1674 0.586811 17.5574L0.588561 17.5591L0.590308 17.5609L14.7254 31.696C15.5089 32.4794 16.7763 32.4806 17.5574 31.6995C18.3439 30.913 18.3369 29.6506 17.5539 28.8676L4.82945 16.1432Z"
-            fill="black" />
-        </svg>
+      <div class="ci-hx-projects">
+        <article class="ci-hx-project"><a href="/portfolio-project?slug=next-gen">
+            <div class="ci-hx-project-photo"><img src="/assets/img/portfolio-v2/next-gen.webp" alt="Next Gen"
+                width="1000" height="608" loading="lazy" decoding="async" fetchpriority="low"></div>
+            <div class="ci-hx-project-copy"><span class="ci-hx-category">Sports technology</span>
+              <h3>Next Gen<span class="ci-hx-arrow" aria-hidden="true">↗</span></h3>
+              <p>Football development and player connections.</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="ci-hx-project"><a href="/portfolio-project?slug=plumeo">
+            <div class="ci-hx-project-photo"><img src="/assets/img/portfolio-v2/plumeo.webp" alt="Plumeo" width="1000"
+                height="608" loading="lazy" decoding="async" fetchpriority="low"></div>
+            <div class="ci-hx-project-copy"><span class="ci-hx-category">Shopify · Education</span>
+              <h3>Plumeo<span class="ci-hx-arrow" aria-hidden="true">↗</span></h3>
+              <p>A commerce experience for children’s writing improvement.</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="ci-hx-project"><a href="/portfolio-project?slug=inside-injury">
+            <div class="ci-hx-project-photo"><img src="/assets/img/portfolio-v2/inside-injury.webp" alt="Inside Injury"
+                width="1000" height="608" loading="lazy" decoding="async" fetchpriority="low"></div>
+            <div class="ci-hx-project-copy"><span class="ci-hx-category">Health technology</span>
+              <h3>Inside Injury<span class="ci-hx-arrow" aria-hidden="true">↗</span></h3>
+              <p>Athlete injury analysis and recovery insights.</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="ci-hx-project"><a href="/portfolio-project?slug=cribbage">
+            <div class="ci-hx-project-photo"><img src="/assets/img/portfolio-v2/cribbage.webp" alt="Cribbage"
+                width="1000" height="608" loading="lazy" decoding="async" fetchpriority="low"></div>
+            <div class="ci-hx-project-copy"><span class="ci-hx-category">Mobile app</span>
+              <h3>Cribbage<span class="ci-hx-arrow" aria-hidden="true">↗</span></h3>
+              <p>A digital scoring experience for traditional Cribbage.</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="ci-hx-project"><a href="/portfolio-project?slug=mazakins-kids-learning-app">
+            <div class="ci-hx-project-photo"><img src="/assets/img/portfolio-v2/mazakins-kids-learning-app.webp"
+                alt="Mazakins" width="1000" height="608" loading="lazy" decoding="async" fetchpriority="low"></div>
+            <div class="ci-hx-project-copy"><span class="ci-hx-category">Learning app</span>
+              <h3>Mazakins<span class="ci-hx-arrow" aria-hidden="true">↗</span></h3>
+              <p>Interactive learning experiences designed for children.</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="ci-hx-project"><a href="/portfolio-project?slug=level-up-mobile-app">
+            <div class="ci-hx-project-photo"><img src="/assets/img/portfolio-v2/level-up-mobile-app.webp" alt="Level Up"
+                width="1000" height="608" loading="lazy" decoding="async" fetchpriority="low"></div>
+            <div class="ci-hx-project-copy"><span class="ci-hx-category">Mobile app</span>
+              <h3>Level Up<span class="ci-hx-arrow" aria-hidden="true">↗</span></h3>
+              <p>Connecting people with home maintenance professionals.</p>
+            </div>
+          </a>
+        </article>
+
       </div>
-      <div class="slick-arrow cs-right_arrow"><svg width="19" height="33" viewBox="0 0 19 33" fill="none">
-          <path fill-rule="evenodd" clip-rule="evenodd"
-            d="M13.3139 16.1413L0.589436 28.8657C-0.193982 29.6491 -0.195111 30.9166 0.585938 31.6976C1.37243 32.4841 2.63488 32.4771 3.41786 31.6941L17.553 17.559L17.5548 17.5572L17.5565 17.5555C17.9492 17.1628 18.144 16.6515 18.1433 16.1405C18.1414 15.6282 17.9464 15.117 17.5565 14.727L17.5547 14.7253L17.553 14.7236L3.41786 0.588411C2.63444 -0.195007 1.36699 -0.196135 0.585938 0.584913C-0.200556 1.37141 -0.193545 2.63386 0.589436 3.41684L13.3139 16.1413Z"
-            fill="black" />
-        </svg>
-      </div>
-      <div class="cs-pagination cs-style1"></div>
     </div>
-    <!-- .cs-slider -->
   </section>
-  <!-- End Latest Project -->
-  <div class="cs-height_100 cs-height_lg_80"></div>
+</div>
 
-  <section>
-
-    <div class="cs-section_heading cs-style1 text-center pt-4 pt-xl-5 pb-4">
-      <h3 class="cs-section_subtitle">Our Case Study</h3>
-      <h2 class="cs-section_title">Our Top Rated Portfolio</h2>
-      <a href="services.php" class="cs-text_btn wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay="0.2s">
-        <span>View all</span>
-        <svg width="26" height="12" viewBox="0 0 26 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path
-            d="M25.5303 6.53033C25.8232 6.23744 25.8232 5.76256 25.5303 5.46967L20.7574 0.696699C20.4645 0.403806 19.9896 0.403806 19.6967 0.696699C19.4038 0.989593 19.4038 1.46447 19.6967 1.75736L23.9393 6L19.6967 10.2426C19.4038 10.5355 19.4038 11.0104 19.6967 11.3033C19.9896 11.5962 20.4645 11.5962 20.7574 11.3033L25.5303 6.53033ZM0 6.75H25V5.25H0V6.75Z"
-            fill="currentColor"></path>
-        </svg>
-      </a>
-    </div>
-
-    <div class="work-case-study">
-      <div class="container">
-        <div class="row gx-md-5 align-items-center case-study">
-          <div class="col-md-5 col-xl-4 showcase_card_info my-4">
-            <small class="mb-2 d-block text-small">Case Study</small>
-            <h3 class="h3 mb-2">Web App Development</h3>
-            <!-- <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
-              industry's</p> -->
-            <ul class="list-unstyled row gx-2 app_info">
-              <li class="col-12">
-                <span>Platforms</span>
-                <h6 class="h6">Web Development</h6>
-              </li>
-              <li class="col-12">
-                <span>Technology</span>
-                <h6 class="h6">React, Node, Html/SCSS, Figma etc </h6>
-              </li>
-            </ul>
-            <a class="btn btn-outline-white" href="#" tabindex="0"> View Case Study <svg
-                xmlns="http://www.w3.org/2000/svg" width="24.231" height="11.738" viewBox="0 0 24.231 11.738">
-                <path id="Path_1487529" data-name="Path 1487529"
-                  d="M542.348,1353.029H522.873c-.142,0-.284.006-.426,0a.944.944,0,0,1-.019-1.888c.141-.01.284,0,.425,0h19.6c-.171-.184-.27-.3-.376-.4-.949-.946-1.9-1.887-2.846-2.839a.957.957,0,0,1-.066-1.391.936.936,0,0,1,1.388.044q2.423,2.392,4.829,4.8a.927.927,0,0,1,.014,1.456q-2.42,2.429-4.862,4.835a.927.927,0,0,1-1.354.039.951.951,0,0,1,.039-1.39q1.4-1.412,2.815-2.8a3.557,3.557,0,0,1,.415-.307Z"
-                  transform="translate(-521.511 -1346.214)" fill="#000"></path>
-              </svg> </a>
-          </div>
-          <div class="col-md-7 col-xl-8 case_study_thumb">
-            <figure class="mb-0 w-100">
-              <img src="/assets/img/portfolios/mini-heart_thumb.jpg" alt="Mini Heart" width="1098" height="668"
-                class="w-100" loading="lazy" decoding="async">
-            </figure>
-          </div>
+<div class="ci-hx ci-hx-portfolio-stack-wrap">
+  <section class="ci-hx-section ci-hx-featured ci-hx-featured-v2" id="featured-portfolio"
+    aria-labelledby="ci-hx-featured-title">
+    <div class="container">
+      <div class="ci-hx-heading">
+        <div>
+          <p class="ci-hx-kicker">Case studies</p>
+          <h2 id="ci-hx-featured-title">Our top rated<br><span>portfolio.</span></h2>
+        </div>
+        <div>
+          <p>Explore the digital experiences behind our selected work — from financial platforms to education and
+            fundraising.</p><a class="ci-hx-link" href="/portfolio">Explore all projects <span
+              aria-hidden="true">↗</span></a>
         </div>
       </div>
-    </div>
-
-    <div class="work-case-study" style="background-color: rgb(6, 18, 19);">
-      <div class="container">
-        <div class="row gx-md-5 align-items-center case-study">
-          <div class="col-lg-5 col-xl-4 showcase_card_info order-lg-2 my-4">
-            <small class="mb-2 d-block text-small">Case Study</small>
-            <h3 class="h3 mb-2">Blockchain Development</h3>
-            <p>We specializing in blockchain development means focusing on creating decentralized solutions and
-              applications using blockchain technology. This specialization involves designing and implementing secure,
-              transparent, and efficient systems, ranging from smart contracts and decentralized applications (DApps) to
-              entire blockchain networks.</p>
-            <!-- <ul class="list-unstyled row gx-2 app_info"> 
-              <li class="col-12">
-                <span>Platforms</span>
-                <h6 class="h6">Web Development</h6>
-              </li> 
-              <li class="col-12">
-                <span>Technology</span>
-                <h6 class="h6">Angular, Node, Html/SCSS, Figma etc </h6>
-              </li>
-            </ul> -->
-            <a class="btn btn-outline-white" href="#" tabindex="0"> View Case Study <svg
-                xmlns="http://www.w3.org/2000/svg" width="24.231" height="11.738" viewBox="0 0 24.231 11.738">
-                <path id="Path_1487529" data-name="Path 1487529"
-                  d="M542.348,1353.029H522.873c-.142,0-.284.006-.426,0a.944.944,0,0,1-.019-1.888c.141-.01.284,0,.425,0h19.6c-.171-.184-.27-.3-.376-.4-.949-.946-1.9-1.887-2.846-2.839a.957.957,0,0,1-.066-1.391.936.936,0,0,1,1.388.044q2.423,2.392,4.829,4.8a.927.927,0,0,1,.014,1.456q-2.42,2.429-4.862,4.835a.927.927,0,0,1-1.354.039.951.951,0,0,1,.039-1.39q1.4-1.412,2.815-2.8a3.557,3.557,0,0,1,.415-.307Z"
-                  transform="translate(-521.511 -1346.214)" fill="#000"></path>
-              </svg> 
-            </a>
-          </div>
-          <div class="col-lg-7 col-xl-8 case_study_thumb order-lg-1">
-            <figure class="mb-0 w-100">
-              <img src="/assets/img/portfolios/blockchain-development.jpg" alt="Blockchain Development" width="1200"
-                height="730" class="w-100" loading="lazy" decoding="async">
-            </figure>
-          </div>
-        </div>
+      <div class="ci-hx-story-list ci-hx-sticky-stack">
+        <article class="ci-hx-story">
+          <a class="ci-hx-story-link" href="/portfolio-project?slug=funding-donation-platform-for-kids">
+            <div class="ci-hx-story-visual"><img src="/assets/img/portfolio-v2/funding-donation-platform-for-kids.webp"
+                alt="Mini Heart" width="1000" height="608" loading="lazy" decoding="async" fetchpriority="low"></div>
+            <div class="ci-hx-story-content">
+              <p class="ci-hx-story-type">Web application</p>
+              <h3>Mini Heart</h3>
+              <p class="ci-hx-story-headline">Making giving easier.</p>
+              <p class="ci-hx-story-desc">A dedicated digital experience built around children’s fundraising and
+                donations.</p>
+              <span class="ci-hx-story-action">View project <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="ci-hx-story">
+          <a class="ci-hx-story-link" href="/portfolio-project?slug=big-billion-exchange">
+            <div class="ci-hx-story-visual"><img src="/assets/img/portfolio-v2/big-billion-exchange.webp"
+                alt="Big Billion Exchange" width="1000" height="608" loading="lazy" decoding="async"
+                fetchpriority="low"></div>
+            <div class="ci-hx-story-content">
+              <p class="ci-hx-story-type">Blockchain</p>
+              <h3>Big Billion Exchange</h3>
+              <p class="ci-hx-story-headline">Trade with clarity.</p>
+              <p class="ci-hx-story-desc">A digital asset exchange interface focused on presenting the trading
+                experience.</p>
+              <span class="ci-hx-story-action">View project <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="ci-hx-story">
+          <a class="ci-hx-story-link" href="/portfolio-project?slug=quiz-app">
+            <div class="ci-hx-story-visual"><img src="/assets/img/portfolio-v2/quiz-app.webp" alt="Quiz App"
+                width="1000" height="597" loading="lazy" decoding="async" fetchpriority="low"></div>
+            <div class="ci-hx-story-content">
+              <p class="ci-hx-story-type">iOS &amp; Android</p>
+              <h3>Quiz App</h3>
+              <p class="ci-hx-story-headline">Learning on the move.</p>
+              <p class="ci-hx-story-desc">A quiz and assessment experience designed for mobile learning.</p>
+              <span class="ci-hx-story-action">View project <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
       </div>
     </div>
+  </section>
+</div>
 
-    <div class="work-case-study" style="background-color: rgb(20 45 47)">
-      <div class="container">
-        <div class="row gx-md-5 align-items-center case-study">
-          <div class="col-lg-5 col-xl-4 showcase_card_info my-4">
-            <small class="mb-2 d-block text-small">Case Study</small>
-            <h3 class="h3 mb-2">Quiz app development for College Learning Courses</h3>
-            <ul class="list-unstyled row gx-2 app_info">
-              <li class="col-12">
-                <span>Platforms</span>
-                <h6 class="h6">iOS, Android</h6>
-              </li>
-              <li class="col-12">
-                <span>Technology</span>
-                <h6 class="h6 mb-0"> Swift, Kotlin, NODE JS</h6>
-              </li>
-            </ul>
-            <a class="btn btn-outline-white" href="#" tabindex="0"> View Case Study <svg
-                xmlns="http://www.w3.org/2000/svg" width="24.231" height="11.738" viewBox="0 0 24.231 11.738">
-                <path id="Path_1487529" data-name="Path 1487529"
-                  d="M542.348,1353.029H522.873c-.142,0-.284.006-.426,0a.944.944,0,0,1-.019-1.888c.141-.01.284,0,.425,0h19.6c-.171-.184-.27-.3-.376-.4-.949-.946-1.9-1.887-2.846-2.839a.957.957,0,0,1-.066-1.391.936.936,0,0,1,1.388.044q2.423,2.392,4.829,4.8a.927.927,0,0,1,.014,1.456q-2.42,2.429-4.862,4.835a.927.927,0,0,1-1.354.039.951.951,0,0,1,.039-1.39q1.4-1.412,2.815-2.8a3.557,3.557,0,0,1,.415-.307Z"
-                  transform="translate(-521.511 -1346.214)" fill="#000"></path>
-              </svg> </a>
-          </div>
-          <div class="col-lg-7 col-xl-8 case_study_thumb order-lg-1">
-            <figure class="mb-0 w-100">
-              <img src="/assets/img/portfolios/app_thumb.jpg" alt="Development" width="1098" height="655" class="w-100" loading="lazy" decoding="async">
-            </figure>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section> 
-
-  <div class="cs-height_50 cs-height_lg_70"></div>
-  
-  <!-- Moving Text -->
-  <div class="cs-moving_text_wrap cs-bold cs-primary_font">
-    <div class="cs-moving_text_in">
-      <div class="cs-moving_text">Our reputed world wide partners</div>
-      <div class="cs-moving_text">Our reputed world wide partners</div>
-    </div>
+<!-- Moving Text -->
+<div class="cs-moving_text_wrap cs-bold cs-primary_font">
+  <div class="cs-moving_text_in">
+    <div class="cs-moving_text">Our reputed world wide partners</div>
+    <div class="cs-moving_text">Our reputed world wide partners</div>
   </div>
-  
-   <div class="cs-height_50 cs-height_lg_70"></div>
-  <!-- Start Partner Logo -->
-  <!-- <div class="container">
+</div>
+
+<!-- Start Partner Logo -->
+<!-- <div class="container">
     <div class="cs-partner_logo_wrap">
       <div class="cs-partner_logo">
         <img src="assets/img/partner_1.svg" alt="Partner" width="125" height="95">
@@ -432,9 +396,28 @@
       </div>
     </div>
   </div> -->
-  <!-- End Partner Logo -->
-  
-  <!-- Reviews -->
-  <?php include 'includes/home/client-reviews.php'; ?>
+<!-- End Partner Logo -->
 
-  <?php include 'includes/footer.php'; ?>
+<!-- Reviews -->
+<?php include 'includes/home/client-reviews.php'; ?>
+
+<script>
+  (() => {
+    const cards = document.querySelectorAll(".ci-hx-icon-grid .ci-hx-offer");
+    if (!cards.length || !("IntersectionObserver" in window) ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(({ target, isIntersecting }) => {
+        if (!isIntersecting) return;
+        observer.unobserve(target);
+        const glyph = target.querySelector(".ci-hx-icon-motion");
+        if (!glyph) return;
+        glyph.addEventListener("animationend", () => target.classList.remove("is-icon-visible"), { once: true });
+        target.classList.add("is-icon-visible");
+        window.setTimeout(() => target.classList.remove("is-icon-visible"), 3600);
+      });
+    }, { threshold: .2 });
+    cards.forEach(card => observer.observe(card));
+  })();
+</script>
+<?php include 'includes/footer.php'; ?>

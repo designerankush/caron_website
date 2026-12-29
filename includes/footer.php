@@ -1,10 +1,9 @@
+<!-- Start Footer -->
+<?php include 'request-quote.php'; ?>
 
-  <!-- Start Footer -->
-  <?php include 'request-quote.php'; ?>
+<?php include 'footer-content.php'; ?>
 
-  <?php include 'footer-content.php'; ?>
-
-  <!-- <section>
+<!-- <section>
     <div class="container">
       <div class="cs-cta cs-style1 cs-bg text-center cs-shape_wrap_1 cs-position_1" data-src="assets/img/cta_bg.jpeg">
         <div class="cs-shape_1"></div>
@@ -29,60 +28,65 @@
       </div>
     </div>
   </section> -->
-  <!-- End CTA -->
+<!-- End CTA -->
 
-  <?php include 'mobile-bottom-nav.php'; ?>
+<?php include 'mobile-bottom-nav.php'; ?>
 
 <!-- PWD -->
 <script>
-if ('serviceWorker' in navigator) {
-    window.addEventListener('load', function () { 
-        navigator.serviceWorker
-            .register('/service-worker.js')
-            .then(function () {
-                console.log('Caron PWA registered successfully');
-            })
-            .catch(function (error) {
-                console.error('PWA registration failed:', error);
-            }); 
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker
+        .register('/service-worker.js')
+        .then(function () {
+          console.log('Caron PWA registered successfully');
+        })
+        .catch(function (error) {
+          console.error('PWA registration failed:', error);
+        });
     });
-}
+  }
 </script>
 
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1GV7HF65ZY"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  function gtag() { dataLayer.push(arguments); }
   gtag('js', new Date());
 
   gtag('config', 'G-1GV7HF65ZY');
 </script>
- 
-  <!-- Script -->
-  <script src="assets/js/plugins/jquery-3.6.0.min.js"></script>
-  <script src="assets/js/plugins/isotope.pkg.min.js"></script>
-  <!-- Bootstrap JS + Popper -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/plugins/jquery.slick.min.js"></script>
-  <!-- <script src="assets/js/plugins/jquery.counter.min.js"></script> -->
-  <script src="assets/js/plugins/lightgallery.min.js"></script>
-  <script src="assets/js/plugins/wow.min.js"></script>
-  <script src="assets/js/plugins/gsap.min.js"></script>
-  <script src="assets/js/main.js"></script>
-  <!-- <script src="assets/js/contact.js?v=2.0"></script> -->
-  <!-- <script src="assets/js/quote-popup.js"></script> -->
 
-  <!-- Header Script -->
-  <script src="assets/js/header.js" defer></script>
-  <script src="assets/js/client-reviews.js" defer></script>
-  <script src="assets/js/mobile-bottom-nav.js" defer></script>
+<!-- Script -->
+<script src="/assets/js/plugins/jquery-3.6.0.min.js"></script>
+<script src="/assets/js/plugins/isotope.pkg.min.js"></script>
+<!-- Bootstrap JS + Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/plugins/jquery.slick.min.js"></script>
+<!-- <script src="assets/js/plugins/jquery.counter.min.js"></script> -->
+<script src="/assets/js/plugins/lightgallery.min.js"></script>
+<!-- <script src="/assets/js/plugins/wow.min.js"></script> -->
+<!-- <script src="/assets/js/plugins/gsap.min.js"></script> -->
+<script src="/assets/js/main.js"></script>
 
-  <!-- Cloudflare Turnstile -->
-  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<!-- Header Script -->
+<script src="/assets/js/header.js" defer></script>
+<script src="/assets/js/client-reviews.js" defer></script>
+<script src="/assets/js/mobile-bottom-nav.js" defer></script>
 
+<!-- Cloudflare Turnstile -->
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
+<script src="/assets/js/request-quote.js"></script>
+
+<?php
+  $currentPage = trim(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH), '/');
+?>
+<?php if (in_array($currentPage, ['contact-us', 'contact-us.php'], true)): ?>
   <script src="assets/js/contact-us.js" defer></script>
-  <script src="assets/js/request-quote.js"></script>
+<?php endif; ?>
+
 </body>
 
 </html>
