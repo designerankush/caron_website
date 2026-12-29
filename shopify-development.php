@@ -50,23 +50,27 @@
   </div>
   <section class="ci-shop-section" id="shopify-services">
     <div class="container">
-      <div class="ci-shop-heading"><div><p class="ci-shop-kicker">Our capabilities</p><h2>Commerce without<br><span>the compromises.</span></h2></div><p>Whether you are launching your first store or extending an established commerce operation, choose the engineering support your business needs.</p></div>
+      <div class="ci-shop-heading"><div><p class="ci-shop-kicker">Our capabilities</p>
+        <h2>Our Shopify Development <br><span>Services</span></h2>
+      </div>
+      <p>Whether you are launching your first store or extending an established commerce operation, choose the engineering support your business needs.</p></div>
       <?php
       $shopifyServices = [
-        ['01','Custom Shopify themes','A unique storefront engineered around your brand, products and customers.',['Liquid & Online Store 2.0','Reusable sections and blocks','Responsive, accessible interfaces']],
-        ['02','Shopify Plus development','Build for complex operations, multiple markets and higher-volume commerce.',['B2B and wholesale workflows','Checkout extensibility','Multi-market storefront architecture']],
-        ['03','Shopify app development','Extend your store with features that go beyond a standard theme or app.',['Custom apps & admin extensions','Shopify Functions & webhooks','Theme app extensions']],
-        ['04','Store migration','Move to Shopify with a clear plan for preserving your valuable store data and SEO.',['Products, customers & content','URL mapping and redirects','Migration testing & launch']],
+        ['01','Shopify Store Development','A unique storefront engineered around your brand, products and customers.',['Liquid & Online Store 2.0','Reusable sections and blocks','Responsive, accessible interfaces']],
+        ['02','Shopify Plus Development','Build for complex operations, multiple markets and higher-volume commerce.',['B2B and wholesale workflows','Checkout extensibility','Multi-market storefront architecture']],
+        ['03','Shopify App Development & Integrations','Extend your store with features that go beyond a standard theme or app.',['Custom apps & admin extensions','Shopify Functions & webhooks','Theme app extensions']],
+        ['04','Shopify Migration Services','Move to Shopify with a clear plan for preserving your valuable store data and SEO.',['Products, customers & content','URL mapping and redirects','Migration testing & launch']],
         ['05','Headless commerce','Create a flexible storefront with the Shopify commerce backend.',['Hydrogen & Oxygen','Storefront API & GraphQL','Custom React experiences']],
         ['06','Integrations & automation','Connect Shopify with the systems your team uses every day.',['ERP, CRM & inventory systems','Payments and fulfillment flows','API-based data synchronization']],
         ['07','Store redesign & CRO','Make the shopping journey clearer, faster and easier to complete.',['Product discovery & navigation','Product and cart experience','Performance and conversion audits']],
-        ['08','Maintenance & optimization','Keep your store healthy as customer expectations and business needs change.',['Theme updates & troubleshooting','Technical SEO & Core Web Vitals','Ongoing feature improvements']]
+        ['08','Shopify Maintenance & Support','Keep your store healthy as customer expectations and business needs change.',['Theme updates & troubleshooting','Technical SEO & Core Web Vitals','Ongoing feature improvements']]
       ];
       ?>
       <div class="ci-shop-services-grid">
         <?php foreach ($shopifyServices as $service): ?>
         <article class="ci-shop-service-card">
-          <h3><?= htmlspecialchars($service[1]) ?></h3><p><?= htmlspecialchars($service[2]) ?></p>
+          <h3><?= htmlspecialchars($service[1]) ?></h3>
+          <p><?= htmlspecialchars($service[2]) ?></p>
           <ul><?php foreach ($service[3] as $feature): ?><li><?= htmlspecialchars($feature) ?></li><?php endforeach; ?></ul>
         </article>
         <?php endforeach; ?>
@@ -82,7 +86,7 @@
       </div>
       <div>
         <p class="ci-shop-kicker">Custom Shopify engineering</p>
-        <h2>More than a theme.<br><span>A commerce system.</span></h2>
+        <h2>Our Shopify Development <br><span>Process</span></h2>
         <p class="ci-shop-lead">Your business may require more than what an off-the-shelf theme can offer. We build custom functionality across the storefront and backend, with an editing experience your team can manage.</p>
         <div class="ci-shop-feature-list">
           <article><span aria-hidden="true">01</span><div><h3>Storefront customization</h3><p>Product personalization, advanced filters, bundles, product variants and tailored cart interactions.</p></div></article>
@@ -96,7 +100,8 @@
 
   <section class="ci-shop-section" id="shopify-work">
     <div class="container">
-      <div class="ci-shop-heading"><div><p class="ci-shop-kicker">Selected Shopify projects</p><h2>Different brands.<br><span>Different challenges.</span></h2></div><div><p>Explore storefront experiences across personalized products, fashion, fragrances and wellness.</p><a href="/portfolio" class="ci-shop-text-link">View full portfolio <span aria-hidden="true">↗</span></a></div></div>
+      <div class="ci-shop-heading"><div><p class="ci-shop-kicker">Selected Shopify projects</p>
+        <h2>Featured Shopify<br><span>Projects.</span></h2></div><div><p>Explore storefront experiences across personalized products, fashion, fragrances and wellness.</p><a href="/portfolio" class="ci-shop-text-link">View full portfolio <span aria-hidden="true">↗</span></a></div></div>
       <div class="ci-shop-work-grid">
         <article class="ci-shop-work-card"><a href="/portfolio-project?slug=pretty-orange"><img src="/assets/img/shopify-development/pretty-orange.webp" width="1000" height="625" alt="Pretty Orange portfolio" loading="lazy"><div><small>Personalized stationery · Custom theme</small><h3>Pretty Orange <span aria-hidden="true">↗</span></h3><p>Custom storefront, personalization and advanced product discovery.</p></div></a></article>
         <article class="ci-shop-work-card"><a href="https://stackkicks.nl/" target="_blank" rel="noopener noreferrer"><img src="/assets/img/shopify-development/stackkicks.webp" width="1000" height="625" alt="StackKicks portfolio" loading="lazy"><div><small>Fashion &amp; sneakers · Shopify</small><h3>StackKicks <span aria-hidden="true">↗</span></h3><p>A sneaker-focused shopping experience with product-led navigation.</p></div></a></article>
@@ -108,7 +113,12 @@
 
   <section class="ci-shop-section ci-shop-tech-section">
     <div class="container">
-      <div class="ci-shop-heading"><div><p class="ci-shop-kicker">Shopify technology stack</p><h2>Built with the<br><span>right tools.</span></h2></div><p>We select technologies around the needs of your storefront, feature set and operational workflows — not complexity for its own sake.</p></div>
+      <div class="ci-shop-heading">
+        <div>
+          <p class="ci-shop-kicker">Shopify technology stack</p>
+          <h2>Why Choose Caron Infotech<br><span>for Shopify Development?</span></h2>
+        </div>
+      <p>We select technologies around the needs of your storefront, feature set and operational workflows — not complexity for its own sake.</p></div>
       <div class="ci-shop-tech-grid">
         <article><h3>Storefront engineering</h3><p>Theme development and headless experiences.</p><div><span>Liquid</span><span>Online Store 2.0</span><span>Shopify Themes</span><span>JavaScript</span><span>HTML &amp; CSS</span><span>Hydrogen</span><span>Oxygen</span><span>React</span></div></article>
         <article><h3>Commerce extensibility</h3><p>Apps, business logic and integrations.</p><div><span>Shopify Apps</span><span>Shopify Plus</span><span>GraphQL</span><span>Storefront API</span><span>Admin API</span><span>Shopify Functions</span><span>Checkout Extensions</span><span>Theme App Extensions</span><span>Webhooks</span><span>Shopify CLI</span><span>Polaris</span><span>App Bridge</span></div></article>
