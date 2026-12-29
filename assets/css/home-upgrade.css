@@ -1,5 +1,4 @@
 /* Homepage only. Load after existing home.css, preferably in <head>. */
-.cs-preloader { display: none !important; }
 .ci-hero__intro,.ci-hero__cards { animation: none !important; opacity: 1 !important; transform: none !important; }
 .ci-hero__accent::after,.ci-hero__bar span { animation: none !important; transform: none !important; }
 .ci-hx{--hx-bg:#080b0c;--hx-line:#28353a;--hx-muted:#aab6ba;background:var(--hx-bg);color:#f4f7f7;overflow:clip}

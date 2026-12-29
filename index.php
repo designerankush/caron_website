@@ -420,4 +420,5 @@ include 'includes/header.php';
     cards.forEach(card => observer.observe(card));
   })();
 </script>
+
 <?php include 'includes/footer.php'; ?>
