@@ -103,10 +103,36 @@
       <div class="ci-shop-heading"><div><p class="ci-shop-kicker">Selected Shopify projects</p>
         <h2>Featured Shopify<br><span>Projects.</span></h2></div><div><p>Explore storefront experiences across personalized products, fashion, fragrances and wellness.</p><a href="/portfolio" class="ci-shop-text-link">View full portfolio <span aria-hidden="true">↗</span></a></div></div>
       <div class="ci-shop-work-grid">
-        <article class="ci-shop-work-card"><a href="/portfolio-project?slug=pretty-orange"><img src="/assets/img/shopify-development/pretty-orange.webp" width="1000" height="625" alt="Pretty Orange portfolio" loading="lazy"><div><small>Personalized stationery · Custom theme</small><h3>Pretty Orange <span aria-hidden="true">↗</span></h3><p>Custom storefront, personalization and advanced product discovery.</p></div></a></article>
-        <article class="ci-shop-work-card"><a href="https://stackkicks.nl/" target="_blank" rel="noopener noreferrer"><img src="/assets/img/shopify-development/stackkicks.webp" width="1000" height="625" alt="StackKicks portfolio" loading="lazy"><div><small>Fashion &amp; sneakers · Shopify</small><h3>StackKicks <span aria-hidden="true">↗</span></h3><p>A sneaker-focused shopping experience with product-led navigation.</p></div></a></article>
-        <article class="ci-shop-work-card"><a href="/portfolio-project?slug=fragrance-fables"><img src="/assets/img/shopify-development/fragrance-fables.webp" width="1000" height="625" alt="Fragrance Fables portfolio" loading="lazy"><div><small>Beauty &amp; fragrance · Shopify</small><h3>Fragrance Fables <span aria-hidden="true">↗</span></h3><p>A curated storefront for premium fragrance collections.</p></div></a></article>
-        <article class="ci-shop-work-card"><a href="/portfolio-project?slug=power-source-health"><img src="/assets/img/shopify-development/power-source-health.webp" width="1000" height="625" alt="Power Source Health portfolio" loading="lazy"><div><small>Health &amp; wellness · Shopify</small><h3>Power Source Health <span aria-hidden="true">↗</span></h3><p>Commerce for wellness, beauty and everyday self-care products.</p></div></a></article>
+        <article class="ci-shop-work-card">
+          <a href="/portfolio-project?slug=pretty-orange"><img src="/assets/img/shopify-development/pretty-orange.webp" width="1000" height="625" alt="Pretty Orange Shopify storefront for personalised stationery" loading="lazy">
+          <div><small>Personalized stationery · Custom theme</small>
+          <h3>Pretty Orange <span aria-hidden="true">↗</span></h3>
+          <p>Custom storefront, personalization and advanced product discovery.</p></div></a>
+        </article>
+
+        <article class="ci-shop-work-card"><a href="https://stackkicks.nl/" target="_blank" rel="noopener noreferrer"><img src="/assets/img/shopify-development/stackkicks.webp" width="1000" height="625" alt="StackKicks Shopify sneaker and fashion storefront" loading="lazy">
+          <div>
+              <small>Fashion &amp; sneakers · Shopify</small>
+              <h3>StackKicks <span aria-hidden="true">↗</span></h3>
+              <p>A sneaker-focused shopping experience with product-led navigation.</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="ci-shop-work-card">
+          <a href="/portfolio-project?slug=fragrance-fables"><img src="/assets/img/shopify-development/fragrance-fables.webp" width="1000" height="625" alt="Fragrance Fables Shopify perfume storefront" loading="lazy">
+            <div><small>Beauty &amp; fragrance · Shopify</small>
+            <h3>Fragrance Fables <span aria-hidden="true">↗</span></h3>
+            <p>A curated storefront for premium fragrance collections.</p></div>
+          </a>
+        </article>
+
+        <article class="ci-shop-work-card">
+          <a href="/portfolio-project?slug=power-source-health"><img src="/assets/img/shopify-development/power-source-health.webp" width="1000" height="625" alt="Power Source Health Shopify wellness and beauty storefront" loading="lazy"><div><small>Health &amp; wellness · Shopify</small>
+          <h3>Power Source Health <span aria-hidden="true">↗</span></h3>
+          <p>Commerce for wellness, beauty and everyday self-care products.</p></div></a>
+        </article>
+
       </div>
     </div>
   </section>
