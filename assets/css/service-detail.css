@@ -95,7 +95,8 @@
 .ci-detail__switch select:focus-visible{outline:2px solid #a9c8ff;outline-offset:2px;border-color:#a9c8ff}
 .ci-detail__switch option{background:#14282e;color:#eef5f7}
 .ci-detail__switch noscript a{font-size:13px;text-decoration:underline;display:block;padding-top:6px;color:var(--primary-color)}
-@media(max-width:767px){.ci-detail__top-nav{flex-wrap:wrap;gap:13px;margin-bottom:25px}.ci-detail__switch{flex:1 1 100%;min-width:0}.ci-detail__switch select{min-height:46px;font-size:14px;padding:10px 40px 10px 13px}}
+@media(max-width:767px){
+    .ci-detail__top-nav{flex-wrap:wrap;gap:0;margin-bottom:25px}.ci-detail__switch{flex:1 1 100%;min-width:0}.ci-detail__switch select{min-height:46px;font-size:14px;padding:10px 40px 10px 13px}}
 
 /* Service journey: a vertical stage rail, detailed work plan and milestone. */
 .ci-detail__journey{background:radial-gradient(ellipse at 100% 0%,#11292e 0%,transparent 65%),#0c1113}
