@@ -158,7 +158,6 @@
 /* The parent is taller than all three cards. Each remains pinned until the next
    card enters, and the final card holds briefly before the section releases. */
 @media (min-width:768px) and (min-height:580px) and (prefers-reduced-motion:no-preference){
-  .ci-hx-sticky-stack{gap:clamp(35px,5vh,54px);padding-bottom:clamp(96px,20vh,180px)}
   .ci-hx-sticky-stack .ci-hx-story{position:sticky;top:var(--hx-sticky-top);z-index:1}
   .ci-hx-sticky-stack .ci-hx-story:nth-child(2){top:calc(var(--hx-sticky-top) + var(--hx-sticky-step));z-index:2}
   .ci-hx-sticky-stack .ci-hx-story:nth-child(3){top:calc(var(--hx-sticky-top) + 2 * var(--hx-sticky-step));z-index:3}
