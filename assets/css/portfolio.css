@@ -76,7 +76,7 @@
     .ci-pf-hero{padding:30px 0;}
     .ci-pf-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
     .ci-pf-hero-grid,.ci-pf-overview{grid-template-columns:1fr;gap:25px}
-    .ci-pf-hero{padding-top:105px}.ci-pf-hero-copy{padding:0}
+    .ci-pf-hero-copy{padding:0}
     .ci-pf-hero-foot{margin-top:34px}
     .ci-pf-gallery-head{align-items:start;flex-wrap:wrap}
     .ci-pf-detail-head{padding-top:105px}
@@ -85,7 +85,6 @@
 }
 @media(max-width:575px){
     .ci-pf-grid{grid-template-columns:1fr;gap:18px}
-    .ci-pf-hero{padding-top:90px}
     .ci-pf-gallery{padding-top:45px;padding-bottom:48px}
     .ci-pf-search{width:100%;min-width:0}
     .ci-pf-filters{flex-wrap:nowrap;overflow:auto;padding-bottom:15px;scrollbar-width:thin}
