@@ -113,7 +113,8 @@
   .ci-hx-cap-list{padding:0 18px}
   .ci-hx-cap-link{min-height:78px;padding:13px 0}
   .ci-hx-story-link,.ci-hx-story:nth-child(2) .ci-hx-story-link{grid-template-columns:1fr;gap:20px;padding:15px}
-  .ci-hx-story:nth-child(2) .ci-hx-story-visual,.ci-hx-story:nth-child(2) .ci-hx-story-content{grid-column:auto;grid-row:auto}.ci-hx-story-content,.ci-hx-story:nth-child(2) .ci-hx-story-content{padding:0 5px 8px}.ci-hx-story-type{margin-bottom:9px!important}
+  .ci-hx-story:nth-child(2) .ci-hx-story-visual,.ci-hx-story:nth-child(2) .ci-hx-story-content{grid-column:auto;grid-row:auto}
+  .ci-hx-story-type{margin-bottom:9px!important}
   .ci-hx-story-action{margin-top:18px}
 }
 
