@@ -8,6 +8,7 @@ include 'includes/header.php';
   <link rel="stylesheet" href="/assets/css/home-upgrade.css">
 <?php endif; ?>
 
+<main>
 <!-- Hero Section -->
 <?php include 'includes/home-hero.php'; ?>
 
@@ -393,6 +394,7 @@ include 'includes/header.php';
 <!-- Reviews -->
 <?php include 'includes/home/client-reviews.php'; ?>
 
+</main>
 <script>
   (() => {
     const cards = document.querySelectorAll(".ci-hx-icon-grid .ci-hx-offer");
