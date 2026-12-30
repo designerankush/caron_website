@@ -1182,9 +1182,9 @@ textarea {
 .ci-quote__card h3{font-size:24px;line-height:1.25;letter-spacing:-.035em;color:var(--white-color);font-weight:700;margin:0 0 9px}
 .ci-quote__subtitle{font-size:14px;color:#aaa;margin:0 0 28px;line-height:1.5}
 
-.ci-quote__field{display:flex;flex-direction:column;gap:7px;min-width:0}
+.ci-quote__field{display:flex;flex-direction:column;gap:7px;}
 .ci-quote__full{grid-column:1/-1}
-.ci-quote__field label{font-size:11px;line-height:1.4;font-weight:650;letter-spacing:.045em;color:#aaa;text-transform:uppercase;margin:0}
+.ci-quote__field label{font-size:11px;line-height:1.4;font-weight:600;letter-spacing:.045em;color:#aaa;text-transform:uppercase;margin:0}
 .ci-quote__field :is(input,select,textarea){display:block;width:100%;min-width:0;border:1px solid #353535;border-radius:11px;background:#1b1b1b;color:#f2f2f2;padding:12px 15px;font-family:inherit;font-size:14px;line-height:1.5;margin:0;box-shadow:none;outline:none;transition:border-color .2s,box-shadow .2s;color-scheme:dark}
 .ci-quote__field :is(input,select){height:46px}
 .ci-quote__field :is(input,textarea)::placeholder{color:#858585;opacity:1}
@@ -1215,7 +1215,7 @@ textarea {
 
 @media(max-width:767px){
   .ci-quote{padding:48px 0 50px}
-  .ci-quote__card{padding:25px 18px;border-radius:16px}
+  .ci-quote__card{padding:25px 18px;border-radius:12px}
   .ci-quote h2{font-size:44px}
   .ci-quote__lead{font-size:16px}
   .ci-quote__card h3{font-size:22px}.ci-quote__privacy{font-size:10.5px}
