@@ -173,11 +173,10 @@
   .ci-hx-sticky-stack .ci-hx-story:focus-within{z-index:4}
 }
 @media (min-width:360px) and (max-width:767px) and (min-height:720px) and (prefers-reduced-motion:no-preference){
-  .ci-hx-sticky-stack{--hx-sticky-top:78px;--hx-sticky-step:11px;gap:25px;padding-bottom:90px}
+  .ci-hx-sticky-stack{--hx-sticky-top:78px;--hx-sticky-step:11px;gap:25px;}
   .ci-hx-sticky-stack .ci-hx-story{position:sticky;top:var(--hx-sticky-top);z-index:1}
   .ci-hx-sticky-stack .ci-hx-story:nth-child(2){top:calc(var(--hx-sticky-top) + var(--hx-sticky-step));z-index:2}
   .ci-hx-sticky-stack .ci-hx-story:nth-child(3){top:calc(var(--hx-sticky-top) + 2 * var(--hx-sticky-step));z-index:3}
-  .ci-hx-sticky-stack .ci-hx-story-visual{max-height:clamp(150px,28vh,255px)}
   .ci-hx-sticky-stack .ci-hx-story:focus-within{z-index:4}
 }
 @media(max-width:767px){
