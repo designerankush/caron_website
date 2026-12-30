@@ -68,7 +68,6 @@
 }
 @media(prefers-reduced-motion:reduce){.ci-hx *{transition:none!important;animation:none!important}}
 
-/* Only these two sections are changed; recent projects keep their prior rules. */
 .ci-hx-expertise-v2{background:radial-gradient(ellipse at 12% 0%,#0c2228 0%,transparent 44%),#080b0c}
 .ci-hx-cap-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .ci-hx-cap{min-width:0;border:1px solid #2c4449;border-radius:18px;overflow:hidden;background:linear-gradient(150deg,#17282b,#0f1618 65%);transition:border-color .2s}
@@ -107,9 +106,17 @@
 .ci-hx-story-action span{display:grid;place-items:center;width:35px;height:35px;border:1px solid #47757a;border-radius:50%;color:var(--primary-color);font-size:17px;transition:color .2s,background .2s}
 .ci-hx-story-link:hover .ci-hx-story-action span{background:var(--primary-color);color:#071416}
 @media(max-width:991px){.ci-hx-cap-top{padding:20px;grid-template-columns:minmax(0,1fr) 82px;min-height:132px}.ci-hx-cap-top img{width:82px;height:78px}.ci-hx-cap-list{padding:0 20px}.ci-hx-story-link{gap:22px}.ci-hx-story-content{padding-right:3px}}
-@media(max-width:767px){.ci-hx-cap-grid{grid-template-columns:1fr;gap:13px}.ci-hx-cap-top{grid-template-columns:minmax(0,1fr) 100px;min-height:115px;padding:18px}.ci-hx-cap-top img{width:100px;height:80px}.ci-hx-cap-list{padding:0 18px}.ci-hx-cap-link{min-height:78px;padding:13px 0}.ci-hx-story-link,.ci-hx-story:nth-child(2) .ci-hx-story-link{grid-template-columns:1fr;gap:20px;padding:15px}.ci-hx-story:nth-child(2) .ci-hx-story-visual,.ci-hx-story:nth-child(2) .ci-hx-story-content{grid-column:auto;grid-row:auto}.ci-hx-story-content,.ci-hx-story:nth-child(2) .ci-hx-story-content{padding:0 5px 8px}.ci-hx-story-type{margin-bottom:9px!important}.ci-hx-story-action{margin-top:18px}.ci-hx-story-list{gap:16px}}
+@media(max-width:767px){
+  .ci-hx-cap-grid{grid-template-columns:1fr;gap:13px}
+  .ci-hx-cap-top{grid-template-columns:minmax(0,1fr) 100px;min-height:115px;padding:18px}
+  .ci-hx-cap-top img{width:100px;height:80px}
+  .ci-hx-cap-list{padding:0 18px}
+  .ci-hx-cap-link{min-height:78px;padding:13px 0}
+  .ci-hx-story-link,.ci-hx-story:nth-child(2) .ci-hx-story-link{grid-template-columns:1fr;gap:20px;padding:15px}
+  .ci-hx-story:nth-child(2) .ci-hx-story-visual,.ci-hx-story:nth-child(2) .ci-hx-story-content{grid-column:auto;grid-row:auto}.ci-hx-story-content,.ci-hx-story:nth-child(2) .ci-hx-story-content{padding:0 5px 8px}.ci-hx-story-type{margin-bottom:9px!important}
+  .ci-hx-story-action{margin-top:18px}
+}
 
-/* V3: a dedicated card for every service, without category headings. */
 .ci-hx-expertise-v3{background:radial-gradient(ellipse at 16% 0%,#10282c,transparent 48%),#080b0c}
 .ci-hx-offer-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .ci-hx-offer{min-width:0;display:flex;flex-direction:column;background:#11191b;border:1px solid #293b3f;border-radius:14px;overflow:hidden;transition:border-color .22s,background .22s}
@@ -144,19 +151,19 @@
 .ci-hx-icon-orbit{--hx-icon-motion:hxIconOrbit}
 .ci-hx-icon-breathe{--hx-icon-motion:hxIconBreathe}
 .ci-hx-offer:is(.is-icon-visible,:hover,:focus-visible) .ci-hx-icon-motion{animation:var(--hx-icon-motion) 1.65s ease-in-out 2}
+
 @keyframes hxIconLift{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 @keyframes hxIconCursor{0%,100%{transform:translate(0,0)}50%{transform:translate(2px,-3px)}}
 @keyframes hxIconOrbit{0%,100%{transform:rotate(0)}50%{transform:rotate(12deg)}}
 @keyframes hxIconBreathe{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.13);opacity:.7}}
-/* V5: three independently sticky project cards; no clipping ancestor. */
+
 .ci-hx.ci-hx-portfolio-stack-wrap{overflow:visible}
 .ci-hx-portfolio-stack-wrap .ci-hx-featured-v2,
 .ci-hx-portfolio-stack-wrap .container{overflow:visible}
 .ci-hx-sticky-stack{display:flex;flex-direction:column;gap:24px;position:relative;isolation:isolate;overflow:visible;--hx-sticky-top:100px;--hx-sticky-step:16px}
 .ci-hx-sticky-stack .ci-hx-story{position:relative;flex:0 0 auto;align-self:stretch;background:linear-gradient(125deg,#172b2e,#111719 72%);box-shadow:0 14px 36px #0006}
 .ci-hx-sticky-stack .ci-hx-story-link{scroll-margin-top:calc(var(--hx-sticky-top) + 2 * var(--hx-sticky-step) + 12px)}
-/* The parent is taller than all three cards. Each remains pinned until the next
-   card enters, and the final card holds briefly before the section releases. */
+
 @media (min-width:768px) and (min-height:580px) and (prefers-reduced-motion:no-preference){
   .ci-hx-sticky-stack .ci-hx-story{position:sticky;top:var(--hx-sticky-top);z-index:1}
   .ci-hx-sticky-stack .ci-hx-story:nth-child(2){top:calc(var(--hx-sticky-top) + var(--hx-sticky-step));z-index:2}
