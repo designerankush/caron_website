@@ -186,8 +186,7 @@
   .ci-about__portrait { min-height: 300px; }
   .ci-about__engage-list { grid-template-columns: 1fr; }
 }
-@media(max-width: 767px) {
-  .ci-about__hero { padding-top: 100px; }
+@media(max-width: 767px) { 
   .ci-about h1 { font-size: 40px; }
   .ci-about__hero-stage { min-height: 550px; padding: 25px 20px 30px; align-items: end; border-radius: 18px; }
   .ci-about__hero-image { object-position: 68% center; }

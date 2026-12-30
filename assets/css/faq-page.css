@@ -4,7 +4,7 @@
 .ci-faq button,.ci-faq input{font:inherit}
 .ci-faq [hidden]{display:none!important}
 .ci-faq :is(a,button,input,summary):focus-visible{outline:2px solid var(--faq-accent);outline-offset:4px}
-.ci-faq__hero{padding:35px 0 60px;background:radial-gradient(ellipse at 82% 13%,#133338 0,transparent 53%);border-bottom:1px solid var(--faq-line)}
+.ci-faq__hero{padding:45px 0 60px;background:radial-gradient(ellipse at 82% 13%,#133338 0,transparent 53%);border-bottom:1px solid var(--faq-line)}
 .ci-faq__hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:64px;align-items:center}
 .ci-faq__eyebrow{color:var(--faq-accent);display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;margin-bottom:18px}
 .ci-faq__eyebrow::before{content:"";width:8px;height:8px;background:var(--faq-accent);border-radius:50%}
@@ -79,7 +79,7 @@
 }
 @media(max-width:767px){
     .ci-faq{padding-bottom:60px}
-    .ci-faq__hero{padding:108px 0 38px}
+    .ci-faq__hero{padding:35px 0}
     .ci-faq__hero-grid,.ci-faq__layout{grid-template-columns:1fr;gap:28px}
     .ci-faq__lead{font-size:16px}
     .ci-faq__hero-card{padding:23px}.ci-faq__layout{padding-top:34px}

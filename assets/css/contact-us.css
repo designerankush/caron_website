@@ -398,14 +398,14 @@
 
 @media(max-width:760px) {
   .ci-contact {
-    padding: 25px 0 55px;
+    padding: 35px 0 55px;
   }
   .ci-contact__wrap {
     width: calc(100% - 36px);
   } 
   .ci-contact__layout {
     grid-template-columns: 1fr;
-    gap: 33px;
+    gap: 30px;
   }
   .ci-contact h1 {
     font-size: clamp(42px, 10vw, 59px);

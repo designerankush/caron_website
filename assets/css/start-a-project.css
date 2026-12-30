@@ -107,7 +107,7 @@
     .ci-start__brief{padding:22px}.ci-start__section{padding-top:75px;padding-bottom:75px}.ci-start__section-head{gap:30px}.ci-start__roadmap{grid-template-columns:230px 1fr}.ci-start__fit-card,.ci-start__engage-grid article{padding:20px}.ci-start__prepare{padding:35px;gap:30px}
 }
 @media(max-width:767px){
-    .ci-start__hero{padding:25px 0}
+    .ci-start__hero{padding:35px 0}
     .ci-start h1{font-size: 40px;}
     .ci-start__section-head,.ci-start__roadmap,.ci-start__prepare{grid-template-columns:1fr;gap:25px}
     .ci-start__lead{font-size:16px}
