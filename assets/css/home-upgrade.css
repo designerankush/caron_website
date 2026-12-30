@@ -172,5 +172,9 @@
   .ci-hx-sticky-stack .ci-hx-story-visual{max-height:clamp(150px,28vh,255px)}
   .ci-hx-sticky-stack .ci-hx-story:focus-within{z-index:4}
 }
-@media(max-width:767px){.ci-hx-icon-grid{gap:10px}.ci-hx-icon-grid .ci-hx-offer{padding:15px;min-height:228px}.ci-hx-icon-box{width:53px;height:53px;border-radius:11px;margin-bottom:14px}.ci-hx-icon{width:36px;height:36px}.ci-hx-icon-grid .ci-hx-offer-body h3{font-size:17px}.ci-hx-sticky-stack{gap:16px}}
-@media(prefers-reduced-motion:reduce){.ci-hx-offer .ci-hx-icon-motion{animation:none!important;transform:none!important}}
+@media(max-width:767px){
+.ci-hx-icon-grid{gap:8px}
+.ci-hx-icon-grid .ci-hx-offer{padding:15px;min-height:228px; position: sticky; top: 100px}
+.ci-hx-icon-box{width:53px;height:53px;border-radius:11px;margin-bottom:14px}.ci-hx-icon{width:36px;height:36px}
+.ci-hx-icon-grid .ci-hx-offer-body h3{font-size:17px}.ci-hx-sticky-stack{gap:16px}
+} 
